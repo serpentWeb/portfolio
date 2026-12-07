@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Единая дизайн-система для страхового сайта, заявок и рассылок – Roman Blagov</title>
+  <meta name="description" content="Кейс: основа мультиканальной дизайн-системы в Care Concept — бизнес-обоснование, архитектура CSS/PHP под токены и безопасная миграция legacy-форм страховых заявок.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/ru/work/insurance-design-system/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/insurance-design-system/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/insurance-design-system/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/insurance-design-system/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/insurance-design-system/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Единая дизайн-система для страхового сайта, заявок и рассылок – Roman Blagov">
+  <meta property="og:description" content="Кейс: основа мультиканальной дизайн-системы в Care Concept — бизнес-обоснование, архитектура CSS/PHP под токены и безопасная миграция legacy-форм страховых заявок.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/ru/work/insurance-design-system/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/design-system-demo.webp">  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Единая дизайн-система для страхового сайта, заявок и рассылок",
+            "description": "Кейс: основа мультиканальной дизайн-системы в Care Concept — бизнес-обоснование, архитектура CSS/PHP под токены и безопасная миграция legacy-форм страховых заявок.",
+            "inLanguage": "ru",
+            "url": "https://serpentweb.github.io/portfolio/ru/work/insurance-design-system/",
+            "keywords": "Дизайн-системы, Дизайн-токены, Архитектура фронтенда, Design engineering",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/ru/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Проекты",
+                    "item": "https://serpentweb.github.io/portfolio/ru/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Единая дизайн-система для страхового сайта, заявок и рассылок",
+                    "item": "https://serpentweb.github.io/portfolio/ru/work/insurance-design-system/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Перейти к содержимому</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/ru/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/ru/#work" @click="menu = false">Проекты</a>
+        <a href="/portfolio/ru/#approach" @click="menu = false">Как я работаю</a>
+        <a href="/portfolio/ru/#about" @click="menu = false">Обо мне</a>
+        <a href="/portfolio/ru/#contact" @click="menu = false">Контакты</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/insurance-design-system/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang" href="/portfolio/de/work/insurance-design-system/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang is-current" href="/portfolio/ru/work/insurance-design-system/" hreflang="ru" lang="ru"
+           title="Русский" aria-current="true">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Меню">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/ru/#work">← Все проекты</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>Единая дизайн-система для страхового сайта, заявок и рассылок</h1>
+        <p class="case__lede">Основа единой дизайн-системы для разросшегося PHP-сайта, онлайн-заявок и рассылок — архитектура CSS/PHP, готовая к токенам, и путь миграции, который не должен ломать работающие формы.</p>
+        <ul class="tags"><li>Дизайн-системы</li><li>Дизайн-токены</li><li>Архитектура фронтенда</li><li>Design engineering</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/design-system-demo.webp" data-alt="Иллюстративное превью, не оригинальный экран продукта: Единая дизайн-система для страхового сайта, заявок и рассылок" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Единая дизайн-система для страхового сайта, заявок и рассылок" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Иллюстративный экран — оригинал будет добавлен позже.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Компания</dt><dd>Care Concept AG</dd></div><div><dt>Роль</dt><dd>Единственный дизайнер · основа дизайн-системы и архитектура фронтенда</dd></div><div><dt>Период</dt><dd>2026 – по настоящее время · бизнес-обоснование в августе 2026 · архитектура CSS/PHP с октября 2026</dd></div><div><dt>Команда</dt><dd>Я (единственный дизайнер, также пишу фронтенд) · согласование с IT-отделом из трёх разработчиков</dd></div><div><dt>Статус</dt><dd><span class="status status--in-progress">В работе · частично запущено</span></dd></div><div><dt>Инструменты и стек</dt><dd>Figma · дизайн-токены (в стиле DTCG, целевое) · PHP · CSS (CUBE CSS + ITCSS, cascade layers — целевое) · Alpine.js · legacy jQuery/AJAX</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="На этой странице">
+      <p class="toc__title">На этой странице</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Обзор</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Проблема и цели</a></li>
+                <li><a href="#business-case" :class="{ 'is-active': active === 'business-case' }">Бизнес-обоснование</a></li>
+                <li><a href="#audit" :class="{ 'is-active': active === 'audit' }">Аудит legacy</a></li>
+                <li><a href="#architecture" :class="{ 'is-active': active === 'architecture' }">Архитектура</a></li>
+                <li><a href="#tokens" :class="{ 'is-active': active === 'tokens' }">Токены и основы</a></li>
+                <li><a href="#components" :class="{ 'is-active': active === 'components' }">Компоненты</a></li>
+                <li><a href="#channels" :class="{ 'is-active': active === 'channels' }">Каналы</a></li>
+                <li><a href="#adoption" :class="{ 'is-active': active === 'adoption' }">Внедрение и управление</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Итоги</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Обзор</h2>
+        <p class="lead">Сайт, онлайн-заявки и маркетинговые рассылки Care Concept годами росли на собственном PHP-стеке, и у каждого были свои стили. Как единственный дизайнер компании, который также пишет фронтенд-код, я закладываю основу единой дизайн-системы для этих каналов: архитектуру CSS/PHP, готовую к токенам, компонентную модель и путь миграции, который не должен сломать работающие страховые заявки.</p>
+<p><span class="status status--in-progress">В работе · частично запущено</span> Из двух дизайн-систем, над которыми я работал (вторая — в PLAYT), эта более зрелая. Насколько широко она применяется на страницах и в работе коллег, пока не измерено; кейс показывает основу системы и решения, на которых она строится.</p>
+      </section>
+            <section id="problem">
+        <h2>Проблема и цели</h2>
+        <p><strong>Проблема была в накопленном расхождении, а не в одной плохой странице.</strong> Накопились стили, которые больше не сочетались друг с другом, часть — пережитки прежнего кода; как я сформулировал, готовясь к разговору с руководством, ещё немного — и сайт начнёт разваливаться. Одновременно обсуждался редизайн онлайн-заявок. Новые экраны поверх такой основы лишь добавили бы следующий слой legacy.</p>
+<h3>Цели</h3>
+<ul>
+<li><strong>Единый визуальный язык</strong> — последовательный и вызывающий доверие на сайте, в онлайн-заявках и в письмах.</li>
+<li><strong>Код, который умеет использовать токены</strong> — перестроить CSS и PHP/HTML-компоненты так, чтобы будущая токеновая система в Figma отображалась на код, а не перепечатывалась вручную.</li>
+<li><strong>Миграция без остановки</strong> — заменять части постепенно, не ломая AJAX-валидацию, формы, события <code>postMessage</code> между iframe и аналитику.</li>
+<li><strong>Удешевить следующее изменение</strong> — новая страница тарифа или шаг формы должны собираться из готовых частей, а не создаваться с нуля.</li>
+<li><strong>Строить на опережение, а не догонять</strong> — смотреть на конкурентов, но решать исходя из потребностей пользователей, а не копировать чужие паттерны.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Ограничение</span><strong class="callout__title">Работающий бизнес и IT-отдел из трёх человек</strong><div class="callout__body"><p>Внутренний IT-отдел — три разработчика, стек Vanilla JS, jQuery, PHP и AJAX. Переписывание «одним махом» сильно нагрузило бы эту команду и остановило бизнес, поэтому каждая часть системы должна работать рядом с legacy-страницами и оставаться поддерживаемой на их стеке.</p></div></aside>      </section>
+            <section id="business-case">
+        <h2>Обоснование для руководства</h2>
+        <p>В августе 2026 года руководство хотело обсудить редизайн онлайн-заявок. Я готовился переформулировать запрос: устаревшие формы были симптомом. Под ними — фронтенд без общих основ, отсутствие аналитики конверсии, которая показала бы, работает ли изменение, и архитектура форм, которая попадает на сайты партнёров только через iframe.</p>
+<p>Поэтому я предлагал три связанных направления, у каждого из которых своя стоимость в человекочасах: новая архитектура заявок с headless API и фронтенд-компонентами (<a href="/portfolio/ru/work/insurance-application/">см. кейс</a>), измерение (<a href="/portfolio/ru/work/matomo-analytics/">см. кейс</a>) и рефакторинг фронтенда с дизайн-системой в Figma — этот кейс.</p>
+<aside class="callout callout--insight"><span class="callout__kind">Инсайт</span><strong class="callout__title">Редизайн форм был симптомом</strong><div class="callout__body"><p>Мой заход в обсуждение: изменение онлайн-заявок лечит симптом, причина лежит глубже — сначала облегчить боль, затем договориться о плане лечения. Риск я назвал сам: «быстрые улучшения сейчас» могут превратиться в кучу мелких правок, которые потом придётся переделывать.</p></div></aside>      </section>
+            <section id="audit">
+        <h2>Аудит legacy</h2>
+        <p>Аудит начался там, где поломка обходится дороже всего, — с онлайн-заявки. Её многошаговые формы подгружают PHP-блоки через AJAX, проверяют поля на сервере и переносят состояние между шагами примерно в 936 скрытых полях. Прежде чем заменять любой элемент управления новым компонентом, контракт данных зафиксирован в спецификации потока данных eAntrag:</p>
+<ul>
+<li><strong>Даты</strong> остаются разбиты на поля дня / месяца / года с точными именами; кастомный датапикер обязан записывать в них.</li>
+<li><strong>Значения чувствительны к регистру и отчасти историчны</strong> (<code>Ja/Nein</code>, <code>ja/nein</code>, <code>m/w</code>, <code>Oesterreich</code>) — визуальная унификация не должна их «причёсывать».</li>
+<li><strong>Пустые значения различаются по группам полей</strong> — где-то пустая строка, где-то <code>--</code>.</li>
+<li><strong>Живая валидация</strong> по blur/change по-прежнему вызывает старый <code>executesend()</code>; состояние Alpine.js не заменяет скрытые поля.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Ограничение</span><strong class="callout__title">Контракт данных формы остаётся неизменным</strong><div class="callout__body"><p>Новый компонент может менять то, как поле выглядит и ведёт себя, — но никогда не имена, форматы и значения, которые получает сервер.</p></div></aside><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Вывод собственного CSS-анализатора"><strong class="ph__title">Вывод собственного CSS-анализатора</strong></div></figure><figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Инвентаризация интерфейса: один и тот же элемент во множестве вариантов"><strong class="ph__title">Инвентаризация интерфейса: один и тот же элемент во множестве вариантов</strong></div></figure>      </section>
+            <section id="architecture">
+        <h2>Целевая архитектура: CSS и PHP, готовые к токенам</h2>
+        <p>Основной сайт написан на собственном PHP, а не на CMS-теме, — с унаследованными HTML, CSS и JavaScript, формами и зависимостями от AJAX. Токены в Figma бесполезны, если код под ними не умеет их использовать. Поэтому в октябре 2026 года, ещё до появления токеновой библиотеки в Figma, я поставил задачу перестроить CSS и PHP/HTML-компоненты так, чтобы код был к ней готов.</p>
+<p>Целевая архитектура, предложенная в октябре 2026 года:</p>
+<ul>
+<li><strong>Token-first</strong> — токены в формате, близком к DTCG, готовые к синхронизации с Figma.</li>
+<li><strong>Структура CSS</strong> — сочетание CUBE CSS и ITCSS, упорядоченное через CSS cascade layers, чтобы новый и старый CSS сосуществовали с предсказуемым приоритетом.</li>
+<li><strong>Пять уровней</strong> — семантические токены → архитектура CSS → PHP-компоненты → JS-поведение → шаблоны страниц.</li>
+<li><strong>Atomic Design для структуры, токены для решений</strong> — атомы, молекулы и организмы описывают вложенность компонентов; токены — общие для них значения.</li>
+<li><strong>Компоненты с API</strong> — инвентаризация, варианты и состояния, документация; регрессионные, accessibility- и визуальные тесты.</li>
+</ul>
+<p>Запланированная последовательность: аудит архитектуры → токены → компоненты → рефакторинг CSS → тестирование и миграция → согласование с Figma. Интерактивные части становятся компонентами Alpine.js, которые встраиваются в существующие PHP-шаблоны, так что новая и старая разметка могут жить на одной странице; первыми запланированы элементы форм, например датапикер.</p>
+<aside class="callout callout--constraint"><span class="callout__kind">Ограничение</span><strong class="callout__title">Не сломать то, что работает</strong><div class="callout__body"><p>Миграция не должна ломать AJAX-валидацию, Alpine.js, формы, <code>postMessage</code> между iframe и аналитику — от них зависят работающая заявка и её трекинг.</p></div></aside><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Уровни новой фронтенд-архитектуры"><strong class="ph__title">Уровни новой фронтенд-архитектуры</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Один и тот же компонент в Figma и в коде"><strong class="ph__title">Один и тот же компонент в Figma и в коде</strong></div></figure>      </section>
+            <section id="tokens">
+        <h2>Токены и основы</h2>
+        <p>Модель токенов состоит из трёх уровней:</p>
+<ol class="steps">
+<li><strong>Примитивы</strong> — исходная палитра, размеры и радиусы (например, <code>blue-600</code>, <code>space-4</code>).</li>
+<li><strong>Семантические токены</strong> — смысл, а не значение (например, <code>color-action-primary</code>, <code>color-feedback-error</code>).</li>
+<li><strong>Компонентные токены</strong> — только там, где компоненту нужно собственное решение (например, <code>button-radius</code>).</li>
+</ol>
+<p>Исходные значения уже существуют в коде: email-конструктор задаёт бренд константами — основной синий <code>#00499a</code>, акцентный оранжевый <code>#f59b00</code>, фон <code>#f0f2f5</code>, Noto Sans с запасными Arial/Helvetica. Это первые кандидаты в примитивы; единый источник токенов для всех каналов — цель. Доступность, адаптивное поведение и адаптивная типографика считаются частью основ, а не поздней проверкой.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Figma Variables: примитивы → семантика → компоненты"><strong class="ph__title">Figma Variables: примитивы → семантика → компоненты</strong></div></figure><div class="shots shots--2"><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Типографская шкала и стили текста"><strong class="ph__title">Типографская шкала и стили текста</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Сетка с целочисленной шириной колонок"><strong class="ph__title">Сетка с целочисленной шириной колонок</strong></div></figure></div>      </section>
+            <section id="components">
+        <h2>Компоненты</h2>
+        <p>Компоненты строятся на вариантах и свойствах, а не на отвязанных копиях; состояния проектируются как часть компонента. Запланированный базовый набор следует тому, что реально нужно страховым сценариям: кнопки, поля ввода, селекты, датапикер, карточка тарифа, инфобоксы и аккордеоны — каждый в состояниях default, hover, focus, filled, error и disabled.</p>
+<figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/design-system-demo.webp" data-alt="Иллюстративное превью, не оригинальный экран продукта: Обзор библиотеки компонентов" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Обзор библиотеки компонентов" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Иллюстративный экран — оригинал будет добавлен позже.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Все состояния поля формы"><strong class="ph__title">Все состояния поля формы</strong></div></figure><h3>Одно компонентное решение: карточка тарифа</h3>
+<p>На странице международного медицинского страхования три маркетинговые карточки в блоке «Wählen Sie zwischen drei Tarifstufen» представляют Care Expat World Basic, Comfort и Premium слоганами и описательным текстом. В октябре 2026 года я рассматривал замену их реальными списками тарифных уровней — с преимуществами и ценами и по-прежнему со ссылками на формуляр. Компромисс: исчез бы описательный текст, который несёт поисковую релевантность. Перед решением я проверил, что страница потеряет в SEO и почему.</p>
+      </section>
+            <section id="channels">
+        <h2>Три канала с разными техническими ограничениями</h2>
+        <p>Система должна обслуживать каналы с очень разными техническими ограничениями:</p>
+<ul>
+<li><strong>Сайт</strong> — собственные PHP-страницы; мой редизайн унифицировал визуальный стиль, добавил элементы доверия и улучшил ориентацию (<a href="/portfolio/ru/work/insurance-website-trust/">см. кейс</a>).</li>
+<li><strong>Онлайн-заявки</strong> — многошаговые PHP/AJAX-формы, встраиваемые и на сайты партнёров через iframe, в процессе перехода на headless API с компонентами Alpine.js (<a href="/portfolio/ru/work/insurance-application/">см. кейс</a>).</li>
+<li><strong>Email</strong> — HTML для почтовой системы с фиксированной шириной 600 px, собираемый в email-конструкторе, которым уже пользуется маркетинг (<a href="/portfolio/ru/work/email-campaign-builder/">см. кейс</a>).</li>
+</ul>
+<p>Поэтому цель — определять токены один раз и поставлять их в формате, который понимает каждый канал: CSS custom properties в вебе, inline-значения в письмах.</p>
+<div class="shots shots--3"><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Токены в деле: сайт"><strong class="ph__title">Токены в деле: сайт</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Токены в деле: форма заявки"><strong class="ph__title">Токены в деле: форма заявки</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Токены в деле: транзакционное письмо"><strong class="ph__title">Токены в деле: транзакционное письмо</strong></div></figure></div>      </section>
+            <section id="adoption">
+        <h2>Внедрение и управление</h2>
+        <p>Управление системой пока есть там, где канал уже используется: для email-конструктора написано руководство простым языком — как изменить блок, добавить параметр и создать новый модуль. Этот принцип — задокументированные строительные блоки, которые могут расширять другие, — образец для всей системы.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Страница документации компонента"><strong class="ph__title">Страница документации компонента</strong></div></figure>      </section>
+            <section id="results">
+        <h2>Итоги</h2>
+        <p><strong>Статус: в работе, измеренного результата пока нет.</strong> Нет цифр по внедрению, скорости разработки, дефектам или консистентности. Что существует сегодня:</p>
+<ul>
+<li><strong>Бизнес-обоснование</strong>, связывающее редизайн онлайн-заявок, измерение и рефакторинг фронтенда с дизайн-системой в Figma в одну программу (август 2026).</li>
+<li><strong>Целевая архитектура</strong> CSS и PHP — пять уровней от семантических токенов до шаблонов страниц, token-first и по слоям, чтобы новый и старый код сосуществовали (октябрь 2026).</li>
+<li><strong>Письменный контракт данных</strong> для форм онлайн-заявок — около 936 скрытых полей состояния, раздельные поля дат, значения с учётом регистра, — задающий правила замены элементов управления компонентами Alpine.js.</li>
+<li><strong>Брендовые значения в коде</strong> модульного email-конструктора, которым уже пользуется маркетинг, — первый канал, работающий на общих значениях.</li>
+<li><strong>Переработанный сайт</strong> с унифицированным стилем и элементами доверия; его влияние на доверие ещё не проверялось.</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">5</span><span class="metric__label">уровней в целевой архитектуре</span><span class="metric__note">токены → CSS → PHP-компоненты → JS → шаблоны</span></li><li class="metric"><span class="metric__value">~936</span><span class="metric__label">скрытых полей формы, которые миграция должна сохранить</span><span class="metric__note">по спецификации потока данных eAntrag</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">канала в охвате</span><span class="metric__note">сайт · онлайн-заявки · email</span></li></ul><p><strong>Предлагаемые метрики следующего этапа:</strong> число уникальных значений цвета и размера шрифта в legacy CSS против токенов, доля шаблонов на новом слое CSS, используемые компоненты по каналам и время на сборку новой страницы тарифа или шага формы — с фиксацией baseline до продолжения миграции.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Чему я научился</span><strong class="callout__title">Ещё предстоит доказать: следующая страница обходится дешевле</strong><div class="callout__body"><p>Быстрые локальные правки кажутся продуктивными, но становятся следующим слоем legacy. Дизайн-система оправдывает себя, когда следующая страница тарифа или шаг формы обходятся дешевле, — эту проверку ей ещё предстоит пройти.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Следующий кейс">
+    <a href="/portfolio/ru/work/player-research/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-gaming-photo.webp" alt="Иллюстративная фотография соревновательного гейминга" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-gaming-photo-640.webp 640w, /portfolio/assets/img/cases/case-gaming-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Следующий кейс</span>
+        <strong>Что сказали 119 игроков — и что это значило для продукта</strong>
+        <span>PLAYT.net · Clash Paradise · 2024–2025</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Наверх ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/ru/imprint/">Impressum (выходные данные)</a>
+        <a href="/portfolio/ru/privacy/">Конфиденциальность</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Закрыть ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

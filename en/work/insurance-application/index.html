@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Making an insurance application measurable before redesigning it – Roman Blagov</title>
+  <meta name="description" content="Case study: journey research, measurement contract, legacy data-flow spec and headless API migration for Care Concept’s online insurance applications.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/insurance-application/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/insurance-application/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Making an insurance application measurable before redesigning it – Roman Blagov">
+  <meta property="og:description" content="Case study: journey research, measurement contract, legacy data-flow spec and headless API migration for Care Concept’s online insurance applications.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/insurance-application-demo.webp">  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Making an insurance application measurable before redesigning it",
+            "description": "Case study: journey research, measurement contract, legacy data-flow spec and headless API migration for Care Concept’s online insurance applications.",
+            "inLanguage": "en",
+            "url": "https://serpentweb.github.io/portfolio/en/work/insurance-application/",
+            "keywords": "UX research, Product strategy, Forms & flows, Implementation",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/en/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Work",
+                    "item": "https://serpentweb.github.io/portfolio/en/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Making an insurance application measurable before redesigning it",
+                    "item": "https://serpentweb.github.io/portfolio/en/work/insurance-application/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Skip to content</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/en/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/en/#work" @click="menu = false">Work</a>
+        <a href="/portfolio/en/#approach" @click="menu = false">How I work</a>
+        <a href="/portfolio/en/#about" @click="menu = false">About</a>
+        <a href="/portfolio/en/#contact" @click="menu = false">Contact</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang is-current" href="/portfolio/en/work/insurance-application/" hreflang="en" lang="en"
+           title="English" aria-current="true">EN</a>
+                <a class="lang" href="/portfolio/de/work/insurance-application/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang" href="/portfolio/ru/work/insurance-application/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/en/#work">← All work</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>Making an insurance application measurable before redesigning it</h1>
+        <p class="case__lede">Management asked for more clicks on “Jetzt buchen”. I reframed the goal as accepted applications, mapped 19 testable loss hypotheses, specified how a new UI can sit on the legacy form contract, and am moving the application to a headless API (sandbox).</p>
+        <ul class="tags"><li>UX research</li><li>Product strategy</li><li>Forms &amp; flows</li><li>Implementation</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/insurance-application-demo.webp" data-alt="Illustrative preview, not the original product screen: Making an insurance application measurable before redesigning it" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Illustrative preview, not the original product screen: Making an insurance application measurable before redesigning it" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrative screen — the original will be added later.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Role</dt><dd>UX & front-end designer – the company’s only designer: journey research, interaction design, data-flow spec, headless API migration</dd></div><div><dt>Timeline</dt><dd>May 2026 data-flow spec · Aug–Sep 2026 journey research & management pitch · Oct 2026 headless API in sandbox · ongoing</dd></div><div><dt>Team</dt><dd>Me + the IT department (three developers: Vanilla JS, jQuery, PHP, AJAX); management as decision-makers.</dd></div><div><dt>Status</dt><dd><span class="status status--in-progress">In progress · partly shipped</span></dd></div><div><dt>Tools &amp; stack</dt><dd>Legacy PHP · jQuery/AJAX · Alpine.js · headless API · Matomo · HTML journey map</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Problem &amp; goals</a></li>
+                <li><a href="#context" :class="{ 'is-active': active === 'context' }">Context &amp; constraints</a></li>
+                <li><a href="#audit" :class="{ 'is-active': active === 'audit' }">Journey research</a></li>
+                <li><a href="#journey" :class="{ 'is-active': active === 'journey' }">User journey</a></li>
+                <li><a href="#findings" :class="{ 'is-active': active === 'findings' }">Key findings</a></li>
+                <li><a href="#hypotheses" :class="{ 'is-active': active === 'hypotheses' }">Hypotheses &amp; priorities</a></li>
+                <li><a href="#redesign" :class="{ 'is-active': active === 'redesign' }">Decisions</a></li>
+                <li><a href="#edge-cases" :class="{ 'is-active': active === 'edge-cases' }">Errors &amp; recovery</a></li>
+                <li><a href="#build" :class="{ 'is-active': active === 'build' }">Building it</a></li>
+                <li><a href="#measurement" :class="{ 'is-active': active === 'measurement' }">Measurement</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Results</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>The task, the problem and the goals</h2>
+        <p class="lead">Care Concept sells travel and international health insurance online – the Online-Antrag is where a visit becomes a contract. When management put a redesign of the applications on the agenda in August 2026, I reframed the task: first make the application measurable and find where people are likely lost, then change the UI without breaking a fragile legacy contract, and move the business logic behind a headless API so the form can be embedded anywhere.</p>
+<h3>The problem</h3>
+<ul>
+<li><strong>The brief measured the wrong thing.</strong> Management’s first ask was more clicks on “Jetzt buchen” and a lower bounce rate on the forms. But nobody could see unfinished applications, step errors or applications without payment – and in multi-step AJAX forms the URL never changes, so bounce rate says little.</li>
+<li><strong>Visible UX/UI debt.</strong> Dated look, long forms, small touch targets, dates split into three fields – clear potential, but no way to prove which fix helps.</li>
+<li><strong>Fragile architecture.</strong> Each step posts the whole form via AJAX to one PHP back-end; state between steps travels in roughly 936 hidden fields; partners embed the forms via iframe; the IT team is three developers.</li>
+<li><strong>Two tempting shortcuts.</strong> Copying competitors (no proof it fits our customers) and a pile of quick UI fixes (another layer of legacy to throw away later).</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">~936</span><span class="metric__label">hidden fields carry the application state between legacy steps</span></li><li class="metric"><span class="metric__value">6</span><span class="metric__label">legacy step forms, each validated on the server</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">developers in IT, all on a Vanilla JS / jQuery / PHP stack</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">priority products: Care College, Care Austria, Care Travel</span></li></ul><h3>Goals</h3>
+<ol class="steps">
+<li><strong>One outcome everybody agrees on:</strong> final application conversion for Care College, Care Austria and Care Travel – an application accepted by the back-end, not a button click.</li>
+<li><strong>Find the gates where applicants are lost</strong> – written as testable hypotheses, not opinions.</li>
+<li><strong>Modernise the form UI without breaking the legacy back-end contract.</strong></li>
+<li><strong>Separate business logic from the UI</strong> (validation, tariffs, workflow, submission), so partners can get components or an API instead of an iframe only.</li>
+</ol>
+<p><strong>Success criteria</strong> (to be measured against a baseline that does not exist yet): accepted applications per loaded form, per product; submit attempts vs. completed steps; errors by field group; the mobile vs. desktop gap.</p>
+<p>The pilot product is <strong>Care College</strong>: health insurance for people who come to Germany for a language school, Studienkolleg or similar education, in three tiers – Basic, Comfort and Premium. The Tariffinder offers it for ages up to 40.</p>
+      </section>
+            <section id="context">
+        <h2>Context &amp; constraints</h2>
+        <p>The applications grew over years on server-rendered PHP, jQuery and AJAX. Before designing anything I documented how data actually flows through them (data-flow spec, May 2026). The constraints that shaped every later decision:</p>
+<ul>
+<li><strong>A strict legacy contract.</strong> Each field change calls <code>executesend()</code>, which serialises the form and posts it to one PHP back-end; the back-end reloads the application by its <code>antragscode</code>, overwrites it from POST and validates the current step. Dates are three separate fields; empty dates are <code>""</code> for some fields and <code>"--"</code> for others; values are case-sensitive (<code>Ja/Nein</code> in health questions, <code>ja/nein</code> for add-on cover, <code>m/w</code>).</li>
+<li><strong>Regulated content.</strong> Four health pre-questions, then about 95 yes/no health questions with dependent sub-questions and an external health-assessment step; direct debit with IBAN/BIC or PayPal; versioned terms (AGB); data retention under GDPR.</li>
+<li><strong>Partner distribution.</strong> Partner sites embed the forms via iframe. Steps have different heights and change after AJAX validation, so the iframe has to resize itself via <code>postMessage</code>.</li>
+<li><strong>A small team.</strong> Three developers; any rebuild competes with daily work.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Constraint</span><strong class="callout__title">No “blank slate” redesign</strong><div class="callout__body"><p>The applications had to keep selling during the change. That ruled out a big-bang relaunch: new UI components replace old inputs one at a time, and each replacement must post exactly the same keys and values as before.</p></div></aside>      </section>
+            <section id="audit">
+        <h2>Research: from screen notes to a hypothesis map</h2>
+        <p>I started with an expert walkthrough of the Care College path, screen by screen: search or AI assistant → homepage or product landing page → Tariffinder or product overview → product page → Online-Antrag → confirmation → email with PDF. The persona was a 22-year-old language-school applicant on a first visit, on a budget and under a visa deadline; the lenses were Nielsen’s heuristics and UX laws.</p>
+<p>I then rebuilt it as a conversion journey: columns are stages of the person’s goal rather than screens, and every stage records the goal, what the person already knows, the information need, decision points, the conversion gate, detours, recovery and leakage. I insisted on four layers that screen audits usually lose: <strong>information need, decision points, recoverability and non-happy paths</strong>.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Decision</span><strong class="callout__title">An expert map is a list of hypotheses, not findings</strong><div class="callout__body"><p>A critical review on 4 September 2026 showed the detailed map was pure expert opinion without a single number – and used GA4 event names, while the company runs Matomo, which already had history (pageviews, transitions, the goal “Abschluss”). I rewrote it into a hypothesis map: every pain point became a hypothesis with a type, an evidence code and a way to check it in Matomo.</p></div></aside><ul>
+<li><strong>7 stages and 7 conversion gates (G0–G6)</strong> – Discover, Orient, Qualify, Select plan, Evaluate &amp; commit, Apply, Confirm &amp; receive.</li>
+<li><strong>19 loss hypotheses (H1–H19)</strong>, each typed as friction, uncertainty, detour, blocker, leakage or path share.</li>
+<li><strong>Evidence codes:</strong> E expert, A analytics, U research with people, S support. A row backed only by E can never be marked “supported”.</li>
+<li><strong>Two checks per hypothesis:</strong> what Matomo’s existing reports show today, and which event of the agreed funnel contract will show it later.</li>
+<li><strong>Solutions stay out of the map</strong> – ideas are parked in a separate row and are prioritised only after data.</li>
+</ul>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Care College hypothesis map: 7 stages, gates G0–G6, main path, detours and recovery"><strong class="ph__title">Care College hypothesis map: 7 stages, gates G0–G6, main path, detours and recovery</strong></div><figcaption>Main path, detours and the seven gates of the Care College journey.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Excerpt from the hypothesis table: ID, gate, hypothesis, type, evidence, check"><strong class="ph__title">Excerpt from the hypothesis table: ID, gate, hypothesis, type, evidence, check</strong></div></figure>      </section>
+            <section id="journey">
+        <h2>User journey &amp; non-happy paths</h2>
+        <p>The map does not show one funnel but a network of routes the site allows:</p>
+<ul>
+<li><strong>Primary:</strong> search → homepage → Tariffinder (4 filter questions) → results with the three Care College tiers → product page → Online-Antrag → confirmation → email with PDF.</li>
+<li><strong>Direct landing:</strong> search or AI assistant straight to the product page – skipping the Tariffinder, so the page has to explain who it is for, the options, the price and the next step on its own.</li>
+<li><strong>Shortcut:</strong> “Jetzt buchen” on a Tariffinder card goes straight into the form, skipping the product page.</li>
+<li><strong>Catalogue:</strong> the product overview with 22 products.</li>
+<li><strong>Detours:</strong> to the FAQ (no breadcrumbs, poor-to-moderate recovery) and to other products (Care Economy, Care Student).</li>
+<li><strong>Non-happy paths in and after the form:</strong> an error after submit, missing data (IBAN, address), a technical error, a confirmation email in the spam folder.</li>
+</ul>
+<aside class="callout callout--insight"><span class="callout__kind">Insight</span><strong class="callout__title">More useful than UI flaws: conflicts between goal and system</strong><div class="callout__body"><p>The most useful observations were places where the person’s goal and the system’s response contradict each other: the person narrows the choice, and the site widens it again – “Weitere Produkte für Sie” appears right at the moment of choosing a tier. The expert loss risk peaks at G4 (product page → application) and G5 (the form).</p></div></aside><figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Care College journey map: stages, layers and non-happy paths"><strong class="ph__title">Care College journey map: stages, layers and non-happy paths</strong></div></figure>      </section>
+            <section id="findings">
+        <h2>What the analysis found</h2>
+        <p>Three patterns stood out. All are expert hypotheses until Matomo data or research with people confirm them.</p>
+<h3>1 · The tariff decision is spread over three incompatible formats</h3>
+<p>Before the form starts, the Care College page shows the same three tiers three times: a benefits table of about 35 rows, a separate premium matrix (age × duration) and three marketing cards. None of them shows price and key differences together, so the applicant has to merge them in their head. The tiers already appeared once more in the Tariffinder results.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Before: one tariff choice shown as a benefits table, a premium matrix and marketing cards"><strong class="ph__title">Before: one tariff choice shown as a benefits table, a premium matrix and marketing cards</strong></div></figure><aside class="callout callout--insight"><span class="callout__kind">Insight</span><strong class="callout__title">The hard part is deciding, not typing</strong><div class="callout__body"><p>The key question at this stage is “Basic, Comfort or Premium – and what do I actually get for +€6.50 or +€20.50 a month?” The page makes the applicant assemble that answer from three places before the form even begins.</p></div></aside><h3>2 · Eligibility is checked only after data entry</h3>
+<p>Eligibility rules live in the server-side step validation. In the legacy e-Antrag I documented, step 1 rejects a home country of Austria, an insurance start more than six months ahead or before the entry date, and an age of 75 or more. The map’s hypothesis H17 says the same about Care College: its limits (age over 40, stay over five years) surface only inside the form, not on the product page.</p>
+<figure class="shot shot--phone"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Before: an eligibility error that appears only inside the form"><strong class="ph__title">Before: an eligibility error that appears only inside the form</strong></div></figure><h3>3 · Form mechanics work against a phone</h3>
+<p>A long form in which errors become visible only after submit (H14), dates as three separate fields without format hints for date, IBAN or phone (H15), small toggles and radio buttons (H16) – and on the product page a wide benefits table that loses its column context on a phone (H4F). The assumption that most applicants use a phone has not been checked in the data yet.</p>
+<figure class="shot shot--phone"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Before: benefits table on a phone"><strong class="ph__title">Before: benefits table on a phone</strong></div></figure>      </section>
+            <section id="hypotheses">
+        <h2>Hypotheses &amp; priorities</h2>
+        <p>The hypotheses closest to the application, each with its check:</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>ID · gate</th><th>Hypothesis</th><th>How we check</th></tr></thead>
+<tbody>
+<tr><td>H9 · G3</td><td>“Jetzt buchen” in the Tariffinder results sends people into the form without the product page – and they abandon more often.</td><td>Transitions results → form; completion by entry route (product page vs. Tariffinder results)</td></tr>
+<tr><td>H10 · G4</td><td>People leave the product page for the FAQ and do not come back.</td><td>Transitions product page → FAQ → back / exit; completion with vs. without the detour</td></tr>
+<tr><td>H14 · G5</td><td>Errors appear only after submit; several attempts, some give up.</td><td>Submit attempts vs. completed steps; errors by error code × field group</td></tr>
+<tr><td>H15 · G5</td><td>Dates in three fields and no format hints cause format errors.</td><td>Error codes for invalid date, IBAN, phone</td></tr>
+<tr><td>H16 · G5</td><td>Small controls on mobile lead to more errors and abandonment on phones.</td><td>Funnel and error rate by device</td></tr>
+<tr><td>H17 · G5</td><td>Eligibility limits are discovered inside the form.</td><td>Errors of type “eligibility”; interviews</td></tr>
+<tr><td>H18 · G6</td><td>The thank-you page does not explain what happens next.</td><td>Support topics; not measurable in Matomo</td></tr>
+</tbody>
+</table></div>
+<p>11 of the 19 hypotheses can be checked with reports Matomo already has (entry pages, Transitions, the goal “Abschluss”, a URL-based funnel); the rest need the new funnel events, support data or interviews.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Decision</span><strong class="callout__title">Priority comes from data, not from severity scores</strong><div class="callout__body"><p>I deliberately did not rank the backlog by expert severity. The map’s loss risk only says where to look first; the order of work is set by the measured drop-off once the funnel runs, and the detailed journey analysis is built once – for the gate the data shows to be worst.</p></div></aside>      </section>
+            <section id="redesign">
+        <h2>Key decisions</h2>
+        <h3>Foundation before cosmetics</h3>
+<p>For the management meeting in August 2026 I prepared one argument: competitors are a source of ideas, but they cannot prove what works for our customers – and without a funnel we cannot prove it either. A pile of quick UI fixes on the legacy form would create one more layer to throw away during the rebuild. So the order became: make the outcome measurable, fix what will survive any rebuild, and put new UI on a separated foundation.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Decision</span><strong class="callout__title">Alpine.js keeps the UI state; the server gets the original fields</strong><div class="callout__body"><p>The rule in my data-flow spec: new components may look and behave differently, but the data still reaches the server only through form inputs with the original names and value formats. Alpine.js keeps the UI state; the back-end does not know it exists. That makes it possible to replace inputs one at a time and compare the POST payload before and after.</p></div></aside><h3>Separate the business logic</h3>
+<p>The second decision was architectural: validation, tariff calculation, the workflow of steps and the submission pipeline move behind a headless API. My argument to management was distribution – selling the products on partner platforms faster, with components or an API instead of an iframe only.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Legacy application flow vs. target flow"><strong class="ph__title">Legacy application flow vs. target flow</strong></div></figure><h3>Direction for the tariff step</h3>
+<p>From finding 1: one representation that carries price and key differences together. The parked ideas include a one-line “what the upgrade gives you”, a price calculator (age + duration → price) and a single primary call to action. None of them has been chosen yet – that happens after the baseline.</p>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/insurance-application-demo.webp" data-alt="Illustrative preview, not the original product screen: Tariff comparison – redesign on desktop" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Illustrative preview, not the original product screen: Tariff comparison – redesign on desktop" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrative screen — the original will be added later.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Tariff comparison – redesign on mobile"><strong class="ph__title">Tariff comparison – redesign on mobile</strong></div></figure></div>      </section>
+            <section id="edge-cases">
+        <h2>Errors, validation &amp; recovery</h2>
+        <p>The spec fixes how new components must handle the unhappy paths:</p>
+<ul>
+<li><strong>Live validation keeps using the server.</strong> On change, a field calls <code>executesend()</code> in check-only mode; the back-end answers with JSON that names the error container, the field and localised texts – so the message can appear at the field. Custom components must update the hidden input first and call the check in <code>$nextTick</code>, otherwise the server validates the old value.</li>
+<li><strong>A date picker that respects the contract.</strong> The UI can be a custom picker, but it writes three hidden fields with the original names: day 1–31, month 1–12, a four-digit year, leading zeros only for display.</li>
+<li><strong>Documented recovery risks.</strong> Going back to a step before the health questions resets the health answers; a reload lock prevents double submission; whether input survives an error is still unknown (map: recovery “unknown”).</li>
+<li><strong>Eligibility before the form</strong> is one of the parked ideas for finding 2 – not built yet.</li>
+</ul>
+<div class="shots shots--3"><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Field error from server-side validation"><strong class="ph__title">Field error from server-side validation</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Alpine.js date picker writing three hidden fields"><strong class="ph__title">Alpine.js date picker writing three hidden fields</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Not-eligible state with a way out"><strong class="ph__title">Not-eligible state with a way out</strong></div></figure></div>      </section>
+            <section id="build">
+        <h2>Building it: a headless API</h2>
+        <p>Because I also work on the front end, the redesign is meant to ship as code, not as a hand-off. In October 2026 I was moving the application architecture to a headless API. Its status report listed 51 classes, among them:</p>
+<ul>
+<li><strong>API layer:</strong> controller, caller context, rate limiting, request log, a partner frame policy for iframe embedding.</li>
+<li><strong>Form logic:</strong> form registry with a public schema cache, a validation engine, a workflow definition with graph, linter and engine.</li>
+<li><strong>Tariffs:</strong> a tariff engine with source-backed calculators, including one for language students.</li>
+<li><strong>Applications:</strong> version binding, an application repository, a submission pipeline, file service and an audit event log.</li>
+<li><strong>Presentation &amp; operations:</strong> partner appearance, server-side rendering, migrations, health check, structured logging.</li>
+</ul>
+<p><strong>Status: sandbox only</strong> – production submission is switched off. What blocks production are decisions, not code: a real email endpoint and templates, a contract with a payment provider, the partner directory from the CRM, HTTPS and partitioned cookies for iframes, staging and production infrastructure, versioning of the terms, a GDPR retention period, and PKI for server-to-server access. I scoped these remaining items for the three-person team.</p>
+<p>The new UI is meant to use components from the <a href="/portfolio/en/work/insurance-design-system/">design system</a>.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Architecture: legacy PHP form vs. headless API with Alpine.js components"><strong class="ph__title">Architecture: legacy PHP form vs. headless API with Alpine.js components</strong></div></figure>      </section>
+            <section id="measurement">
+        <h2>Measurement</h2>
+        <p>Matomo was already collecting pageviews, custom variables and one goal, “Abschluss”. What was missing was a funnel that separates what people do from what the system confirms. The agreed contract for the first wave:</p>
+<ul>
+<li><strong>Product page viewed → call to action clicked → form actually loaded</strong> – a click is not a started application.</li>
+<li><strong>Step viewed → submit attempted → step completed (confirmed by the back-end) → step error</strong>, errors normalised as error code × field group × type (validation, eligibility, payment, technical).</li>
+<li><strong>Application submitted</strong> = accepted by the back-end – the target. The confirmation view is a QA signal, not a second conversion.</li>
+<li><strong>Segments</strong> such as broker-referred visits are kept apart, so a broker’s repeated applications do not distort the consumer funnel. No personal data, field values or health answers go into analytics.</li>
+</ul>
+<p>Because partner pages embed the form in an iframe, the form also reports its start and submit to the parent page via <code>postMessage</code> (<code>iframe_form_start</code>, <code>iframe_form_submit</code>).</p>
+<p><strong>Status on 1 Nov 2026:</strong> Matomo is set up, the team is just starting to use it, and no product decision has been based on its data yet.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Application funnel by step and segment in Matomo"><strong class="ph__title">Application funnel by step and segment in Matomo</strong></div></figure>      </section>
+            <section id="results">
+        <h2>Results &amp; next steps</h2>
+        <p><strong>No measured outcome yet.</strong> The new journey is not in production and there is no baseline, so there is no before/after to report. What exists today:</p>
+<ul>
+<li><strong>A field-by-field data-flow spec</strong> of the legacy e-Antrag: six step forms, the hidden-field state, server checks per step, the JSON error contract and the rules for migrating inputs to Alpine.js.</li>
+<li><strong>A Care College hypothesis map:</strong> 7 stages, 7 gates, 19 loss hypotheses, each with a check in Matomo.</li>
+<li><strong>A headless API in sandbox</strong> (51 classes per the October 2026 status report) and a concrete list of business and infrastructure decisions needed for production.</li>
+<li><strong>A funnel contract</strong> that defines success as an application accepted by the back-end.</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">19</span><span class="metric__label">loss hypotheses mapped, each with a Matomo check</span></li><li class="metric"><span class="metric__value">51</span><span class="metric__label">classes in the headless API sandbox</span><span class="metric__note">per the October 2026 status report</span></li></ul><p><strong>Next:</strong> collect the baseline, check the form hypotheses (H9–H18) against it, take the first product out of the sandbox, and run task-based usability tests (“try to apply for this tariff”) before and after.</p>
+<aside class="callout callout--learning"><span class="callout__kind">What I learned</span><strong class="callout__title">Turn a map into a measurement plan</strong><div class="callout__body"><p>A journey map built without data is a list of opinions. It became useful once every row had a type, an evidence code and a check – and once the ideas were parked outside the map until the data says where to start.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Next case">
+    <a href="/portfolio/en/work/mindfultime/">
+      <div class="next__preview">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="MindfulTime timer and activity selection" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></figure>      </div>
+      <div class="next__copy">
+        <span>Next case</span>
+        <strong>MindfulTime: time tracking without the guilt</strong>
+        <span>Side project · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Back to top ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/en/imprint/">Imprint</a>
+        <a href="/portfolio/en/privacy/">Privacy</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Close ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

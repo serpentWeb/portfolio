@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MindfulTime: учёт времени без чувства вины – Roman Blagov</title>
+  <meta name="description" content="Кейс: MindfulTime — КПТ-ориентированный тайм-трекер для iPhone и Apple Watch, где отдых тоже считается: продуктовый дизайн, UX-аудиты и нативная разработка на SwiftUI.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/ru/work/mindfultime/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/mindfultime/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/mindfultime/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/mindfultime/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/mindfultime/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="MindfulTime: учёт времени без чувства вины – Roman Blagov">
+  <meta property="og:description" content="Кейс: MindfulTime — КПТ-ориентированный тайм-трекер для iPhone и Apple Watch, где отдых тоже считается: продуктовый дизайн, UX-аудиты и нативная разработка на SwiftUI.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/ru/work/mindfultime/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/mindful-home-screen.webp">  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "MindfulTime: учёт времени без чувства вины",
+            "description": "Кейс: MindfulTime — КПТ-ориентированный тайм-трекер для iPhone и Apple Watch, где отдых тоже считается: продуктовый дизайн, UX-аудиты и нативная разработка на SwiftUI.",
+            "inLanguage": "ru",
+            "url": "https://serpentweb.github.io/portfolio/ru/work/mindfultime/",
+            "keywords": "iOS и watchOS, Поведенческий дизайн, SwiftUI, End-to-end",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/ru/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Проекты",
+                    "item": "https://serpentweb.github.io/portfolio/ru/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "MindfulTime: учёт времени без чувства вины",
+                    "item": "https://serpentweb.github.io/portfolio/ru/work/mindfultime/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Перейти к содержимому</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/ru/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/ru/#work" @click="menu = false">Проекты</a>
+        <a href="/portfolio/ru/#approach" @click="menu = false">Как я работаю</a>
+        <a href="/portfolio/ru/#about" @click="menu = false">Обо мне</a>
+        <a href="/portfolio/ru/#contact" @click="menu = false">Контакты</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/mindfultime/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang" href="/portfolio/de/work/mindfultime/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang is-current" href="/portfolio/ru/work/mindfultime/" hreflang="ru" lang="ru"
+           title="Русский" aria-current="true">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Меню">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/ru/#work">← Все проекты</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Side project · 2026</p>
+        <h1>MindfulTime: учёт времени без чувства вины</h1>
+        <p class="case__lede">Нативное приложение для iPhone и Apple Watch, которое переносит КПТ-практику наблюдения за активностями в тайм-трекинг: отдых считается, ничего не провал. Спроектировано и собрано соло на SwiftUI — с виджетами, Siri и HealthKit.</p>
+        <ul class="tags"><li>iOS и watchOS</li><li>Поведенческий дизайн</li><li>SwiftUI</li><li>End-to-end</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-home-screen.webp" data-alt="Таймер и выбор активностей MindfulTime" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="Таймер и выбор активностей MindfulTime" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Роль</dt><dd>Соло: продукт, UX/UI и нативная разработка под iOS и watchOS</dd></div><div><dt>Период</dt><dd>2026 · HTML-прототипы → нативное приложение; отчёт о реализации на 7 июля 2026</dd></div><div><dt>Команда</dt><dd>Соло</dd></div><div><dt>Статус</dt><dd><span class="status status--built">Личный проект · MVP собран</span> рабочая нативная сборка; публичного релиза пока нет</dd></div><div><dt>Платформы</dt><dd>iPhone · Apple Watch · виджеты iOS и watchOS · Siri и Быстрые команды</dd></div><div><dt>Инструменты и стек</dt><dd>SwiftUI · SwiftData · HealthKit · WatchConnectivity · WidgetKit · App Intents · EventKit · экспорт PDF · XcodeGen, 14 Swift-пакетов</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="На этой странице">
+      <p class="toc__title">На этой странице</p>
+      <ol>
+                <li><a href="#idea" :class="{ 'is-active': active === 'idea' }">Задача и цели</a></li>
+                <li><a href="#principles" :class="{ 'is-active': active === 'principles' }">Принципы дизайна</a></li>
+                <li><a href="#process" :class="{ 'is-active': active === 'process' }">Процесс</a></li>
+                <li><a href="#iteration" :class="{ 'is-active': active === 'iteration' }">Аудиты и итерации</a></li>
+                <li><a href="#product" :class="{ 'is-active': active === 'product' }">Продукт</a></li>
+                <li><a href="#build" :class="{ 'is-active': active === 'build' }">Разработка</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Итоги</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="idea">
+        <h2>Задача, проблема и цели</h2>
+        <p class="lead">Большинство тайм-трекеров измеряют продуктивность — и незаметно заставляют чувствовать вину за каждый час, который не «работа». MindfulTime делает наоборот. Приложение построено вокруг КПТ-практики наблюдения за своими активностями и фиксирует <em>весь</em> день — работу, быт и отдых, — чтобы человек видел реалистичную картину того, куда ушли время и силы, а не список провалов.</p>
+<p><strong>Проблема.</strong> Продуктовая гипотеза: тревога «я ничего не делаю, а силы куда-то уходят» возникает не столько из-за реального бездействия, сколько из-за того, что не видно, куда уходит время. Обычные трекеры это усиливают: отдых выглядит пустой дырой, пропущенный план — провалом, забытый таймер — испорченными данными. Проект начался как <em>Activity Tracker</em> — простой дневник активностей, чтобы обсуждать день с психотерапевтом, — и вырос в нативное приложение для iPhone и Apple Watch.</p>
+<h3>Цели</h3>
+<ul>
+<li><strong>Сделать видимыми 100% дня</strong> — работа, быт и восстановление учитываются на равных; неучтённое время показывается мягким пробелом, а не ошибкой.</li>
+<li><strong>Сделать трекинг достаточно дешёвым для реальной жизни</strong> — 1–2 тапа на iPhone, один тап на часах, старт и стоп из виджетов и Siri и лёгкое восстановление постфактум, если таймер забыт.</li>
+<li><strong>Связать время с личными ценностями</strong>, которые называет сам человек, — а не с целями продуктивности.</li>
+<li><strong>Никогда не наказывать</strong> — никаких проваленных планов и серий, любую оценку можно пропустить.</li>
+<li><strong>Одна модель данных за всеми поверхностями</strong> — приложение, виджеты, часы и Siri всегда показывают одно и то же состояние.</li>
+</ul>
+<p>Количественные критерии успеха до разработки не задавались; метрики, которые нужно измерять после релиза, перечислены в конце кейса.</p>
+<p><em>MindfulTime — инструмент самонаблюдения, а не медицинский продукт. Гипотеза выше — продуктовая, а не клиническое утверждение.</em></p>
+      </section>
+            <section id="principles">
+        <h2>Принципы дизайна</h2>
+        <ul>
+<li><strong>Отдых — полноценная категория.</strong> Три категории — Вклад, Восстановление, Быт — у каждой свой цвет, одинаковый везде: от плиток до графиков и PDF.</li>
+<li><strong>Zero Coercion.</strong> Прошлые планы никогда не становятся «пропущенными» или «проваленными», серий нет, «Пропустить» — полноправное действие, а после дыхательной паузы никогда не появляется опросник.</li>
+<li><strong>Честные цифры без упрёка.</strong> Если на заявленную ценность не ушло ни минуты, приложение покажет 0% — нейтральными словами.</li>
+<li><strong>Постфактум — это нормально.</strong> Пробелы от трёх минут мягко показываются в ленте; тап по пробелу подставляет границы времени, но никогда не выбирает активность за человека. Режим «Вне радара» (30 мин / 1 ч / 2 ч) позволяет осознанно выйти из учёта, не оставляя пробела.</li>
+<li><strong>Спокойствие вместо тиканья.</strong> Главный сигнал идущей сессии — медленно «дышащая» иконка; живой счётчик лишь подтверждает, что переключение произошло.</li>
+<li><strong>Данные остаются на устройстве.</strong> Хранятся локально в SwiftData и покидают телефон только по желанию пользователя — например, PDF для терапевта или коуча.</li>
+</ul>
+      </section>
+            <section id="process">
+        <h2>От прототипа к нативному приложению</h2>
+        <p>Я работал короткими циклами: прототип → спецификация → нативная сборка → аудит работающей сборки → исправления.</p>
+<ol>
+<li><strong>HTML-прототипы</strong> (две версии), чтобы проработать основные сценарии: таймер, ленту, аналитику, ценности и часы.</li>
+<li><strong>Функциональная спецификация</strong>: четыре вкладки iPhone — Таймер, Лента, Аналитика, Настройки, — плюс companion для Apple Watch, каталог активностей, умный онбординг и мягкие уведомления.</li>
+<li><strong>Два Swift-MVP</strong> — функционально богатый монолит и чистая модульная версия — объединены в один продукт на модульной архитектуре.</li>
+<li><strong>Аудиты работающей сборки</strong> (5–7 июля 2026): продуктово-UX-аудит, продуктово-функциональный аудит, два код-ревью и план устранения восьми отклонений от продуктовой задумки — каждый превращён в приоритизированные исправления.</li>
+</ol>
+<aside class="callout callout--decision"><span class="callout__kind">Решение</span><strong class="callout__title">Тап ≠ старт на iPhone, один тап на часах</strong><div class="callout__body"><p>На iPhone тап по активности открывает шторку действий, а не запускает таймер: часто сначала хочется добавить пометку или настроить активность, а случайные старты подрывают доверие к данным. На часах — руки заняты, человек в движении — важнее скорость: быстрый список по времени суток, один тап для старта и разная хаптика для Вклада и Восстановления.</p></div></aside><aside class="callout callout--constraint"><span class="callout__kind">Ограничение</span><strong class="callout__title">«Готово» нужно было проверить</strong><div class="callout__body"><p>После слияния веток проект описывался как имеющий «0% технического долга» и готовый к App Store. Код-ревью показало, что он даже не компилировался: 11 групп ошибок компиляции в 8 из 15 модулей. Сборку восстановили, добавили CI на macOS-раннере (XcodeGen, сборка приложения, доменные тесты) — и с тех пор каждое «готово» проверялось по коду, а не по changelog.</p></div></aside>      </section>
+            <section id="iteration">
+        <h2>Что изменили аудиты</h2>
+        <p>Работа со сборкой вскрыла проблемы, которые не видны в статичном макете. Продуктово-UX-аудит нашёл общий корень: <strong>приложение прятало собственную философию</strong> — КПТ-ориентированный фундамент был в коде, но ни разу не объяснялся пользователю.</p>
+<ul>
+<li><strong>Онбординг 2.0.</strong> Старый двухшаговый мастер начинался с вопроса «Что отнимает у вас больше всего времени?» и сразу переходил к настройке. Новый поток начинается с пользы: зачем MindfulTime → профили жизни (работа, дети, учёба, быт, дорога) → стартовый набор из 8–10 активностей → шаг библиотеки → «Что для вас важно?» с пресетами ценностей. Любой шаг можно пропустить, а онбординг — пройти заново из настроек.</li>
+<li><strong>«Затраты» → «Вклад».</strong> Бухгалтерская метафора превращала восемь часов работы в день «в минусе» — прямо против обещания продукта; это почувствовал даже я как владелец продукта. Кандидатов сравнили по нейтральности, паре к «Восстановлению», краткости и переводимости на шесть языков; изменилось только отображаемое имя, сохранённый идентификатор остался ради совместимости данных.</li>
+<li><strong>Теги → Контекст.</strong> Теги можно было создать, но ни к чему не привязать, и их ничто не читало. Их скрыли, а затем пересобрали как контекст эпизода — его можно добавить к идущей сессии, в чек-ине или в редакторе, — и аналитика теперь сравнивает энергию по контексту.</li>
+</ul>
+<p>Функциональный аудит превратил восемь запросов владельца продукта в roadmap из трёх релизов: <strong>доверие</strong> (исправление чек-ина, контекст у идущей сессии, заметная дыхательная пауза, кнопка «Добавить план» внизу, эмодзи-клавиатура для иконок), <strong>данные</strong> (траектория настроения внутри сессии, повторяемые рутины) и <strong>интеллект</strong> (предиктивные подсказки). Все десять пунктов roadmap реализованы; редактирование всей серии рутины и переключатель напоминаний рутины пока открыты.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Решение</span><strong class="callout__title">Подсказывать, а не перетасовывать</strong><div class="callout__body"><p>Предиктивные подсказки могли бы переставлять основную сетку. Вместо этого они живут в отдельной полосе до трёх «пилюль» — «обычно в это время» плюс мягкий акцент на ценность, которой досталось мало времени, — поэтому сетка не двигается и моторная память сохраняется.</p></div></aside>      </section>
+            <section id="product">
+        <h2>Продукт</h2>
+        <ul>
+<li><strong>Таймер</strong> — текущая активность с живым счётчиком, сетка активностей с пользовательскими группами, полоса подсказок, короткие пометки, кнопка «Мысль» и заметная двухминутная дыхательная пауза.</li>
+<li><strong>Лента</strong> — день как сессии, мягкие пробелы, периоды «Вне радара», планы и мысли, со спарклайном настроения у каждой сессии; редактирование и добавление записей постфактум.</li>
+<li><strong>Аналитика</strong> — время по категориям и активностям, баланс ценностей, энергия и настроение по активностям и контексту. Показатель «Осознанность» — доля учтённого времени на активности, связанные с ценностями: внутренняя продуктовая метрика, а не клиническая шкала.</li>
+<li><strong>Планирование</strong> — планы и рутины в цикле «запланируй → сделай → сверь» (поведенческая активация), с опциональным импортом из календаря.</li>
+<li><strong>Необязательные самооценки</strong> — 5-балльный чек-ин настроения и энергии после сессий Вклада и Восстановления; opt-in срезы 1–10 для тревоги и настроения на часах (Digital Crown) или из виджета.</li>
+<li><strong>Apple Watch, виджеты, Siri</strong> — старт, стоп, дыхательная пауза, надиктованные мысли и чек-ины без открытия приложения.</li>
+</ul>
+<div class="shots shots--3"><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-home-screen.webp" data-alt="Таймер и выбор активностей MindfulTime" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="Таймер и выбор активностей MindfulTime" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-timeline-screen.webp" data-alt="Хронология активностей MindfulTime" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/mindful-timeline-screen.webp" alt="Хронология активностей MindfulTime" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-timeline-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-timeline-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-analytics-screen.webp" data-alt="Аналитика активностей MindfulTime" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/mindful-analytics-screen.webp" alt="Аналитика активностей MindfulTime" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-analytics-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-analytics-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure></div>      </section>
+            <section id="build">
+        <h2>Разработка</h2>
+        <p>Я собрал нативное приложение для iPhone и Apple Watch на одном общем доменном ядре: четыре таргета (iOS-приложение, iOS-виджеты, watchOS-приложение, виджеты часов) поверх 14 локальных Swift-пакетов — домен, данные, дизайн-система, сервисы для HealthKit, связи с часами, интентов и календаря и семь фича-модулей, которые никогда не импортируют друг друга.</p>
+<ul>
+<li><strong>SwiftData</strong> — локальное хранилище в App Group со схемой, совместимой с CloudKit (синхронизация подготовлена, но не включена). Пробелы никогда не хранятся — они всегда вычисляются из реальных событий.</li>
+<li><strong>Один движок сессий</strong> — единственное место, где меняется активное состояние; приложение, виджеты, часы и Siri — лишь входы в одни и те же правила.</li>
+<li><strong>WatchConnectivity</strong> — типизированные команды часы → iPhone (старт, стоп, мысль, чек-ин, дыхательная пауза) с ID для дедупликации и fallback через <code>transferUserInfo</code>, чтобы плохая связь не создавала дублей и не теряла данные.</li>
+<li><strong>HealthKit</strong> — импорт сна только на чтение (только фазы сна), дедупликация по ID записи; конфликтующая ручная сессия подрезается, но не удаляется.</li>
+<li><strong>WidgetKit</strong> — шесть iOS-виджетов (текущая активность со «Стоп», «Сейчас и далее», быстрый старт, два виджета настроения, SOS) плюс Smart Stack и компликации на часах — все читают один версионированный снапшот.</li>
+<li><strong>App Intents</strong> — пять интентов для Siri и Быстрых команд: старт, стоп, дыхательная пауза, чек-ин настроения, выбор активности.</li>
+<li><strong>Экспорт PDF</strong> — день, неделя, месяц или свой период, с группировкой по дням; сессии через полночь обрезаются по границам дня и не учитываются дважды.</li>
+<li><strong>EventKit</strong> — opt-in импорт календаря как планов, с дедупликацией и обновлением при переносе или удалении событий.</li>
+<li><strong>Локализация</strong> — String Catalogs на шести языках (RU, EN, DE, ES, PT, FR).</li>
+</ul>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Архитектура приложения: 4 таргета на 14 локальных Swift-пакетах"><strong class="ph__title">Архитектура приложения: 4 таргета на 14 локальных Swift-пакетах</strong></div></figure><aside class="callout callout--learning"><span class="callout__kind">Чему я научился</span><strong class="callout__title">Четыре способа завершить сессию, один путь для чек-ина</strong><div class="callout__body"><p>Чек-ин настроения и энергии иногда просто не появлялся. Разбор показал причину: он был привязан к одной кнопке «Стоп», а сессия может закончиться четырьмя путями — «Стоп», переключение активности, «Вне радара» или часы и Siri. Решение было столько же дизайнерским, сколько техническим: чек-ин переехал в единственный путь, которым заканчивается любая сессия, как персистентный «ожидающий чек-ин». Это закрыло все четыре пути сразу и стало основой для траектории настроения и контекста.</p></div></aside>      </section>
+            <section id="results">
+        <h2>Итоги</h2>
+        <p>MindfulTime — работающее нативное приложение для iPhone и Apple Watch с виджетами и Siri, задокументированное в отчёте о реализации на 7 июля 2026. Публично оно не выпущено, поэтому данных о пользователях, удержании или самочувствии нет — и кейс таких утверждений не делает.</p>
+<ul class="metrics"><li class="metric"><span class="metric__value">14</span><span class="metric__label">локальных Swift-пакетов</span><span class="metric__note">4 таргета приложения и расширений</span></li><li class="metric"><span class="metric__value">6</span><span class="metric__label">iOS-виджетов</span><span class="metric__note">плюс Smart Stack и компликации на часах</span></li><li class="metric"><span class="metric__value">30</span><span class="metric__label">активностей в каталоге</span><span class="metric__note">онбординг собирает стартовый набор из 8–10</span></li><li class="metric"><span class="metric__value">64/64</span><span class="metric__label">доменных юнит-тестов проходят</span><span class="metric__note">плюс 10/10 тестов связи; локальный прогон, 7 июля 2026</span></li></ul><h3>Что сделано</h3>
+<ul>
+<li><strong>Основной цикл:</strong> таймер, лента с мягкими пробелами и постфактум-записями, режим «Вне радара», аналитика по категориям, активностям и личным ценностям.</li>
+<li><strong>Слой самонаблюдения:</strong> необязательный чек-ин настроения/энергии, траектория настроения внутри сессии, контекст, фиксация автоматических мыслей, opt-in срезы 1–10, двухминутная дыхательная пауза.</li>
+<li><strong>Поведенческая активация:</strong> планы, рутины, импорт календаря, утренние и вечерние напоминания.</li>
+<li><strong>Все поверхности на одной модели:</strong> виджеты, часы, Smart Stack, компликации, Siri и Быстрые команды, диплинки, импорт сна из HealthKit, экспорт PDF, шесть языков.</li>
+<li><strong>Задокументированный след решений:</strong> два продуктовых аудита, два код-ревью и план устранения отклонений; все десять пунктов функционального roadmap реализованы.</li>
+</ul>
+<h3>Статус валидации</h3>
+<ul>
+<li>Нет публичного релиза, пользователей, данных об удержании или самочувствии — и нет утверждений о терапевтическом эффекте.</li>
+<li>Ещё не проверено на реальном устройстве: Smart Stack при заблокированном iPhone, хаптика дыхания с опущенным запястьем, интерактивные виджеты на экране блокировки.</li>
+<li>Известные ограничения: часы — companion, а не самостоятельное приложение; настоящего состояния паузы пока нет; тесты слоя данных и view-моделей не запускаются в CI; полный проход по локализации не завершён; продакшен-идентификаторы и CloudKit ещё нужно настроить.</li>
+</ul>
+<h3>Что я буду измерять после релиза</h3>
+<p>Завершение онбординга и время до первой сессии; сессии на активный день; долю дней с постфактум-записью; долю заполненных и пропущенных чек-инов; использование личных ценностей; конверсию планов в сессии; старты из виджетов, с часов и через Siri; экспорт PDF; долю сессий без сбоев.</p>
+      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Следующий кейс">
+    <a href="/portfolio/ru/work/competitive-progression/">
+      <div class="next__preview">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/clash-games-screen.webp" alt="Мобильный каталог игр Clash Paradise" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/clash-games-screen-640.webp 640w, /portfolio/assets/img/cases/clash-games-screen.webp 720w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="720" height="1559"></figure>      </div>
+      <div class="next__copy">
+        <span>Следующий кейс</span>
+        <strong>Концепция прогрессии для Clash Paradise: уровни, достижения и награды</strong>
+        <span>PLAYT.net · Clash Paradise · 2023–2025</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Наверх ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/ru/imprint/">Impressum (выходные данные)</a>
+        <a href="/portfolio/ru/privacy/">Конфиденциальность</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Закрыть ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

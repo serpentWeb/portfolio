@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MindfulTime: Zeiterfassung ohne schlechtes Gewissen – Roman Blagov</title>
+  <meta name="description" content="Case Study: MindfulTime, eine KVT-orientierte Zeiterfassungs-App für iPhone und Apple Watch, in der Erholung zählt – Produktdesign, UX-Audits und native SwiftUI-Umsetzung.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/de/work/mindfultime/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/mindfultime/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/mindfultime/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/mindfultime/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/mindfultime/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="MindfulTime: Zeiterfassung ohne schlechtes Gewissen – Roman Blagov">
+  <meta property="og:description" content="Case Study: MindfulTime, eine KVT-orientierte Zeiterfassungs-App für iPhone und Apple Watch, in der Erholung zählt – Produktdesign, UX-Audits und native SwiftUI-Umsetzung.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/de/work/mindfultime/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/mindful-home-screen.webp">  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "MindfulTime: Zeiterfassung ohne schlechtes Gewissen",
+            "description": "Case Study: MindfulTime, eine KVT-orientierte Zeiterfassungs-App für iPhone und Apple Watch, in der Erholung zählt – Produktdesign, UX-Audits und native SwiftUI-Umsetzung.",
+            "inLanguage": "de",
+            "url": "https://serpentweb.github.io/portfolio/de/work/mindfultime/",
+            "keywords": "iOS & watchOS, Verhaltensdesign, SwiftUI, End-to-End",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/de/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Projekte",
+                    "item": "https://serpentweb.github.io/portfolio/de/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "MindfulTime: Zeiterfassung ohne schlechtes Gewissen",
+                    "item": "https://serpentweb.github.io/portfolio/de/work/mindfultime/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/de/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/de/#work" @click="menu = false">Projekte</a>
+        <a href="/portfolio/de/#approach" @click="menu = false">Arbeitsweise</a>
+        <a href="/portfolio/de/#about" @click="menu = false">Über mich</a>
+        <a href="/portfolio/de/#contact" @click="menu = false">Kontakt</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/mindfultime/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang is-current" href="/portfolio/de/work/mindfultime/" hreflang="de" lang="de"
+           title="Deutsch" aria-current="true">DE</a>
+                <a class="lang" href="/portfolio/ru/work/mindfultime/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menü">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/de/#work">← Alle Projekte</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Side project · 2026</p>
+        <h1>MindfulTime: Zeiterfassung ohne schlechtes Gewissen</h1>
+        <p class="case__lede">Eine native App für iPhone &amp; Apple Watch, die das KVT-Aktivitätenprotokoll auf Zeiterfassung überträgt: Erholung zählt, nichts ist ein Versagen. Solo gestaltet und in SwiftUI gebaut – mit Widgets, Siri und HealthKit.</p>
+        <ul class="tags"><li>iOS &amp; watchOS</li><li>Verhaltensdesign</li><li>SwiftUI</li><li>End-to-End</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-home-screen.webp" data-alt="MindfulTime: Timer und Aktivitätsauswahl" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="MindfulTime: Timer und Aktivitätsauswahl" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Originalscreen aus dem lokalen Figma-Archiv exportiert.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Rolle</dt><dd>Solo: Produkt, UX/UI und native Umsetzung für iOS & watchOS</dd></div><div><dt>Zeitraum</dt><dd>2026 · HTML-Prototypen → native App; Implementierungsbericht mit Stand 7. Juli 2026</dd></div><div><dt>Team</dt><dd>Solo</dd></div><div><dt>Status</dt><dd><span class="status status--built">Eigenprojekt · MVP gebaut</span> lauffähiger nativer Build; noch kein öffentliches Release</dd></div><div><dt>Plattformen</dt><dd>iPhone · Apple Watch · iOS- & watchOS-Widgets · Siri & Kurzbefehle</dd></div><div><dt>Tools &amp; Stack</dt><dd>SwiftUI · SwiftData · HealthKit · WatchConnectivity · WidgetKit · App Intents · EventKit · PDF-Export · XcodeGen, 14 Swift-Pakete</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="Auf dieser Seite">
+      <p class="toc__title">Auf dieser Seite</p>
+      <ol>
+                <li><a href="#idea" :class="{ 'is-active': active === 'idea' }">Aufgabe &amp; Ziele</a></li>
+                <li><a href="#principles" :class="{ 'is-active': active === 'principles' }">Designprinzipien</a></li>
+                <li><a href="#process" :class="{ 'is-active': active === 'process' }">Prozess</a></li>
+                <li><a href="#iteration" :class="{ 'is-active': active === 'iteration' }">Audits &amp; Iteration</a></li>
+                <li><a href="#product" :class="{ 'is-active': active === 'product' }">Das Produkt</a></li>
+                <li><a href="#build" :class="{ 'is-active': active === 'build' }">Umsetzung</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Ergebnisse</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="idea">
+        <h2>Aufgabe, Problem und Ziele</h2>
+        <p class="lead">Die meisten Zeiterfassungs-Apps messen Produktivität – und erzeugen leise ein schlechtes Gewissen für jede Stunde, die nicht „Arbeit“ ist. MindfulTime macht das Gegenteil. Die App baut auf der KVT-Praxis des Aktivitätenprotokolls auf und erfasst <em>den ganzen</em> Tag – Arbeit, Haushalt und Erholung –, damit ein realistisches Bild entsteht, wohin Zeit und Energie gegangen sind, statt einer Liste von Versäumnissen.</p>
+<p><strong>Das Problem.</strong> Die Produkthypothese: Das ängstliche Gefühl „Ich tue nichts, und trotzdem ist meine Energie weg“ entsteht weniger durch tatsächliche Untätigkeit als dadurch, dass man nicht sieht, wohin die Zeit geflossen ist. Klassische Tracker verstärken das – Erholung erscheint als leeres Loch, ein ausgelassener Plan als Versagen, ein vergessener Timer als schlechte Daten. Das Projekt begann als <em>Activity Tracker</em>, ein einfaches Tagesprotokoll für Sitzungen bei einer Psychotherapeutin oder einem Psychotherapeuten, und wurde zu einer nativen App für iPhone und Apple Watch.</p>
+<h3>Ziele</h3>
+<ul>
+<li><strong>100 % des Tages sichtbar machen</strong> – Arbeit, Haushalt und Erholung zählen gleich; nicht erfasste Zeit erscheint als sanfte Lücke, nicht als Fehler.</li>
+<li><strong>Erfassen so leicht machen, dass es im Alltag funktioniert</strong> – 1–2 Taps auf dem iPhone, ein Tap auf der Watch, Start und Stopp per Widget und Siri und einfaches Nachtragen, wenn der Timer vergessen wurde.</li>
+<li><strong>Zeit mit persönlichen Werten verbinden</strong>, die die Person selbst benennt – nicht mit Produktivitätszielen.</li>
+<li><strong>Niemals bestrafen</strong> – keine gescheiterten Pläne, keine Streaks, jede Bewertung überspringbar.</li>
+<li><strong>Ein Datenmodell hinter allen Oberflächen</strong> – App, Widgets, Watch und Siri zeigen immer denselben Zustand.</li>
+</ul>
+<p>Vor dem Build wurden keine quantitativen Erfolgskriterien festgelegt; die Kennzahlen für die Zeit nach dem Release stehen am Ende dieser Case Study.</p>
+<p><em>MindfulTime ist ein Werkzeug zur Selbstreflexion, kein Medizinprodukt. Die Hypothese oben ist eine Produkthypothese, keine klinische Aussage.</em></p>
+      </section>
+            <section id="principles">
+        <h2>Designprinzipien</h2>
+        <ul>
+<li><strong>Erholung ist eine vollwertige Kategorie.</strong> Drei Kategorien – Einsatz, Erholung, Haushalt – mit je einer Farbe, die überall gleich verwendet wird: von den Kacheln über die Diagramme bis zum PDF.</li>
+<li><strong>Zero Coercion.</strong> Vergangene Pläne werden nie zu „verpasst“ oder „gescheitert“, es gibt keine Streaks, „Überspringen“ ist eine gleichwertige Aktion, und auf die Atempause folgt nie ein Fragebogen.</li>
+<li><strong>Ehrliche Zahlen ohne Vorwurf.</strong> Floss keine Zeit in einen genannten Wert, zeigt die App 0 % – in neutralen Worten.</li>
+<li><strong>Nachtragen ist normal.</strong> Lücken ab drei Minuten erscheinen sanft in der Zeitleiste; ein Tap darauf füllt den Zeitraum vor, wählt aber nie die Aktivität für die Person. „Offline“ (30 Min. / 1 Std. / 2 Std.) erlaubt eine bewusste Tracking-Pause, ohne eine Lücke zu hinterlassen.</li>
+<li><strong>Ruhig statt tickend.</strong> Ein langsam „atmendes“ Icon ist das Hauptsignal für eine laufende Sitzung; der Live-Zähler bestätigt nur, dass der Wechsel geklappt hat.</li>
+<li><strong>Deine Daten bleiben auf dem Gerät.</strong> Lokal mit SwiftData gespeichert; sie verlassen das Telefon nur auf eigenen Wunsch – etwa als PDF für Therapeutin oder Coach.</li>
+</ul>
+      </section>
+            <section id="process">
+        <h2>Vom Prototyp zur nativen App</h2>
+        <p>Ich habe in kurzen Schleifen gearbeitet: Prototyp → Spezifikation → nativer Build → Audit des laufenden Builds → Fix.</p>
+<ol>
+<li><strong>HTML-Prototypen</strong> (zwei Versionen), um die Kernabläufe zu klären: Timer, Zeitleiste, Analyse, Werte und die Watch.</li>
+<li><strong>Eine funktionale Spezifikation</strong>: vier iPhone-Tabs – Timer, Zeitleiste, Analyse, Einstellungen – plus Apple-Watch-Companion, Aktivitätenkatalog, smartes Onboarding und sanfte Benachrichtigungen.</li>
+<li><strong>Zwei Swift-MVPs</strong> – ein funktionsreicher Monolith und eine saubere modulare Version – zu einem Produkt auf der modularen Architektur zusammengeführt.</li>
+<li><strong>Audits des laufenden Builds</strong> (5.–7. Juli 2026): ein Produkt-/UX-Audit, ein Produkt-/Feature-Audit, zwei Code-Reviews und ein Plan für acht Abweichungen von der Produktidee – jeweils in priorisierte Fixes übersetzt.</li>
+</ol>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Tap ≠ Start auf dem iPhone, ein Tap auf der Watch</strong><div class="callout__body"><p>Auf dem iPhone öffnet ein Tap auf eine Aktivität ein Aktionsmenü, statt den Timer zu starten: Oft will man zuerst eine Notiz hinzufügen oder die Aktivität anpassen, und versehentliche Starts zerstören das Vertrauen in die Daten. Auf der Watch – Hände voll, unterwegs – gewinnt Geschwindigkeit: eine Schnellauswahl nach Tageszeit, ein Tap zum Starten und unterschiedliche Haptik für Einsatz und Erholung.</p></div></aside><aside class="callout callout--constraint"><span class="callout__kind">Rahmenbedingung</span><strong class="callout__title">„Fertig“ musste überprüft werden</strong><div class="callout__body"><p>Nach dem Merge hieß es, das Projekt habe „0 % technische Schulden“ und sei bereit für den App Store. Ein Code-Review zeigte: Es kompilierte nicht einmal – 11 Gruppen von Compilerfehlern in 8 von 15 Modulen. Der Build wurde wiederhergestellt, CI auf einem macOS-Runner ergänzt (XcodeGen, App-Build, Domain-Tests) – und ab da wurde jedes „fertig“ am Code geprüft, nicht am Changelog.</p></div></aside>      </section>
+            <section id="iteration">
+        <h2>Was die Audits verändert haben</h2>
+        <p>Die Nutzung des Builds brachte Probleme zutage, die ein statisches Mockup nicht zeigt. Das Produkt-/UX-Audit fand eine gemeinsame Ursache: <strong>Die App versteckte ihre eigene Philosophie</strong> – das KVT-orientierte Fundament war im Code vorhanden, wurde den Nutzenden aber nie erklärt.</p>
+<ul>
+<li><strong>Onboarding 2.0.</strong> Der alte zweistufige Assistent begann mit „Was nimmt die meiste Zeit Ihrer Woche ein?“ und ging direkt zur Einrichtung. Der neue Ablauf stellt den Nutzen an den Anfang: warum MindfulTime → Lebensprofile (Arbeit, Kinder, Studium, Haushalt, Pendeln) → ein Startset aus 8–10 Aktivitäten → ein Bibliotheksschritt → „Was ist Ihnen wichtig?“ mit Werte-Vorlagen. Jeder Schritt ist überspringbar, der Ablauf lässt sich in den Einstellungen erneut starten.</li>
+<li><strong>„Ausgaben“ → „Einsatz“.</strong> Die Buchhaltungsmetapher ließ acht Stunden Arbeit wie einen Tag „im Minus“ aussehen – das Gegenteil des Produktversprechens; selbst ich als Product Owner habe das gespürt. Kandidaten wurden nach Neutralität, Paarbildung mit „Erholung“, Kürze und Übersetzbarkeit in sechs Sprachen verglichen; geändert wurde nur der Anzeigename, der gespeicherte Bezeichner blieb aus Gründen der Datenkompatibilität.</li>
+<li><strong>Tags → Kontext.</strong> Tags ließen sich anlegen, aber an nichts hängen und wurden nirgends gelesen. Sie wurden ausgeblendet und dann als Kontext einer Episode neu gebaut – an einer laufenden Sitzung, im Check-in oder im Editor –, und die Analyse vergleicht nun die Energie nach Kontext.</li>
+</ul>
+<p>Das Feature-Audit machte aus acht Wünschen des Product Owners eine Roadmap in drei Releases: <strong>Vertrauen</strong> (Check-in-Fix, Kontext an der laufenden Sitzung, gut sichtbare Atempause, Button „Plan hinzufügen“ unten, Emoji-Tastatur für Icons), <strong>Daten</strong> (Stimmungsverlauf innerhalb einer Sitzung, wiederkehrende Routinen) und <strong>Intelligenz</strong> (vorausschauende Vorschläge). Alle zehn Roadmap-Punkte wurden umgesetzt; das Bearbeiten einer ganzen Routinen-Serie und der Schalter für Routinen-Erinnerungen sind noch offen.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Vorschlagen statt umsortieren</strong><div class="callout__body"><p>Vorausschauende Vorschläge hätten das Hauptraster umsortieren können. Stattdessen stehen sie in einer eigenen Leiste mit bis zu drei Pills – „meist um diese Zeit“ plus ein sanfter Hinweis auf einen Wert, der wenig Zeit bekommen hat –, damit das Raster stabil bleibt und das motorische Gedächtnis erhalten bleibt.</p></div></aside>      </section>
+            <section id="product">
+        <h2>Das Produkt</h2>
+        <ul>
+<li><strong>Timer</strong> – aktuelle Aktivität mit Live-Zähler, Aktivitätenraster mit eigenen Gruppen, Vorschlagsleiste, Kurznotizen, ein „Gedanke“-Button und eine gut sichtbare 2-Minuten-Atempause.</li>
+<li><strong>Zeitleiste</strong> – der Tag als Sitzungen, sanfte Lücken, Offline-Zeiten, Pläne und Gedanken, mit Stimmungs-Sparkline pro Sitzung; Einträge nachträglich bearbeiten oder hinzufügen.</li>
+<li><strong>Analyse</strong> – Zeit nach Kategorie und Aktivität, Werte-Balance, Energie und Stimmung nach Aktivität und Kontext. Die „Achtsamkeits“-Kennzahl ist der Anteil der erfassten Zeit für wertegebundene Aktivitäten – eine interne Produktkennzahl, keine klinische Skala.</li>
+<li><strong>Planung</strong> – Pläne und Routinen im Kreislauf planen → tun → abgleichen (Verhaltensaktivierung), optional mit Kalenderimport.</li>
+<li><strong>Optionale Selbst-Check-ins</strong> – ein 5-stufiger Check-in zu Stimmung und Energie nach Einsatz- und Erholungssitzungen; optionale 1–10-Check-ins zu Anspannung und Stimmung auf der Watch (Digital Crown) oder per Widget.</li>
+<li><strong>Apple Watch, Widgets, Siri</strong> – Start, Stopp, Atempause, diktierte Gedanken und Check-ins, ohne die App zu öffnen.</li>
+</ul>
+<div class="shots shots--3"><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-home-screen.webp" data-alt="MindfulTime: Timer und Aktivitätsauswahl" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="MindfulTime: Timer und Aktivitätsauswahl" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Originalscreen aus dem lokalen Figma-Archiv exportiert.</figcaption></figure><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-timeline-screen.webp" data-alt="MindfulTime: Aktivitätsverlauf" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/mindful-timeline-screen.webp" alt="MindfulTime: Aktivitätsverlauf" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-timeline-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-timeline-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Originalscreen aus dem lokalen Figma-Archiv exportiert.</figcaption></figure><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/mindful-analytics-screen.webp" data-alt="MindfulTime: Aktivitätsanalyse" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/mindful-analytics-screen.webp" alt="MindfulTime: Aktivitätsanalyse" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-analytics-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-analytics-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></button><figcaption>Originalscreen aus dem lokalen Figma-Archiv exportiert.</figcaption></figure></div>      </section>
+            <section id="build">
+        <h2>Umsetzung</h2>
+        <p>Ich habe die App nativ für iPhone und Apple Watch auf einem gemeinsamen Domain-Kern gebaut: vier Targets (iOS-App, iOS-Widgets, watchOS-App, Watch-Widgets) auf 14 lokalen Swift-Paketen – Domain, Daten, Designsystem, Services für HealthKit, Connectivity, Intents und Kalender sowie sieben Feature-Module, die sich nie gegenseitig importieren.</p>
+<ul>
+<li><strong>SwiftData</strong> – lokaler Speicher in einer App Group mit CloudKit-kompatiblem Schema (Sync vorbereitet, nicht aktiviert). Lücken werden nie gespeichert, sondern immer aus realen Ereignissen abgeleitet.</li>
+<li><strong>Eine Session-Engine</strong> – der einzige Ort, der den aktiven Zustand ändert; App, Widgets, Watch und Siri sind Einstiegspunkte in dieselben Regeln.</li>
+<li><strong>WatchConnectivity</strong> – typisierte Befehle Watch → iPhone (Start, Stopp, Gedanke, Check-in, Atempause) mit Befehls-IDs zur Deduplizierung und <code>transferUserInfo</code>-Fallback, damit eine schlechte Verbindung weder Duplikate noch Datenverlust erzeugt.</li>
+<li><strong>HealthKit</strong> – reiner Lese-Import von Schlaf (nur Schlafphasen), dedupliziert per Sample-ID; eine kollidierende manuelle Sitzung wird gekürzt, nie gelöscht.</li>
+<li><strong>WidgetKit</strong> – sechs iOS-Widgets (aktuelle Aktivität mit Stopp, Jetzt &amp; Als Nächstes, Schnellstart, zwei Stimmungs-Widgets, SOS) plus Smart Stack und Komplikationen auf der Watch, alle auf Basis eines versionierten Snapshots.</li>
+<li><strong>App Intents</strong> – fünf Intents für Siri und Kurzbefehle: Start, Stopp, Atempause, Stimmungs-Check-in, Aktivitätsauswahl.</li>
+<li><strong>PDF-Export</strong> – Tag, Woche, Monat oder eigener Zeitraum, nach Tagen gruppiert; Sitzungen über Mitternacht werden abgeschnitten, damit sie nie doppelt zählen.</li>
+<li><strong>EventKit</strong> – optionaler Kalenderimport als Pläne, dedupliziert und aktualisiert, wenn Termine verschoben oder gelöscht werden.</li>
+<li><strong>Lokalisierung</strong> – String Catalogs in sechs Sprachen (RU, EN, DE, ES, PT, FR).</li>
+</ul>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="App-Architektur: 4 Targets auf 14 lokalen Swift-Paketen"><strong class="ph__title">App-Architektur: 4 Targets auf 14 lokalen Swift-Paketen</strong></div></figure><aside class="callout callout--learning"><span class="callout__kind">Was ich gelernt habe</span><strong class="callout__title">Vier Wege, eine Sitzung zu beenden, ein Pfad für den Check-in</strong><div class="callout__body"><p>Der Check-in zu Stimmung und Energie erschien manchmal einfach nicht. Die Analyse zeigte, warum: Er hing an einem einzigen Stopp-Button, während eine Sitzung auf vier Wegen enden kann – Stopp, Aktivitätswechsel, Offline-Modus oder über Watch und Siri. Die Lösung war ebenso eine Designentscheidung wie ein Code-Fix: Der Check-in wanderte in den einen Pfad, über den jede Sitzung endet, als persistenter „ausstehender Check-in“. Das schloss alle vier Wege auf einmal und wurde zur Basis für Stimmungsverläufe und Kontext.</p></div></aside>      </section>
+            <section id="results">
+        <h2>Ergebnisse</h2>
+        <p>MindfulTime ist eine lauffähige native App für iPhone und Apple Watch mit Widgets und Siri, dokumentiert in einem Implementierungsbericht mit Stand 7. Juli 2026. Sie ist nicht öffentlich veröffentlicht; daher gibt es keine Daten zu Nutzenden, Retention oder Wohlbefinden – und diese Case Study behauptet auch keine.</p>
+<ul class="metrics"><li class="metric"><span class="metric__value">14</span><span class="metric__label">lokale Swift-Pakete</span><span class="metric__note">4 App- und Extension-Targets</span></li><li class="metric"><span class="metric__value">6</span><span class="metric__label">iOS-Widgets</span><span class="metric__note">plus Smart Stack und Komplikationen auf der Watch</span></li><li class="metric"><span class="metric__value">30</span><span class="metric__label">Aktivitäten im Katalog</span><span class="metric__note">das Onboarding stellt ein Startset aus 8–10 zusammen</span></li><li class="metric"><span class="metric__value">64/64</span><span class="metric__label">Domain-Unit-Tests bestanden</span><span class="metric__note">plus 10/10 Connectivity-Tests; lokaler Lauf, 7. Juli 2026</span></li></ul><h3>Was geliefert wurde</h3>
+<ul>
+<li><strong>Kernschleife:</strong> Timer, Zeitleiste mit sanften Lücken und Nachtragen, Offline-Modus, Analyse nach Kategorie, Aktivität und persönlichem Wert.</li>
+<li><strong>Ebene der Selbstreflexion:</strong> optionaler Check-in zu Stimmung/Energie, Stimmungsverlauf innerhalb einer Sitzung, Kontext, Erfassen automatischer Gedanken, optionale 1–10-Check-ins, 2-Minuten-Atempause.</li>
+<li><strong>Verhaltensaktivierung:</strong> Pläne, Routinen, Kalenderimport, Impulse am Morgen und Abend.</li>
+<li><strong>Alle Oberflächen auf einem Modell:</strong> Widgets, Watch, Smart Stack, Komplikationen, Siri und Kurzbefehle, Deep Links, Schlafimport aus HealthKit, PDF-Export, sechs Sprachen.</li>
+<li><strong>Dokumentierte Entscheidungsspur:</strong> zwei Produkt-Audits, zwei Code-Reviews und ein Abweichungsplan; alle zehn Punkte der Feature-Roadmap umgesetzt.</li>
+</ul>
+<h3>Validierungsstand</h3>
+<ul>
+<li>Kein öffentliches Release, keine Nutzenden, keine Ergebnisse zu Retention oder Wohlbefinden – und keine Behauptung einer therapeutischen Wirkung.</li>
+<li>Noch nicht auf einem echten Gerät geprüft: Smart Stack bei gesperrtem iPhone, Atem-Haptik bei gesenktem Handgelenk, interaktive Sperrbildschirm-Widgets.</li>
+<li>Bekannte Grenzen: Die Watch ist ein Companion, nicht eigenständig; es gibt noch keinen echten Pausenzustand; Tests der Daten- und ViewModel-Schicht laufen nicht in CI; der Lokalisierungs-Durchlauf ist unvollständig; Produktions-IDs und CloudKit müssen noch eingerichtet werden.</li>
+</ul>
+<h3>Was ich nach dem Release messen werde</h3>
+<p>Abschlussrate des Onboardings und Zeit bis zur ersten Sitzung; Sitzungen pro aktivem Tag; Anteil der Tage mit nachgetragenem Eintrag; Check-in-Abschluss vs. Überspringen; Nutzung persönlicher Werte; Umwandlung von Plänen in Sitzungen; Starts über Widgets, Watch und Siri; PDF-Exporte; absturzfreie Sitzungen.</p>
+      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Nächstes Projekt">
+    <a href="/portfolio/de/work/competitive-progression/">
+      <div class="next__preview">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/clash-games-screen.webp" alt="Clash Paradise: mobiler Spielekatalog" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/clash-games-screen-640.webp 640w, /portfolio/assets/img/cases/clash-games-screen.webp 720w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="720" height="1559"></figure>      </div>
+      <div class="next__copy">
+        <span>Nächstes Projekt</span>
+        <strong>Progressionskonzept für Clash Paradise: Level, Achievements und Belohnungen</strong>
+        <span>PLAYT.net · Clash Paradise · 2023–2025</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Nach oben ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/de/impressum/">Impressum</a>
+        <a href="/portfolio/de/datenschutz/">Datenschutz</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Schließen ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

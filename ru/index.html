@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Роман Благов — Senior Product Designer и Design Engineer</title>
+  <meta name="description" content="Продуктовый дизайнер, который сам собирает то, что проектирует: страховые заявки, дизайн-системы, аналитика и игровые механики.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/ru/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Роман Благов — Senior Product Designer и Design Engineer">
+  <meta property="og:description" content="Продуктовый дизайнер, который сам собирает то, что проектирует: страховые заявки, дизайн-системы, аналитика и игровые механики.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/ru/">
+    <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Roman Blagov",
+    "jobTitle": "Senior Product Designer",
+    "url": "https://serpentweb.github.io/portfolio/ru/",
+    "email": "mailto:hello@example.com",
+    "sameAs": [
+        "https://www.linkedin.com/in/your-profile"
+    ],
+    "knowsLanguage": [
+        "ru",
+        "de",
+        "en"
+    ],
+    "knowsAbout": [
+        "Product design",
+        "UX research",
+        "Design systems",
+        "Design tokens",
+        "Front-end development",
+        "Alpine.js",
+        "React",
+        "SwiftUI",
+        "Web analytics",
+        "SEO"
+    ]
+}</script>
+  </head>
+<body class="page-home" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+  <div class="hero-backdrop" aria-hidden="true"></div>  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/ru/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/ru/#work" @click="menu = false">Проекты</a>
+        <a href="/portfolio/ru/#approach" @click="menu = false">Как я работаю</a>
+        <a href="/portfolio/ru/#about" @click="menu = false">Обо мне</a>
+        <a href="/portfolio/ru/#contact" @click="menu = false">Контакты</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang" href="/portfolio/de/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang is-current" href="/portfolio/ru/" hreflang="ru" lang="ru"
+           title="Русский" aria-current="true">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Меню">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<section class="stage" id="top" x-data="stage">
+  <div class="stage__pin">
+    <div class="stage__card">
+      <span class="stage__glow" aria-hidden="true"></span>
+      <span class="stage__mark" aria-hidden="true">Blagov</span>
+
+      <h1 class="stage__title">
+        <span class="stage__a">Проектирую цифровые сервисы</span>
+        <span class="stage__b">и сам их собираю</span>
+      </h1>
+
+      <div class="stage__photo">
+        <img class="stage__img" src="/portfolio/assets/img/portrait.webp" alt="Roman Blagov" width="1120" height="1400" srcset="/portfolio/assets/img/portrait-640.webp 640w, /portfolio/assets/img/portrait.webp 1120w" sizes="(min-width: 960px) 640px, (min-width: 640px) 520px, 90vw" loading="eager" fetchpriority="high" decoding="async">        <div class="stage__shadow" aria-hidden="true"><img class="stage__img" src="/portfolio/assets/img/portrait.webp" alt="" width="1120" height="1400" srcset="/portfolio/assets/img/portrait-640.webp 640w, /portfolio/assets/img/portrait.webp 1120w" sizes="(min-width: 960px) 640px, (min-width: 640px) 520px, 90vw" loading="eager" fetchpriority="high" decoding="async"></div>
+      </div>
+
+      <div class="stage__panel">
+        <p class="stage__lede">Привет, я Роман Благов, продуктовый дизайнер с 6+ годами опыта исследований, проектирования продуктов и дизайн-систем в B2C и B2B2C сервисах.</p>
+        <div class="stage__cta">
+          <a class="btn btn--light" href="#work">Смотреть проекты</a>
+          <a class="btn btn--ghost" href="#contact">Контакты</a>        </div>
+
+      </div>
+
+      <div class="stage__foot">
+        <span><small>Автор</small><b>Roman Blagov</b>Продуктовый дизайнер в Германии</span>
+        <span class="r"><small>Сейчас</small><b>Care Concept AG</b>единственный дизайнер: исследования, UI, фронтенд</span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"></div>
+
+<section class="marquee" aria-label="Инструменты и методы, с которыми я работаю">
+  <div class="marquee__viewport">
+    <ul class="marquee__track">
+            <li>Figma</li>
+            <li>FigJam</li>
+            <li>Framer</li>
+            <li>Mixpanel</li>
+            <li>Matomo</li>
+            <li>Jobs to be Done</li>
+            <li>Lean Canvas</li>
+            <li>Юзабилити-тесты</li>
+            <li>Опросы игроков</li>
+            <li>Journey mapping</li>
+            <li>Дизайн-токены</li>
+            <li>SwiftUI</li>
+            <li>React</li>
+            <li>Alpine.js</li>
+            <li>PHP</li>
+            <li>JavaScript</li>
+            <li aria-hidden="true">Figma</li>
+            <li aria-hidden="true">FigJam</li>
+            <li aria-hidden="true">Framer</li>
+            <li aria-hidden="true">Mixpanel</li>
+            <li aria-hidden="true">Matomo</li>
+            <li aria-hidden="true">Jobs to be Done</li>
+            <li aria-hidden="true">Lean Canvas</li>
+            <li aria-hidden="true">Юзабилити-тесты</li>
+            <li aria-hidden="true">Опросы игроков</li>
+            <li aria-hidden="true">Journey mapping</li>
+            <li aria-hidden="true">Дизайн-токены</li>
+            <li aria-hidden="true">SwiftUI</li>
+            <li aria-hidden="true">React</li>
+            <li aria-hidden="true">Alpine.js</li>
+            <li aria-hidden="true">PHP</li>
+            <li aria-hidden="true">JavaScript</li>
+          </ul>
+  </div>
+  <p class="marquee__caption wrap">Инструменты и методы, с которыми я работаю</p>
+</section>
+
+<section id="work" class="work wrap">
+  <div class="section-head">
+    <h2>Избранные проекты</h2>
+    <p>У каждого кейса указан статус: запущен, завершён, в работе, внедряется, собран или концепт.</p>
+  </div>
+
+    <ol class="cards">
+        <li class="card card--featured">
+      <a class="card__link" href="/portfolio/ru/work/email-campaign-builder/">
+        <div class="card__media">
+        <figure class="shot shot--contain"><img src="/portfolio/assets/img/cases/eb-modern-canvas.webp" alt="Mail Editor v3.1 с библиотекой блоков, панелью Layers, холстом письма и свойствами блока" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-modern-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-modern-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></figure>          <span class="status status--shipped">Запущено</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026</span>
+          </div>
+          <h3 class="card__title">Внутренний конструктор email-рассылок</h3>
+          <p class="card__teaser">Как я увидел проблему в рабочем процессе создания рассылок и спроектировал конструктор, снизивший операционные риски.</p>
+          <ul class="tags"><li>Продуктовый дискавери</li><li>Внутренние инструменты</li><li>UX/UI</li><li>Design engineering</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/insurance-design-system/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Единая дизайн-система для страхового сайта, заявок и рассылок" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Иллюстративный экран — оригинал будет добавлен позже.</figcaption></figure>          <span class="status status--in-progress">В работе · частично запущено</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026</span>
+          </div>
+          <h3 class="card__title">Единая дизайн-система для страхового сайта, заявок и рассылок</h3>
+          <p class="card__teaser">Основа единой дизайн-системы для разросшегося PHP-сайта, онлайн-заявок и рассылок — архитектура CSS/PHP, готовая к токенам, и путь миграции, который не должен ломать работающие формы.</p>
+          <ul class="tags"><li>Дизайн-системы</li><li>Дизайн-токены</li><li>Архитектура фронтенда</li><li>Design engineering</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/player-research/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-gaming-photo.webp" alt="Иллюстративная фотография соревновательного гейминга" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-gaming-photo-640.webp 640w, /portfolio/assets/img/cases/case-gaming-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>          <span class="status status--done">Завершено</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>PLAYT.net · Clash Paradise · 2024–2025</span>
+          </div>
+          <h3 class="card__title">Что сказали 119 игроков — и что это значило для продукта</h3>
+          <p class="card__teaser">Опрос игроков соревновательной платформы Clash Paradise: 23 вопроса, 119 ответов, у каждой цифры свой n. Слабыми местами оказались награды и честность матчмейкинга, а не визуал; из выводов получились шесть дизайн-импликаций.</p>
+          <ul class="tags"><li>Исследование игроков</li><li>Дизайн опросов</li><li>Анализ данных</li><li>Гейминг</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/insurance-application/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Сделать страховую заявку измеримой до редизайна" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Иллюстративный экран — оригинал будет добавлен позже.</figcaption></figure>          <span class="status status--in-progress">В работе · частично запущено</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026</span>
+          </div>
+          <h3 class="card__title">Сделать страховую заявку измеримой до редизайна</h3>
+          <p class="card__teaser">Руководство просило больше кликов по «Jetzt buchen». Я переформулировал цель в принятые заявки, составил карту из 19 проверяемых гипотез потерь, описал, как новый UI встаёт на существующий контракт формы, и перевожу заявку на headless API (песочница).</p>
+          <ul class="tags"><li>UX-исследования</li><li>Продуктовая стратегия</li><li>Формы и флоу</li><li>Реализация</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/mindfultime/">
+        <div class="card__media">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="Таймер и выбор активностей MindfulTime" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure>          <span class="status status--built">Личный проект · MVP собран</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Side project · 2026</span>
+          </div>
+          <h3 class="card__title">MindfulTime: учёт времени без чувства вины</h3>
+          <p class="card__teaser">Нативное приложение для iPhone и Apple Watch, которое переносит КПТ-практику наблюдения за активностями в тайм-трекинг: отдых считается, ничего не провал. Спроектировано и собрано соло на SwiftUI — с виджетами, Siri и HealthKit.</p>
+          <ul class="tags"><li>iOS и watchOS</li><li>Поведенческий дизайн</li><li>SwiftUI</li><li>End-to-end</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/competitive-progression/">
+        <div class="card__media">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/clash-games-screen.webp" alt="Мобильный каталог игр Clash Paradise" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/clash-games-screen-640.webp 640w, /portfolio/assets/img/cases/clash-games-screen.webp 720w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="720" height="1559"><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure>          <span class="status status--concept">Концепт</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>PLAYT.net · Clash Paradise · 2023–2025</span>
+          </div>
+          <h3 class="card__title">Концепция прогрессии для Clash Paradise: уровни, достижения и награды</h3>
+          <p class="card__teaser">Концепция прогрессии для соревновательной игровой платформы: прогресс после каждого матча, в том числе проигранного, отдельно от рейтинга навыка, плюс компонентная дизайн-система экранов.</p>
+          <ul class="tags"><li>Геймификация</li><li>Продуктовые механики</li><li>Дизайн-системы</li><li>Mobile-first</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/matomo-analytics/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/analytics-demo.webp" alt="Иллюстративный дашборд продуктовой аналитики с вымышленными данными — не реальный интерфейс Matomo" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/analytics-demo-640.webp 640w, /portfolio/assets/img/cases/analytics-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Иллюстративный экран с вымышленными данными, не реальный дашборд Matomo и не результаты Care Concept. Оригинал будет добавлен позже.</figcaption></figure>          <span class="status status--rollout">Настроено · внедрение начинается</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026 · Короткий кейс</span>
+          </div>
+          <h3 class="card__title">От задания про клики и отказы к конверсии в заявку по каждому продукту в Matomo</h3>
+          <p class="card__teaser">Задание «больше кликов, меньше отказов» превратилось в конверсию в заявку по каждому продукту, контракт из 8 событий и понятный план для разработчиков, маркетинга и владельцев продуктов. Matomo настроен; команда только начинает им пользоваться.</p>
+          <ul class="tags"><li>Аналитика</li><li>Дизайн измерений</li><li>Matomo</li><li>Кросс-функциональность</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/prenatal-genetics-discovery/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-genetics-photo.webp" alt="Иллюстративная фотография для сервиса пренатальной генетики" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-genetics-photo-640.webp 640w, /portfolio/assets/img/cases/case-genetics-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>          <span class="status status--shipped">Запущено</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Royalgen · 2024–2025</span>
+          </div>
+          <h3 class="card__title">Product discovery и UX-стратегия для сервиса пренатальных генетических тестов</h3>
+          <p class="card__teaser">Jobs to be Done вместо персон, Lean Canvas с Product Owner, прототипы и юзабилити-тесты с чувствительной группой пользователей — UX-стратегия пренатального генетического продукта вплоть до запуска MVP.</p>
+          <ul class="tags"><li>Product discovery</li><li>Jobs to be Done</li><li>UX-стратегия</li><li>Health tech</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/ru/work/insurance-website-trust/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-marketing-photo.webp" alt="Иллюстративная фотография рабочего места для оформления кейса — не скриншот сайта Care Concept" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-marketing-photo-640.webp 640w, /portfolio/assets/img/cases/case-marketing-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Стилистическая иллюстрация кейса, не скриншот сайта и не результат редизайна.</figcaption></figure>          <span class="status status--concept">Концепт</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026 · Короткий кейс</span>
+          </div>
+          <h3 class="card__title">Редизайн сайта страховой компании ради ощущения доверия</h3>
+          <p class="card__teaser">Визуальный редизайн сайта Care Concept с упором на доверие — на основе 12 проверяемых гипотез о текущем сайте и с предложенным исследованием, которое должно измерить воспринимаемое доверие, а не просто заявляет о нём.</p>
+          <ul class="tags"><li>Визуальный дизайн</li><li>Доверие</li><li>Mobile-first</li><li>UX-исследования</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+        <li class="card card--closing">
+      <a class="card__link" href="/portfolio/ru/work/git-learning-games/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/gitty-play-screen.webp" alt="Gitty Pritty: игровой экран с объяснением staging area" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/gitty-play-screen-640.webp 640w, /portfolio/assets/img/cases/gitty-play-screen.webp 1600w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1600" height="1131"><figcaption>Оригинальный экран прототипа Gitty Pritty, извлечённый из PDF магистерской работы TH Köln (2025).</figcaption></figure>          <span class="status status--concept">Концепт</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>TH Köln · Master’s thesis · 2024–2025</span>
+          </div>
+          <h3 class="card__title">Два способа выучить Git: проектирование и плейтест обучающих игр</h3>
+          <p class="card__teaser">Магистерская работа: фэнтези-приключение с пошаговыми боями и визуальный симулятор с роботом-наставником для изучения Git и GitHub — исследованы со студентами и преподавателями и сравнены в плейтесте.</p>
+          <ul class="tags"><li>HCI-исследования</li><li>Гейм-дизайн</li><li>EdTech</li><li>Плейтесты</li></ul>          <span class="card__more">Читать кейс</span>
+        </div>
+      </a>
+    </li>
+      </ol>
+</section>
+
+<section id="approach" class="process expanding-surface" x-data="expandingSurface">
+  <video class="section-video" x-data="backgroundVideo" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
+         poster="/portfolio/assets/img/decorative/process-video-poster.webp"
+         data-src="/portfolio/assets/img/decorative/generated_texture%202.mp4"></video>
+  <div class="process__inner" x-data="process(6)" @mouseleave="resume()" @focusout="$nextTick(() => resume())">
+  <div class="section-head">
+    <h2>От первого вопроса до измеренного результата</h2>
+    <p>Выберите этап, чтобы увидеть, что в нём происходит и что получается на выходе.</p>
+  </div>
+
+  <div class="process__board" style="--cols: 6" :class="{ 'is-auto': auto }">
+    <div class="process__cols" aria-hidden="true">
+            <span class="process__col is-on" style="--i: 0" :class="{ 'is-on': on === 0 }"><em>Этап 1</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 1" :class="{ 'is-on': on === 1 }"><em>Этап 2</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 2" :class="{ 'is-on': on === 2 }"><em>Этап 3</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 3" :class="{ 'is-on': on === 3 }"><em>Этап 4</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 4" :class="{ 'is-on': on === 4 }"><em>Этап 5</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 5" :class="{ 'is-on': on === 5 }"><em>После релиза</em><i class="process__fill"></i></span>
+          </div>
+    <ol class="process__steps">
+            <li class="process__step is-on" style="--i: 0" :class="{ 'is-on': on === 0 }" @mouseenter="pick(0)">
+        <button type="button" class="process__bar" @focus="pick(0)" @click="pick(0)"
+                :aria-expanded="(on === 0).toString()" aria-expanded="true">
+          <span class="process__label">Этап 1</span>Исследование        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Интервью и опросы</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Карта пути с non-happy paths</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Аудит существующей аналитики</li>
+                      </ul>
+          <p><small>Результат</small>Проблемы, отсортированные по риску</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 1" :class="{ 'is-on': on === 1 }" @mouseenter="pick(1)">
+        <button type="button" class="process__bar" @focus="pick(1)" @click="pick(1)"
+                :aria-expanded="(on === 1).toString()" aria-expanded="false">
+          <span class="process__label">Этап 2</span>Гипотезы        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Гипотеза на каждый вероятный отвал</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Метрика и способ проверки для каждой</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>План событий до релиза</li>
+                      </ul>
+          <p><small>Результат</small>Карта гипотез и план измерений</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 2" :class="{ 'is-on': on === 2 }" @mouseenter="pick(2)">
+        <button type="button" class="process__bar" @focus="pick(2)" @click="pick(2)"
+                :aria-expanded="(on === 2).toString()" aria-expanded="false">
+          <span class="process__label">Этап 3</span>Прототип        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Ключевые сценарии в кликабельном прототипе</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Юзабилити-тесты и плейтесты</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Итерации по результатам</li>
+                      </ul>
+          <p><small>Результат</small>Проверенный прототип</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 3" :class="{ 'is-on': on === 3 }" @mouseenter="pick(3)">
+        <button type="button" class="process__bar" @focus="pick(3)" @click="pick(3)"
+                :aria-expanded="(on === 3).toString()" aria-expanded="false">
+          <span class="process__label">Этап 4</span>Дизайн-система        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Токены и компоненты</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Состояния, ошибки, крайние случаи</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Документация для разработчиков</li>
+                      </ul>
+          <p><small>Результат</small>Экраны из общих компонентов</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 4" :class="{ 'is-on': on === 4 }" @mouseenter="pick(4)">
+        <button type="button" class="process__bar" @focus="pick(4)" @click="pick(4)"
+                :aria-expanded="(on === 4).toString()" aria-expanded="false">
+          <span class="process__label">Этап 5</span>Фронтенд        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Код пишу сам</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Проверка на технические и юридические ограничения</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Передача команде</li>
+                      </ul>
+          <p><small>Результат</small>Работающий продукт, а не только макеты</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 5" :class="{ 'is-on': on === 5 }" @mouseenter="pick(5)">
+        <button type="button" class="process__bar" @focus="pick(5)" @click="pick(5)"
+                :aria-expanded="(on === 5).toString()" aria-expanded="false">
+          <span class="process__label">После релиза</span>Измерение        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Базовая линия и сравнение</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Поиск самой большой потери</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Изменение и повторный замер</li>
+                      </ul>
+          <p><small>Результат</small>Решения на основе цифр</p>        </div></div>
+      </li>
+          </ol>
+  </div>
+    <div class="outcomes">
+    <div class="outcomes__intro">
+      <span class="eyebrow">Что получилось в проектах</span>
+      <h3>Маркетинг использует конструктор рассылок</h3>
+      <p>Care Concept · сам инициировал, спроектировал и собрал инструмент для подготовки HTML-писем.</p>
+      <a class="btn btn--primary" href="/portfolio/ru/work/email-campaign-builder/">Подробнее о проекте <span aria-hidden="true">↗</span></a>
+      <span class="outcomes__status"><i aria-hidden="true"></i>В работе</span>
+    </div>
+    <div class="outcomes__results">
+            <a class="outcomes__item" href="/portfolio/ru/work/prenatal-genetics-discovery/">
+        <b>MVP</b>
+        <div><h4>Сервис пренатальной генетики запущен</h4><p>Royalgen · участвовал в запуске: UX-стратегия, JTBD, прототипы и юзабилити-тесты.</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+            <a class="outcomes__item" href="/portfolio/ru/work/player-research/">
+        <b>119</b>
+        <div><h4>Ответов игроков для анализа продукта</h4><p>PLAYT.net · провёл и проанализировал опрос: 94 полных и 25 частичных ответов. Исследовательская база для следующих решений.</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+            <a class="outcomes__item" href="/portfolio/ru/work/git-learning-games/">
+        <b>4 из 5</b>
+        <div><h4>Студентов отметили более понятную командную работу</h4><p>TH Köln · в качественном сравнении двух прототипов Gitty Pritty лучше объяснял командные процессы и работу с репозиторием. Результат помог выбрать направление следующей итерации.</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+          </div>
+  </div>
+    </div>
+</section>
+
+<section id="about" class="about wrap">
+  <div class="about-scene" x-data="aboutScene">
+  <div class="about-scene__pin">
+  <div class="about-scene__card">
+    <div class="about__intro">
+    <h2 class="sr">Обо мне</h2>
+    <p class="about__statement">Исследования, дизайн и код — в одних руках.</p>
+    <div class="about__foot">
+      <span><b>Роман Благов</b>Продуктовый дизайнер в Германии</span>
+      <span class="r"><b>Продуктовый подход</b>Решения на основе исследований и данных</span>
+    </div>
+  </div>
+  
+  <div class="bento">
+    <figure class="bento__photo">
+      <picture>
+        <source media="(min-width: 1100px)" srcset="/portfolio/assets/img/about-wide-960.webp 960w, /portfolio/assets/img/about-wide.webp 1920w" sizes="98vw">
+        <img class="bento__img" src="/portfolio/assets/img/about.webp" alt="Roman Blagov" width="1120" height="1400" srcset="/portfolio/assets/img/about-640.webp 640w, /portfolio/assets/img/about.webp 1120w" sizes="(min-width: 1728px) 792px, (min-width: 961px) 44vw, 90vw" loading="lazy" decoding="async">      </picture>
+    </figure>
+    <div class="bento__stats">
+
+        <div class="bento__stat bento__stat--accent"><b>6+</b><span>лет опыта исследований, продуктового дизайна и дизайн-систем</span></div>
+        <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--0" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-connections">
+      <path class="pv-guide" d="M20 14H380M20 82H380"/>
+      <path class="pv-link" d="M44 48H106M158 48H260M296 48H356"/>
+      <path class="pv-dash" d="M132 76V90H368"/>
+      <path class="pv-arrow" d="m340 44 4 4-4 4"/>
+    </g>
+    <g class="pv-from"><circle class="pv-soft" cx="32" cy="48" r="12"/></g>
+    <g class="pv-emphasis">
+      <circle class="pv-focus-ring" cx="132" cy="48" r="35"/>
+      <rect class="pv-solid" x="106" y="22" width="52" height="52" rx="14"/>
+      <path class="pv-white" d="M123 49L129 55L142 41"/>
+    </g>
+    <g class="pv-to">
+      <rect class="pv-outline" x="260" y="30" width="36" height="36" rx="10"/>
+      <circle class="pv-soft" cx="368" cy="48" r="12"/>
+    </g>
+    <path class="pv-tick" d="M126 6H138M132 1V11"/>
+    </svg>
+</div>
+  <h3>Начинать с самого рискованного шага</h3>
+  <p>Я картирую путь пользователя вместе с non-happy paths и превращаю каждый предполагаемый отвал в проверяемую гипотезу. Исправления начинаются там, где люди чаще всего спотыкаются.</p>
+</article>
+
+        <div class="bento__tile bento__tile--system">
+      <div class="sysmap" aria-hidden="true">
+        <svg viewBox="0 0 320 150" preserveAspectRatio="none">
+          <path class="sysmap__ln" d="M160 75 62 28M160 75 258 28M160 75 62 122M160 75 258 122"/>
+        </svg>
+        <span class="sysmap__n sysmap__n--0">Исследования</span><span class="sysmap__n sysmap__n--1">Дизайн</span><span class="sysmap__n sysmap__n--2">Код</span><span class="sysmap__n sysmap__n--3">Аналитика</span>        <span class="sysmap__c">Продукт</span>
+      </div>
+      <h3>Смотрю на продукт как на систему</h3>
+      <p>Онлайн-заявка связана с бэкендом, аналитикой, брендом и людьми, которые обрабатывают заявки. Проектирую, учитывая всех.</p>
+    </div>
+    
+    <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--3" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-connections">
+      <path class="pv-guide" d="M20 9V87H380M20 19H380M20 41H380M20 63H380"/>
+      <path class="pv-dash" d="M20 41H380"/>
+      <path class="pv-range" d="M80 49V72M168 32V61M256 14V44"/>
+      <path class="pv-link" d="M73 49H87M73 72H87M161 32H175M161 61H175M249 14H263M249 44H263"/>
+    </g>
+    <g class="pv-from">
+      <circle class="pv-soft" cx="80" cy="61" r="7"/>
+      <circle class="pv-soft" cx="168" cy="46" r="7"/>
+    </g>
+    <g class="pv-emphasis">
+      <circle class="pv-focus-ring" cx="256" cy="29" r="15"/>
+      <circle class="pv-solid" cx="256" cy="29" r="7"/>
+    </g>
+    <g class="pv-to">
+      <rect class="pv-solid" x="334" y="16" width="32" height="32" rx="9"/>
+      <path class="pv-white" d="m342 32 5 5 10-11"/>
+    </g>
+    <path class="pv-tick" d="M80 90V94M168 90V94M256 90V94"/>
+    </svg>
+</div>
+  <h3>Измерять, а не гадать</h3>
+  <p>События и метрики я определяю до релиза, чтобы изменение оценивалось цифрами, а не мнениями — в Care Concept я заложил для этого основу в Matomo.</p>
+</article>
+    </div>
+    <div class="bento__tiles">
+        <div class="bento__tile bento__tile--data">
+      <div class="spark" aria-hidden="true">
+        <svg viewBox="0 0 320 120" preserveAspectRatio="none">
+          <path class="spark__grid" d="M0 30H320M0 60H320M0 90H320"/>
+          <path class="spark__area" d="M0 104 C40 98 70 96 110 86 S180 70 220 54 290 26 320 14 V120 H0Z"/>
+          <path class="spark__ln" pathLength="1" d="M0 104 C40 98 70 96 110 86 S180 70 220 54 290 26 320 14"/>
+        </svg>
+      </div>
+      <h3>Сначала данные, потом вкус</h3>
+      <p>Сначала опросы, карты пути и события аналитики, а визуальные решения — уже из них.</p>
+    </div>
+            <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--1" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-from">
+      <rect class="pv-outline" x="20" y="8" width="64" height="22" rx="7"/>
+      <rect class="pv-solid" x="20" y="38" width="26" height="24" rx="6"/>
+      <rect class="pv-soft" x="58" y="38" width="26" height="24" rx="6"/>
+      <rect class="pv-outline" x="20" y="70" width="64" height="18" rx="5"/>
+    </g>
+    <g class="pv-connections">
+      <path class="pv-dash" d="M98 19H118V79H98M118 48H186"/>
+      <path class="pv-arrow" d="m179 43 5 5-5 5"/>
+    </g>
+    <g class="pv-to">
+      <rect class="pv-paper" x="206" y="7" width="174" height="82" rx="12"/>
+      <path class="pv-guide" d="M206 27H380"/>
+      <circle class="pv-dot" cx="219" cy="17" r="2"/>
+      <circle class="pv-dot" cx="227" cy="17" r="2"/>
+      <circle class="pv-dot" cx="235" cy="17" r="2"/>
+      <rect class="pv-soft" x="219" y="38" width="148" height="12" rx="4"/>
+      <g class="pv-emphasis"><rect class="pv-solid" x="219" y="60" width="34" height="19" rx="6"/></g>
+      <rect class="pv-soft" x="265" y="60" width="102" height="7" rx="3"/>
+      <path class="pv-link" d="M266 77H346"/>
+    </g>
+    </svg>
+</div>
+  <h3>Проектировать то, что можно собрать</h3>
+  <p>Фронтенд-код я пишу сам (PHP, JavaScript, Alpine.js, React; SwiftUI — для собственных приложений), поэтому каждое решение проверяется на реальных технических и юридических ограничениях.</p>
+</article>
+        <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--2" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-connections">
+      <path class="pv-link" d="M200 36V49M68 60V49H332V60M200 49V60"/>
+      <circle class="pv-dot" cx="200" cy="49" r="3"/>
+    </g>
+    <g class="pv-emphasis">
+      <rect class="pv-solid" x="160" y="4" width="80" height="32" rx="10"/>
+      <rect class="pv-white-fill" x="173" y="13" width="9" height="9" rx="2"/>
+      <circle class="pv-white-fill" cx="200" cy="17.5" r="4.5"/>
+      <path class="pv-white" d="M218 14H227M218 21H227M173 29H227"/>
+    </g>
+        <g class="pv-from">
+      <rect class="pv-paper" x="18" y="60" width="100" height="32" rx="7"/>
+      <path class="pv-guide" d="M18 70H118"/>
+      <rect class="pv-soft" x="26" y="76" width="20" height="11" rx="3"/>
+      <path class="pv-link" d="M57 78H105M57 85H90"/>
+    </g>
+        <g class="pv-to">
+      <rect class="pv-paper" x="150" y="60" width="100" height="32" rx="7"/>
+      <path class="pv-guide" d="M150 70H250"/>
+      <rect class="pv-soft" x="158" y="76" width="20" height="11" rx="3"/>
+      <path class="pv-link" d="M189 78H237M189 85H222"/>
+    </g>
+        <g class="pv-to">
+      <rect class="pv-paper" x="282" y="60" width="100" height="32" rx="7"/>
+      <path class="pv-guide" d="M282 70H382"/>
+      <rect class="pv-soft" x="290" y="76" width="20" height="11" rx="3"/>
+      <path class="pv-link" d="M321 78H369M321 85H354"/>
+    </g>
+        </svg>
+</div>
+  <h3>Сначала системы, потом экраны</h3>
+  <p>Сначала я завожу общие токены, компоненты и документацию, чтобы решение, сделанное один раз, переиспользовалось на сайте, в формах и в рассылках.</p>
+</article>
+            <div class="bento__stat"><b>M.Sc.</b><span>медиаинформатика, TH Köln, 2025</span></div>
+        </div>
+  </div>
+  </div>
+  </div>
+  </div>
+
+  <div class="cv" id="experience">
+    <div class="cv__heading">
+      <p class="eyebrow">Практика и знания</p>
+      <h2>Опыт и образование</h2>
+    </div>
+    <div class="cv__timeline">
+            <section class="cv__group">
+        <h3>Опыт</h3>
+        <ol>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">01</span>
+            <div><h4>Care Concept AG</h4><p class="cv__meta">Frontend & UX Designer · с 12/2025</p><p>Единственный дизайнер в компании: онлайн-заявки, дизайн-система, сайт, аналитика в Matomo и внутренний конструктор email-рассылок.</p></div>
+            <span class="cv__current">Сейчас</span>          </li>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">02</span>
+            <div><h4>Royalgen</h4><p class="cv__meta">UX-стратег (проектно) · 03/2024 – 05/2025</p><p>Пренатальное генетическое тестирование: Jobs to be Done, Lean Canvas с владельцем продукта, прототипирование, юзабилити-тесты, запуск MVP.</p></div>
+                      </li>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">03</span>
+            <div><h4>PLAYT.net AG · Clash Paradise</h4><p class="cv__meta">UX/UI-дизайнер (Werkstudent) · 05/2023 – 05/2025</p><p>Соревновательная игровая платформа: опрос игроков, анализ пользовательского пути, концепции и прототипы, дизайн-система и UI-стандарты, лендинги.</p></div>
+                      </li>
+                  </ol>
+      </section>
+            <section class="cv__group">
+        <h3>Образование</h3>
+        <ol>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">01</span>
+            <div><h4>M.Sc. Медиаинформатика</h4><p class="cv__meta">TH Köln · степень присвоена 06/2025 (120 ECTS)</p><p>Магистерская работа: <a href="/portfolio/ru/work/git-learning-games/">проектирование и плейтест двух обучающих игр по Git и GitHub</a> — опрос студентов, интервью с преподавателями, два прототипа, сравнительный плейтест.</p></div>
+                      </li>
+                  </ol>
+      </section>
+          </div>
+    <div class="cv__details">
+            <section class="cv__group"><h3>Лидерство и активности</h3><ul>
+        <li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">01</span><p>Заметил медленный ручной процесс в маркетинге и по своей инициативе собрал конструктор email-рассылок, которым команда теперь пользуется</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">02</span><p>Единая точка контакта между руководством, бизнесом и IT по сайту и онлайн-заявкам</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">03</span><p>Наставничество для младшего коллеги</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">04</span><p>Внедрение Kanban в веб-команде</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">05</span><p>Ревью кода коллег и SEO-критичных изменений (например, сохранение URL)</p></li>      </ul></section>
+            <section class="cv__group"><h3>Компетенции</h3><ul>
+        <li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">01</span><p>Продукт и UX: исследования, аудит, journey mapping, прототипирование, юзабилити-тесты</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">02</span><p>Дизайн-системы: переменные Figma, дизайн-токены, архитектура компонентов, документация</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">03</span><p>Design engineering: HTML/CSS, JavaScript, Alpine.js, React, PHP, headless API, SwiftUI</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">04</span><p>Исследования: опросы и статистический анализ, JTBD, Lean Canvas, интервью, плейтесты</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">05</span><p>Аналитика: события и воронки в Matomo, дашборды, технический SEO</p></li>      </ul></section>
+            <section class="cv__group"><h3>Рекомендации</h3><ul>
+        <li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">01</span><p>Arbeitszeugnis от PLAYT.net AG (06/2025)</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">02</span><p>Рекомендательное письмо от Royalgen (05/2025)</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">03</span><p>Оба документа — по запросу</p></li>      </ul></section>
+            <section class="cv__group cv__languages"><h3>Языки</h3><p class="cv__language-list">Русский (родной) · Немецкий · Английский</p></section>
+    </div>
+      </div>
+</section>
+
+  </main>
+
+    <footer id="contact" class="contact-footer expanding-surface" x-data="expandingSurface">
+    <video class="section-video" x-data="backgroundVideo" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
+           poster="/portfolio/assets/img/decorative/footer-video-poster.webp"
+           data-src="/portfolio/assets/img/decorative/generated_texture.mp4"></video>
+    <div class="contact-footer__inner">
+    <div class="contact-footer__top">
+      <div class="contact-footer__invitation">
+        <p class="eyebrow">Есть задача для продукта?</p>
+        <h2>Давайте поговорим</h2>
+        <p>Открыт к позициям Senior / Lead Product Design в Германии и удалённо.</p>
+        <a class="contact-footer__email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav aria-label="Навигация">
+        <h3>Навигация</h3>
+        <a href="#work">Проекты</a>
+        <a href="#approach">Как я работаю</a>
+        <a href="#about">Обо мне</a>
+        <a href="#experience">Опыт и образование</a>
+      </nav>
+      <nav aria-label="В других местах">
+        <h3>В других местах</h3>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn ↗</a>
+                <a href="mailto:hello@example.com">Написать мне ↗</a>
+        <div class="contact-footer__languages">
+                    <a href="/portfolio/en/" lang="en">EN</a>
+                    <a href="/portfolio/de/" lang="de">DE</a>
+                    <a href="/portfolio/ru/" lang="ru" aria-current="true">RU</a>
+                  </div>
+      </nav>
+    </div>
+    <div class="contact-footer__bottom">
+      <span>© 2026 Roman Blagov</span>
+      <nav aria-label="Legal">
+        <a href="/portfolio/ru/imprint/">Impressum (выходные данные)</a>
+        <a href="/portfolio/ru/privacy/">Конфиденциальность</a>
+      </nav>
+      <a class="totop" href="#top">Наверх ↑</a>
+    </div>
+    <div class="contact-footer__wordmark" aria-hidden="true">Благов</div>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Закрыть ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

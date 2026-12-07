@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Внутренний конструктор email-рассылок – Roman Blagov</title>
+  <meta name="description" content="Кейс: как обнаружить проблему в рабочем процессе и спроектировать и собрать внутренний конструктор email-кампаний для маркетинга Care Concept.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/ru/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Внутренний конструктор email-рассылок – Roman Blagov">
+  <meta property="og:description" content="Кейс: как обнаружить проблему в рабочем процессе и спроектировать и собрать внутренний конструктор email-кампаний для маркетинга Care Concept.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/ru/work/email-campaign-builder/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/eb-modern-canvas.webp">  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Внутренний конструктор email-рассылок",
+            "description": "Кейс: как обнаружить проблему в рабочем процессе и спроектировать и собрать внутренний конструктор email-кампаний для маркетинга Care Concept.",
+            "inLanguage": "ru",
+            "url": "https://serpentweb.github.io/portfolio/ru/work/email-campaign-builder/",
+            "keywords": "Продуктовый дискавери, Внутренние инструменты, UX/UI, Design engineering",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/ru/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Проекты",
+                    "item": "https://serpentweb.github.io/portfolio/ru/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Внутренний конструктор email-рассылок",
+                    "item": "https://serpentweb.github.io/portfolio/ru/work/email-campaign-builder/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Перейти к содержимому</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/ru/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/ru/#work" @click="menu = false">Проекты</a>
+        <a href="/portfolio/ru/#approach" @click="menu = false">Как я работаю</a>
+        <a href="/portfolio/ru/#about" @click="menu = false">Обо мне</a>
+        <a href="/portfolio/ru/#contact" @click="menu = false">Контакты</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/email-campaign-builder/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang" href="/portfolio/de/work/email-campaign-builder/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang is-current" href="/portfolio/ru/work/email-campaign-builder/" hreflang="ru" lang="ru"
+           title="Русский" aria-current="true">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Меню">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/ru/#work">← Все проекты</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>Внутренний конструктор email-рассылок</h1>
+        <p class="case__lede">Как я увидел проблему в рабочем процессе создания рассылок и спроектировал конструктор, снизивший операционные риски.</p>
+        <ul class="tags"><li>Продуктовый дискавери</li><li>Внутренние инструменты</li><li>UX/UI</li><li>Design engineering</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--contain"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-modern-canvas.webp" data-alt="Mail Editor v3.1 с библиотекой блоков, панелью Layers, холстом письма и свойствами блока" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-modern-canvas.webp" alt="Mail Editor v3.1 с библиотекой блоков, панелью Layers, холстом письма и свойствами блока" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-modern-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-modern-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Компания</dt><dd>Care Concept AG</dd></div><div><dt>Роль</dt><dd>Инициатор · продуктовый и UX/UI-дизайн · фронтенд-разработка</dd></div><div><dt>Период</dt><dd>Февраль — ноябрь 2026</dd></div><div><dt>Команда</dt><dd>Спроектировал и собрал сам</dd></div><div><dt>Статус</dt><dd><span class="status status--shipped">Запущено</span> Используется командой маркетинга</dd></div><div><dt>Инструменты и стек</dt><dd>React 18 · Vite · Табличная email-вёрстка с inline-стилями · VML для Outlook</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="На этой странице">
+      <p class="toc__title">На этой странице</p>
+      <ol>
+                <li><a href="#summary" :class="{ 'is-active': active === 'summary' }">Обзор</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Задача и проблема</a></li>
+                <li><a href="#goals" :class="{ 'is-active': active === 'goals' }">Цели и ограничения</a></li>
+                <li><a href="#decisions" :class="{ 'is-active': active === 'decisions' }">Ключевые решения</a></li>
+                <li><a href="#design" :class="{ 'is-active': active === 'design' }">Дизайн взаимодействия</a></li>
+                <li><a href="#implementation" :class="{ 'is-active': active === 'implementation' }">Design engineering</a></li>
+                <li><a href="#adoption" :class="{ 'is-active': active === 'adoption' }">Итерации</a></li>
+                <li><a href="#impact" :class="{ 'is-active': active === 'impact' }">Итоги</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="summary">
+        <h2>Обзор</h2>
+        <p class="lead">Инструмент родился из личной инициативы. Анализируя процесс рассылок, я заметил, что команда упирается в ограничения: старый табличный HTML требовал участия разработчиков, а готовые рыночные решения были слишком сложными и громоздкими для повседневных задач.</p> 
+
+<p>Попытка ускорить процесс с помощью ИИ казалась логичным выходом, но на практике выявила новую проблему — нейросети нестабильно справлялись с кросс-клиентской версткой (особенно под Outlook), что приводило к багам. </p> 
+<aside class="callout callout--insight"><span class="callout__kind">Инсайт</span><strong class="callout__title">От проблемы к инструменту, которым пользуется маркетинг</strong><div class="callout__body"><p>Этот кейс о том, как проблема в рабочем процессе, за которую никто не отвечал, превратилась в инструмент со строгими правилами результата. Экран редактора — лишь одна из частей этой истории.</p></div></aside>      </section>
+            <section id="problem">
+        <h2>Задача и проблема</h2>
+        <p>Рассылки Care Concept мы рассылаем партнёрам и клиентам вручную — под каждый запуск, тарифные изменения или семинар готовится отдельное письмо.</p>
+
+<p>Раньше письма верстали в HTML, чтобы разработчики могли оперативно подстраховать маркетинг при правках «на лету». Но так как не у всех были навыки работы с HTML и Figma, а стандартные конструкторы не подходили, для ускорения процесса стали подключать ИИ.</p>
+
+<p>Эксперимент вышел боком: ИИ начал допускать ошибки, из-за которых у части пользователей даже переставали работать кнопки в письмах.</p>
+
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Текущий процесс создания маркетингового письма"><strong class="ph__title">Текущий процесс создания маркетингового письма</strong></div></figure><p><strong>Пользователи:</strong> команда маркетинга — эксперты по контенту, а не по HTML.</p>
+<p>Инструментом пользуется меньше 10 человек, которые запускают по несколько кампаний в месяц.</p>
+<p>Разработку я начал в феврале 2026 года, практически сразу собрал рабочий прототип и передал его коллегам для первых тестов.</p>
+<p>Формальных исследований и долгих опросов я не проводил — потребности команды стали очевидны из ежедневных наблюдений и живых разговоров с коллегами.</p> <p><strong>Главная боль заключалась в том, что письма приходилось собирать по устаревшей технологии на табличной HTML-вёрстке.
+</strong></p>
+<p>Цена такого подхода была высокой: на сборку и ручную проверку каждой кампании уходили часы, но это всё равно не гарантировало результата. Письмо могло идеально выглядеть в одном почтовом клиенте и полностью «поехать» в Outlook у получателя. К тому же маркетинг критически зависел от одного технического специалиста: любые срочные правки перед отправкой превращались в узкое горлышко.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Ключевые потребности команды маркетинга"><strong class="ph__title">Ключевые потребности команды маркетинга</strong></div></figure>      </section>
+            <section id="goals">
+        <h2>Цели и ограничения</h2>
+        <p>Требования к инструменту формировались исходя из реальных ограничений процесса и :</p>
+<ul>
+<li><strong>Быстрый онбординг (нулевой порог входа):</strong> Инструмент должен быть максимально простым и интуитивным, чтобы новичок, никогда не работавший с кодом и сложными редакторами, мог освоить его за считанные минуты.</li>
+<li><strong>Прозрачная отладка и контроль ИИ:</strong> Поскольку в процесс внедрялась генерация через нейросети, система обязана предоставлять инструменты глубокой отладки — чтобы можно было быстро отследить, на каком этапе и из-за чего возникла ошибка в HTML-коде.</li>
+<li><strong>Готовые шаблоны и гибкость:</strong> Внутри должны быть предустановлены шаблоны под разные типы рассылок, но при этом архитектура должна позволять легко и быстро собирать новые типы писем под нестандартные задачи.</li>
+<li><strong>Кросс-клиентская стабильность верстки:</strong> Гарантия того, что итоговый HTML корректно и одинаково отображается во всех почтовых клиентах (включая капризный Outlook), без сюрпризов для получателей.</li>
+<li><strong>Единый брендбук:</strong> жесткая привязка шрифтов, цветов и футеров к общим константам, чтобы избежать ошибок дизайнера.</li>
+<li><strong>Легкая поддержка:</strong> кодовая база блоков, понятная любому разработчику.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Ограничение</span><strong class="callout__title">Ограничения со стороны Outlook, CMS и бренда</strong><div class="callout__body"><p>Движок отображения Outlook на базе Word (таблицы, inline-стили и VML вместо современного CSS); синтаксис шаблонов существующей email-CMS; бренд Care Concept — синий #00499a, оранжевый #f59b00, Noto Sans с запасными Arial/Helvetica. Конструктор ничего не отправляет: отправка остаётся в CMS.</p></div></aside>      </section>
+            <section id="decisions">
+        <h2>Ключевые решения</h2>
+        <aside class="callout callout--decision"><span class="callout__kind">Решение</span><strong class="callout__title">Конструктор перед CMS, а не её замена</strong><div class="callout__body"><p>Инструмент генерирует HTML, в котором уже есть шаблонные теги CMS (<code>css-lock</code>, <code>loop</code>/<code>loopitem</code>, редактируемые зоны <code>image</code>/<code>text_line</code>/<code>html</code>). Списки, отправка и согласования остаются на месте, мигрировать ничего не нужно, а тексты после импорта по-прежнему редактируются в CMS.</p></div></aside><ul>
+<li><strong>Блоки как данные.</strong> Каждый блок — это значения по умолчанию, схема редактируемых полей и собственный рендерер. Схема управляет панелью свойств через 7 типов полей (текст, многострочный текст, цвет, чекбокс, выравнивание, пиксели, список), поэтому новый блок появляется в интерфейсе без нового UI-кода.</li>
+<li><strong>Пресеты для повторяющихся типов рассылок.</strong> 6 пресетов — Leer, Produkt, Information, Ereignis, Schulungen, Preise — соответствуют типам рассылок из эталонного набора (запуск, информирование, конвенция, онлайн-обучение, корректировка взносов).</li>
+<li><strong>Два визуальных языка.</strong> У редактора свой тёмный интерфейс (Inter, палитра Zinc, плавающее меню блока), чтобы его нельзя было спутать с письмом, где используются брендовая палитра и безопасные для email шрифты.</li>
+</ul>
+      </section>
+            <section id="design">
+        <h2>Дизайн взаимодействия</h2>
+        <p>Реализованный сценарий:</p>
+<ol>
+<li><strong>Старт</strong> с пресета или минимального макета (шапка, hero, контактный блок, футер).</li>
+<li><strong>Добавление блоков</strong> перетаскиванием на холст шириной 600 px — индикатор показывает место вставки — или кнопкой «+». 17 блоков в трёх группах: Struktur (3), Inhalt (11), Werkzeuge (3).</li>
+<li><strong>Редактирование</strong> выбранного блока в панели свойств; при наведении на иконку блока заранее показывается его миниатюра.</li>
+<li><strong>Компоновка</strong> — перетаскивание, сдвиг вверх/вниз, дублирование и удаление из меню блока.</li>
+<li><strong>Проверка</strong> — переключение между режимами Konstruktor, Vorschau (письмо целиком в iframe) и HTML (сгенерированный код); переключатель показывает живой предпросмотр рядом с холстом.</li>
+<li><strong>Экспорт</strong> письма HTML-файлом для CMS; структуру блоков можно дополнительно сохранить в JSON.</li>
+</ol>
+<p>Защита от ошибок заложена в структуре, а не в валидации: маркетинг меняет контент и ограниченный набор параметров — выравнивание, размеры, цвета, видимость элементов — внутри блоков с фиксированной, безопасной для Outlook вёрсткой.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Пользовательский сценарий конструктора"><strong class="ph__title">Пользовательский сценарий конструктора</strong></div></figure><figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-mvp-preview.webp" data-alt="Режим Vorschau в v1.0. Письмо целиком по центру, кнопки экспорта на верхней панели." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-mvp-preview.webp" alt="Режим Vorschau в v1.0. Письмо целиком по центру, кнопки экспорта на верхней панели." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-mvp-preview-640.webp 640w, /portfolio/assets/img/cases/eb-mvp-preview.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>Предпросмотр письма перед экспортом в первой версии редактора.</figcaption></figure>      </section>
+            <section id="implementation">
+        <h2>Design engineering</h2>
+        <p>Поскольку инструмент я собирал сам, ограничения почтовых клиентов сразу влияли на продукт, а не всплывали после передачи в разработку.</p>
+<p><strong>Архитектура.</strong> Брендовые константы → конфигурации блоков (значения по умолчанию, схема, рендерер) → <code>renderHTML</code> для каждого блока → <code>buildFullHTML</code> собирает документ → React-интерфейс редактора. В ходе модульного рефакторинга я разнёс 17 блоков по отдельным файлам в <code>src/blocks/</code>; общие хелперы, пресеты и сборка документа вынесены в собственные модули.</p>
+<p><strong>Аудит под Outlook (8–9 апреля 2026).</strong> Я сравнил результат конструктора с пятью эталонными рассылками. База уже была крепкой: таблицы 600 px с <code>role="presentation"</code>, inline-стили, CSS-сбросы для Outlook, дублирование <code>bgcolor</code> и style, мобильный брейкпоинт 660 px, пространства имён Office. Затем я закрыл 12 пробелов — 2 критических (шаблонные и loop-теги CMS; VML-кнопки «bulletproof» с HTML-fallback для каждой кнопки), 4 средних (<code>mso-line-height-rule:exactly</code>, внешняя таблица-обёртка для каждого модуля, <code>&lt;font color&gt;</code> в ссылках кнопок, HTML-сущности в футере) и 6 мелких (meta robots, <code>!important</code> для отступов таблиц в Outlook, вспомогательные классы, скрытие боковых панелей CMS, id у body, favicon).</p>
+<p><strong>Передача.</strong> Руководство для разработчиков простым языком объясняет, как изменить дизайн блока, добавить новую настройку и за три шага создать новый блок.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Как устроен конструктор"><strong class="ph__title">Как устроен конструктор</strong></div></figure>      </section>
+            <section id="adoption">
+        <h2>Итерации</h2>
+        <p>Задокументированные изменения редактора:</p>
+<ul>
+<li>Konstruktor, Vorschau и HTML объединены в один переключатель режимов; боковой предпросмотр стал тумблером и по умолчанию выключен.</li>
+<li>Выравнивание — иконками-кнопками вместо выпадающих списков; в полях размеров вводится число, «px» подставляется автоматически (8 блоков).</li>
+<li>Больше контроля внутри блоков: в hero можно скрыть оранжевую полосу и badge; выравнивание, шрифт и цвет в текстовом блоке и Info-Karte; тип маркера для списков (точка, галочка, цифра, без маркера).</li>
+<li>Schulungs-Karte: разделители только между несколькими датами, при одной дате — без линии.</li>
+<li>Раскрывающаяся панель пресетов сеткой в две колонки; длинные названия обрезаются многоточием.</li>
+<li>Фиксированная ширина холста 600 px: включённый предпросмотр больше не сжимает письмо и не сдвигает рамку выбранного блока.</li>
+</ul>
+<p>На одном примере рассылки видно, как менялась работа в редакторе с апреля по ноябрь 2026 года.</p>
+<h3>v1.0 и v1.3 · Холст, экспорт и история правок</h3>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-mvp-canvas.webp" data-alt="В v1.0 слева библиотека блоков, по центру холст, справа свойства баннера. Вверху счётчик веса и три варианта экспорта HTML." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-mvp-canvas.webp" alt="В v1.0 слева библиотека блоков, по центру холст, справа свойства баннера. Вверху счётчик веса и три варианта экспорта HTML." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-mvp-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-mvp-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>v1.0 · Письмо собирается из блоков. Рядом с Univ, Gmail и Outl виден вес HTML.</figcaption></figure><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-stable-history.webp" data-alt="В v1.3 на холсте выделен блок заголовка, а на панели инструментов виден клавиатурный фокус на кнопке Redo." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-stable-history.webp" alt="В v1.3 на холсте выделен блок заголовка, а на панели инструментов виден клавиатурный фокус на кнопке Redo." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-stable-history-640.webp 640w, /portfolio/assets/img/cases/eb-stable-history.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>v1.3 · Правку можно отменить и вернуть с клавиатуры. Синий контур показывает фокус на Redo.</figcaption></figure></div><h3>v2.0 · Добавление и перестановка блоков</h3>
+<figure class="shot shot--wide">
+  <video x-data="caseVideo" controls muted playsinline loop preload="none" width="1680" height="1050" poster="../../../assets/img/cases/eb-block-to-canvas-poster.webp" aria-label="Добавление блока Badge-Reihe перетаскиванием" aria-describedby="eb-block-to-canvas-caption" style="display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--radius);background:var(--tint)">
+    <source src="../../../assets/img/cases/eb-block-to-canvas.mp4?v=3" type="video/mp4">
+    <a href="../../../assets/img/cases/eb-block-to-canvas.mp4?v=3">Скачать видео</a>
+  </video>
+  <figcaption id="eb-block-to-canvas-caption">Перетаскиваю Badge-Reihe из библиотеки на холст. Синяя линия показывает место вставки. После отпускания блок появляется между баннером и заголовком раздела.</figcaption>
+</figure>
+<figure class="shot shot--wide">
+  <video x-data="caseVideo" controls muted playsinline loop preload="none" width="1680" height="1050" poster="../../../assets/img/cases/eb-layers-poster.webp" aria-label="Перестановка блока в панели Layers" aria-describedby="eb-layers-drag-and-drop-caption" style="display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--radius);background:var(--tint)">
+    <source src="../../../assets/img/cases/eb-layers-drag-and-drop.mp4?v=3" type="video/mp4">
+    <a href="../../../assets/img/cases/eb-layers-drag-and-drop.mp4?v=3">Скачать видео</a>
+  </video>
+  <figcaption id="eb-layers-drag-and-drop-caption">Заголовок раздела поднимается над баннером в Layers. Порядок блоков на холсте сразу обновляется.</figcaption>
+</figure>
+<h3>v2.5 · Таблицы и предпросмотр Outlook</h3>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-table-editor.webp" data-alt="В v2.5 на холсте выделена таблица сравнения тарифов, справа открыта сетка для редактирования ячеек." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-table-editor.webp" alt="В v2.5 на холсте выделена таблица сравнения тарифов, справа открыта сетка для редактирования ячеек." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-table-editor-640.webp 640w, /portfolio/assets/img/cases/eb-table-editor.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>Данные и оформление ячеек меняются в панели свойств. Результат виден прямо в письме.</figcaption></figure><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-table-outlook.webp" data-alt="Та же таблица в режиме Outlook, где письмо показано целиком с квадратными углами блоков." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-table-outlook.webp" alt="Та же таблица в режиме Outlook, где письмо показано целиком с квадратными углами блоков." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-table-outlook-640.webp 640w, /portfolio/assets/img/cases/eb-table-outlook.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>Отдельный предпросмотр приближает отображение письма к Outlook для Windows.</figcaption></figure></div><h3>v3.0 · Аккаунты и HTML-форматирование</h3>
+<figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-accounts-html.webp" data-alt="Интерфейс v3.0 с аккаунтом Studio. Справа HTML-разметка и нижний отступ 0, на холсте выделен отформатированный абзац." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-accounts-html.webp" alt="Интерфейс v3.0 с аккаунтом Studio. Справа HTML-разметка и нижний отступ 0, на холсте выделен отформатированный абзац." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-accounts-html-640.webp 640w, /portfolio/assets/img/cases/eb-accounts-html.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>Имя аккаунта видно в боковой панели. В свойствах блока можно задать HTML-форматирование и нулевой отступ.</figcaption></figure><h3>v3.1 · Категории блоков и настройки кнопок</h3>
+<figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-modern-canvas.webp" data-alt="В v3.1 библиотека разделена на категории. Слева от холста видна панель Layers, справа открыты свойства баннера." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/eb-modern-canvas.webp" alt="В v3.1 библиотека разделена на категории. Слева от холста видна панель Layers, справа открыты свойства баннера." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-modern-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-modern-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>Библиотека разбита на категории, а для блоков и действий используются линейные иконки.</figcaption></figure><figure class="shot shot--wide">
+  <video x-data="caseVideo" controls muted playsinline loop preload="none" width="1680" height="1050" poster="../../../assets/img/cases/eb-button-sizes-poster.webp" aria-label="Переключение размеров кнопки в v3.1" aria-describedby="eb-button-sizes-caption" style="display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--radius);background:var(--tint)">
+    <source src="../../../assets/img/cases/eb-button-sizes.mp4?v=3" type="video/mp4">
+    <a href="../../../assets/img/cases/eb-button-sizes.mp4?v=3">Скачать видео</a>
+  </video>
+  <figcaption id="eb-button-sizes-caption">При выборе S, M или L сразу меняется размер кнопки на холсте.</figcaption>
+</figure>
+      </section>
+            <section id="impact">
+        <h2>Итоги</h2>
+        <p><span class="status status--shipped">Запущено</span> Конструктор используется; его основные пользователи — команда маркетинга (подтверждено в ноябре 2026). Экономия времени на кампанию пока не измерена, поэтому я её не заявляю.</p>
+<ul class="metrics"><li class="metric"><span class="metric__value">17</span><span class="metric__label">email-блоков в 3 группах</span><span class="metric__note">Struktur 3 · Inhalt 11 · Werkzeuge 3, подсчитано по коду</span></li><li class="metric"><span class="metric__value">6</span><span class="metric__label">пресетов для повторяющихся типов рассылок</span><span class="metric__note">Leer, Produkt, Information, Ereignis, Schulungen, Preise</span></li><li class="metric"><span class="metric__value">12</span><span class="metric__label">закрытых пробелов Outlook/CMS</span><span class="metric__note">собственный аудит по 5 эталонным рассылкам, апрель 2026</span></li></ul><p>Что подтверждают источники: маркетинг собирает кампании из утверждённых, безопасных для Outlook блоков вместо вручную оптимизированных HTML-файлов; экспорт уже содержит теги CMS и fallback для Outlook, которых требовали эталонные рассылки; другой разработчик может расширять систему блоков по руководству.</p>
+<p><strong>Что измерить дальше:</strong> время сборки типичной кампании до и после, долю кампаний, собранных в инструменте, количество правок после экспорта.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Чему я научился</span><strong class="callout__title">Спецификацию определили Outlook и CMS</strong><div class="callout__body"><p>Качество этого внутреннего инструмента определили самые строгие читатели его результата: Outlook и CMS. Блоки, спроектированные вокруг их ограничений, позволяют неспециалистам собирать надёжные письма.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Следующий кейс">
+    <a href="/portfolio/ru/work/insurance-design-system/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Единая дизайн-система для страхового сайта, заявок и рассылок" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Следующий кейс</span>
+        <strong>Единая дизайн-система для страхового сайта, заявок и рассылок</strong>
+        <span>Care Concept AG · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Наверх ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/ru/imprint/">Impressum (выходные данные)</a>
+        <a href="/portfolio/ru/privacy/">Конфиденциальность</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Закрыть ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

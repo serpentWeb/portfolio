@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An internal email campaign builder for Outlook-safe, CMS-ready mailings – Roman Blagov</title>
+  <meta name="description" content="Case study: discovering a workflow problem and designing and building an internal email campaign builder for the marketing team at Care Concept.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/email-campaign-builder/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="An internal email campaign builder for Outlook-safe, CMS-ready mailings – Roman Blagov">
+  <meta property="og:description" content="Case study: discovering a workflow problem and designing and building an internal email campaign builder for the marketing team at Care Concept.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/eb-modern-canvas.webp">  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "An internal email campaign builder for Outlook-safe, CMS-ready mailings",
+            "description": "Case study: discovering a workflow problem and designing and building an internal email campaign builder for the marketing team at Care Concept.",
+            "inLanguage": "en",
+            "url": "https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/",
+            "keywords": "Product discovery, Internal tools, UX/UI, Design engineering",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/en/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Work",
+                    "item": "https://serpentweb.github.io/portfolio/en/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "An internal email campaign builder for Outlook-safe, CMS-ready mailings",
+                    "item": "https://serpentweb.github.io/portfolio/en/work/email-campaign-builder/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Skip to content</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/en/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/en/#work" @click="menu = false">Work</a>
+        <a href="/portfolio/en/#approach" @click="menu = false">How I work</a>
+        <a href="/portfolio/en/#about" @click="menu = false">About</a>
+        <a href="/portfolio/en/#contact" @click="menu = false">Contact</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang is-current" href="/portfolio/en/work/email-campaign-builder/" hreflang="en" lang="en"
+           title="English" aria-current="true">EN</a>
+                <a class="lang" href="/portfolio/de/work/email-campaign-builder/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang" href="/portfolio/ru/work/email-campaign-builder/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/en/#work">← All work</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>An internal email campaign builder for Outlook-safe, CMS-ready mailings</h1>
+        <p class="case__lede">Nobody asked for it: I spotted a problem in how marketing emails were produced, then designed and built a block-based builder that exports Outlook-safe, CMS-ready HTML – now used by the marketing team.</p>
+        <ul class="tags"><li>Product discovery</li><li>Internal tools</li><li>UX/UI</li><li>Design engineering</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--contain"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-modern-canvas.webp" data-alt="Mail Editor v3.1 with the block library, Layers panel, email canvas and block settings" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-modern-canvas.webp" alt="Mail Editor v3.1 with the block library, Layers panel, email canvas and block settings" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-modern-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-modern-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Company</dt><dd>Care Concept AG</dd></div><div><dt>Role</dt><dd>Initiator · product & UX/UI design · front-end development</dd></div><div><dt>Timeline</dt><dd>2026 · documented build stage April 2026</dd></div><div><dt>Team</dt><dd>Designed and built by me · users: the marketing team</dd></div><div><dt>Status</dt><dd><span class="status status--shipped">Shipped</span> In use by the marketing team</dd></div><div><dt>Tools &amp; stack</dt><dd>React 18 · Vite · table-based email HTML with inline styles · VML for Outlook · template tags of the existing email CMS</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+                <li><a href="#summary" :class="{ 'is-active': active === 'summary' }">Overview</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Task &amp; problem</a></li>
+                <li><a href="#goals" :class="{ 'is-active': active === 'goals' }">Goals &amp; constraints</a></li>
+                <li><a href="#decisions" :class="{ 'is-active': active === 'decisions' }">Key decisions</a></li>
+                <li><a href="#design" :class="{ 'is-active': active === 'design' }">Interaction design</a></li>
+                <li><a href="#implementation" :class="{ 'is-active': active === 'implementation' }">Design engineering</a></li>
+                <li><a href="#adoption" :class="{ 'is-active': active === 'adoption' }">Iteration</a></li>
+                <li><a href="#impact" :class="{ 'is-active': active === 'impact' }">Results</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="summary">
+        <h2>Overview</h2>
+        <p class="lead">Nobody had asked for a new tool. Working with the existing way of preparing mailings, I saw a problem, proposed a dedicated builder and designed and built it myself. The marketing team now uses it: a campaign is assembled from 17 brand blocks, checked in a live preview and exported as HTML that is ready for our email CMS and holds up in Outlook.</p>
+<aside class="callout callout--insight"><span class="callout__kind">Insight</span><strong class="callout__title">From a problem nobody owned to a tool marketing uses</strong><div class="callout__body"><p>This case covers how I turned a workflow problem nobody owned into a tool with strict output rules and got marketing to work with it. The editor screen is one part of that.</p></div></aside>      </section>
+            <section id="problem">
+        <h2>Task &amp; problem</h2>
+        <p>Care Concept's mailings go out through an existing email CMS. The five earlier mailings I used as a reference – a product launch for partners, a sales-structure update, a Care College premium adjustment, an online-training newsletter and a convention mailing – were HTML files hand-optimised for Outlook.</p>
+<p>To render reliably, each of them needs a 600 px table layout, inline styles on every element, Outlook-specific resets and VML buttons, plus the CMS's own template tags that mark modules and editable zones. That is specialist work – not something content experts in marketing should have to write or repair for every campaign.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="As-is workflow for creating a marketing email"><strong class="ph__title">As-is workflow for creating a marketing email</strong></div></figure><p><strong>Users:</strong> the marketing team – content experts, not HTML specialists.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Key needs of the marketing team"><strong class="ph__title">Key needs of the marketing team</strong></div></figure>      </section>
+            <section id="goals">
+        <h2>Goals &amp; constraints</h2>
+        <p>The goals followed from the output the tool has to produce:</p>
+<ul>
+<li><strong>Self-service</strong> – marketing assembles a campaign from approved blocks and edits content in form fields, without touching HTML.</li>
+<li><strong>Reference quality</strong> – generated HTML at least as robust in Outlook as the hand-optimised reference mailings.</li>
+<li><strong>CMS-ready output</strong> – the export drops into the existing email CMS with modules and editable zones already marked, so the CMS stays the sending system.</li>
+<li><strong>Brand consistency</strong> – colours, type, logo, contact block and footer come from one set of brand constants instead of being retyped per mailing.</li>
+<li><strong>Maintainability</strong> – a developer with basic HTML/JS can change a block or add a new one without touching the rest.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Constraint</span><strong class="callout__title">Constraints from Outlook, the CMS and the brand</strong><div class="callout__body"><p>Outlook's Word-based rendering engine (tables, inline styles and VML instead of modern CSS); the template syntax of the existing email CMS; the Care Concept brand – blue #00499a, orange #f59b00, Noto Sans with Arial/Helvetica fallback. The builder does not send anything: sending stays in the CMS.</p></div></aside>      </section>
+            <section id="decisions">
+        <h2>Key decisions</h2>
+        <aside class="callout callout--decision"><span class="callout__kind">Decision</span><strong class="callout__title">A builder in front of the CMS, not a replacement</strong><div class="callout__body"><p>The tool generates HTML that already contains the CMS template tags (<code>css-lock</code>, <code>loop</code>/<code>loopitem</code>, editable <code>image</code>/<code>text_line</code>/<code>html</code> zones). Lists, sending and approvals stay where they are, there is nothing to migrate, and texts remain editable in the CMS after import.</p></div></aside><ul>
+<li><strong>Blocks as data.</strong> Every block is defaults + a schema of editable fields + its own renderer. The schema drives the properties panel through 7 field types (text, textarea, colour, checkbox, alignment, pixels, select), so a new block appears in the UI without new UI code.</li>
+<li><strong>Presets for recurring mailing types.</strong> 6 presets – Leer, Produkt, Information, Ereignis, Schulungen, Preise – match the kinds of mailings in the reference set (launch, information, convention, online training, premium adjustment).</li>
+<li><strong>Two visual languages.</strong> The editor has its own dark interface (Inter, Zinc palette, floating block menu), so it is never confused with the email, which uses the brand palette and email-safe fonts.</li>
+</ul>
+      </section>
+            <section id="design">
+        <h2>Interaction design</h2>
+        <p>The implemented workflow:</p>
+<ol>
+<li><strong>Start</strong> from a preset or the minimal layout (header, hero, contact block, footer).</li>
+<li><strong>Add blocks</strong> by dragging them onto the 600 px canvas – a drop indicator shows the insertion point – or with “+”. 17 blocks in three groups: Struktur (3), Inhalt (11), Werkzeuge (3).</li>
+<li><strong>Edit</strong> the selected block in the properties panel; hovering a block's icon shows a thumbnail before it is added.</li>
+<li><strong>Arrange</strong> – drag to reorder, move up/down, duplicate or delete from the block menu.</li>
+<li><strong>Check</strong> – switch between Konstruktor, Vorschau (the full email rendered in an iframe) and HTML (the generated code); a toggle shows the live preview next to the canvas.</li>
+<li><strong>Export</strong> the email as an HTML file for the CMS; the block structure can also be saved as JSON.</li>
+</ol>
+<p>Guardrails come from the structure rather than from validation: marketers change content and a defined set of options – alignment, sizes, colours, visibility of elements – inside blocks whose layout is fixed and Outlook-safe.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="User flow of the campaign builder"><strong class="ph__title">User flow of the campaign builder</strong></div></figure><figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-mvp-preview.webp" data-alt="The v1.0 preview with the email in the center and export buttons in the toolbar." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-mvp-preview.webp" alt="The v1.0 preview with the email in the center and export buttons in the toolbar." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-mvp-preview-640.webp 640w, /portfolio/assets/img/cases/eb-mvp-preview.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>Previewing the email before export in the first version of the editor.</figcaption></figure>      </section>
+            <section id="implementation">
+        <h2>Design engineering</h2>
+        <p>Because I built the tool myself, email-client limits fed straight into the product instead of surfacing after hand-off.</p>
+<p><strong>Architecture.</strong> Brand constants → block configs (defaults, schema, renderer) → <code>renderHTML</code> per block → <code>buildFullHTML</code> assembles the document → React editor UI. In a modular refactor I split the 17 blocks into separate files under <code>src/blocks/</code>, with shared helpers, presets and the document builder in their own modules.</p>
+<p><strong>Outlook audit (8–9 April 2026).</strong> I compared the builder's output with the five reference mailings. The base was already sound: 600 px tables with <code>role="presentation"</code>, inline styles, Outlook CSS resets, duplicated <code>bgcolor</code> and style, a 660 px mobile breakpoint, Office namespaces. I then closed 12 gaps – 2 critical (CMS template and loop tags; VML “bulletproof” buttons with HTML fallback for every button), 4 medium (<code>mso-line-height-rule:exactly</code>, an outer wrapper table per module, <code>&lt;font color&gt;</code> in button links, HTML entities in the footer) and 6 minor (robots meta, <code>!important</code> on Outlook table spacing, helper classes, hiding CMS sidebars, body id, favicon).</p>
+<p><strong>Handover.</strong> A plain-language developer guide explains how to change a block's design, add a new setting and create a new block in three steps.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="How the builder is put together"><strong class="ph__title">How the builder is put together</strong></div></figure>      </section>
+            <section id="adoption">
+        <h2>Iteration</h2>
+        <p>Documented changes to the editor:</p>
+<ul>
+<li>Konstruktor, Vorschau and HTML combined into one mode switch; the side preview became a toggle, off by default.</li>
+<li>Alignment as icon buttons instead of dropdowns; size fields take a number and add “px” automatically (8 blocks).</li>
+<li>More control inside blocks: hide the orange stripe and badge in the hero; alignment, font and colour settings in text and info cards; symbol type for lists (bullet, check, number, none).</li>
+<li>Schulungs-Karte: separators only between several dates, none for a single date.</li>
+<li>Collapsible preset panel in a two-column grid; long names truncated with an ellipsis.</li>
+<li>Fixed 600 px canvas, so switching on the preview no longer squeezes the email and shifts the selection frame.</li>
+</ul>
+<p>One sample mailing shows how the editing workflow changed between April and November 2026.</p>
+<h3>v1.0 and v1.3 · Canvas, export and edit history</h3>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-mvp-canvas.webp" data-alt="The v1.0 editor with the block library on the left, the canvas in the center and banner settings on the right. The toolbar shows the HTML size and three export options." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-mvp-canvas.webp" alt="The v1.0 editor with the block library on the left, the canvas in the center and banner settings on the right. The toolbar shows the HTML size and three export options." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-mvp-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-mvp-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>v1.0 · Build the email from blocks. The HTML size appears next to the Univ, Gmail and Outl export buttons.</figcaption></figure><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-stable-history.webp" data-alt="The v1.3 editor with the section heading block selected on the canvas and keyboard focus on Redo." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-stable-history.webp" alt="The v1.3 editor with the section heading block selected on the canvas and keyboard focus on Redo." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-stable-history-640.webp 640w, /portfolio/assets/img/cases/eb-stable-history.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>v1.3 · Edits can be undone and redone from the keyboard. The blue outline shows focus on Redo.</figcaption></figure></div><h3>v2.0 · Adding and reordering blocks</h3>
+<figure class="shot shot--wide">
+  <video x-data="caseVideo" controls muted playsinline loop preload="none" width="1680" height="1050" poster="../../../assets/img/cases/eb-block-to-canvas-poster.webp" aria-label="Dragging a block from the library to the canvas" aria-describedby="eb-block-to-canvas-caption" style="display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--radius);background:var(--tint)">
+    <source src="../../../assets/img/cases/eb-block-to-canvas.mp4?v=3" type="video/mp4">
+    <a href="../../../assets/img/cases/eb-block-to-canvas.mp4?v=3">Download video</a>
+  </video>
+  <figcaption id="eb-block-to-canvas-caption">I drag Badge-Reihe from the block library to the canvas. The blue line marks the insertion point. On drop, the block appears between the banner and the section heading.</figcaption>
+</figure>
+<figure class="shot shot--wide">
+  <video x-data="caseVideo" controls muted playsinline loop preload="none" width="1680" height="1050" poster="../../../assets/img/cases/eb-layers-poster.webp" aria-label="Reordering a block in the Layers panel" aria-describedby="eb-layers-drag-and-drop-caption" style="display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--radius);background:var(--tint)">
+    <source src="../../../assets/img/cases/eb-layers-drag-and-drop.mp4?v=3" type="video/mp4">
+    <a href="../../../assets/img/cases/eb-layers-drag-and-drop.mp4?v=3">Download video</a>
+  </video>
+  <figcaption id="eb-layers-drag-and-drop-caption">The section heading is dragged above the banner in Layers. The canvas immediately reflects the new order.</figcaption>
+</figure>
+<h3>v2.5 · Tables and Outlook preview</h3>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-table-editor.webp" data-alt="In v2.5, a plan comparison table is selected on the canvas and the cell editor is open in the properties panel." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-table-editor.webp" alt="In v2.5, a plan comparison table is selected on the canvas and the cell editor is open in the properties panel." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-table-editor-640.webp 640w, /portfolio/assets/img/cases/eb-table-editor.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>Edit cell content and formatting in the properties panel and see the changes in the email.</figcaption></figure><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-table-outlook.webp" data-alt="The same plan comparison table in Outlook preview, with square corners on the email blocks." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-table-outlook.webp" alt="The same plan comparison table in Outlook preview, with square corners on the email blocks." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-table-outlook-640.webp 640w, /portfolio/assets/img/cases/eb-table-outlook.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>The dedicated preview approximates how the email looks in Outlook for Windows.</figcaption></figure></div><h3>v3.0 · Accounts and HTML formatting</h3>
+<figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-accounts-html.webp" data-alt="The v3.0 editor signed in as Studio, with HTML markup and zero bottom padding in the properties panel and the formatted paragraph selected on the canvas." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-accounts-html.webp" alt="The v3.0 editor signed in as Studio, with HTML markup and zero bottom padding in the properties panel and the formatted paragraph selected on the canvas." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-accounts-html-640.webp 640w, /portfolio/assets/img/cases/eb-accounts-html.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>The sidebar shows the signed-in account. HTML formatting and zero padding can be set in the block properties.</figcaption></figure><h3>v3.1 · Block categories and button sizes</h3>
+<figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/eb-modern-canvas.webp" data-alt="The v3.1 editor with a categorized block library and a Layers panel on the left, the canvas in the center and banner settings on the right." @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/eb-modern-canvas.webp" alt="The v3.1 editor with a categorized block library and a Layers panel on the left, the canvas in the center and banner settings on the right." loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-modern-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-modern-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></button><figcaption>The block library is organized by category. Outline icons identify blocks and actions.</figcaption></figure><figure class="shot shot--wide">
+  <video x-data="caseVideo" controls muted playsinline loop preload="none" width="1680" height="1050" poster="../../../assets/img/cases/eb-button-sizes-poster.webp" aria-label="Changing button sizes in v3.1" aria-describedby="eb-button-sizes-caption" style="display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--radius);background:var(--tint)">
+    <source src="../../../assets/img/cases/eb-button-sizes.mp4?v=3" type="video/mp4">
+    <a href="../../../assets/img/cases/eb-button-sizes.mp4?v=3">Download video</a>
+  </video>
+  <figcaption id="eb-button-sizes-caption">Selecting S, M or L immediately changes the button size on the canvas.</figcaption>
+</figure>
+      </section>
+            <section id="impact">
+        <h2>Results</h2>
+        <p><span class="status status--shipped">Shipped</span> The builder is in use, and its main users are the marketing team (confirmed November 2026). Time saved per campaign has not been measured yet, so I don't claim it.</p>
+<ul class="metrics"><li class="metric"><span class="metric__value">17</span><span class="metric__label">email blocks in 3 groups</span><span class="metric__note">Struktur 3 · Inhalt 11 · Werkzeuge 3, counted in the code</span></li><li class="metric"><span class="metric__value">6</span><span class="metric__label">presets for recurring mailing types</span><span class="metric__note">Leer, Produkt, Information, Ereignis, Schulungen, Preise</span></li><li class="metric"><span class="metric__value">12</span><span class="metric__label">Outlook/CMS gaps closed</span><span class="metric__note">own audit against 5 reference mailings, April 2026</span></li></ul><p>What the sources support: marketing builds campaigns from approved, Outlook-safe blocks instead of hand-optimised HTML files; the export already carries the CMS tags and Outlook fallbacks the reference mailings needed; another developer can extend the block system using the guide.</p>
+<p><strong>Next to measure:</strong> build time for a typical campaign old vs. new, share of campaigns made with the tool, corrections after export.</p>
+<aside class="callout callout--learning"><span class="callout__kind">What I learned</span><strong class="callout__title">Outlook and the CMS defined the spec</strong><div class="callout__body"><p>The quality of this internal tool was decided by the strictest readers of its output: Outlook and the CMS. Designing the blocks around their limits lets non-specialists produce safe emails.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Next case">
+    <a href="/portfolio/en/work/insurance-design-system/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Illustrative preview, not the original product screen: One design system for legacy insurance web, forms and email" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Next case</span>
+        <strong>One design system for legacy insurance web, forms and email</strong>
+        <span>Care Concept AG · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Back to top ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/en/imprint/">Imprint</a>
+        <a href="/portfolio/en/privacy/">Privacy</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Close ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

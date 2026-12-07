@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roman Blagov – Senior Product Designer &amp; Design Engineer</title>
+  <meta name="description" content="Product Designer, der baut, was er gestaltet: Versicherungsanträge, Designsysteme, Analytics und Spielmechaniken.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/de/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Roman Blagov – Senior Product Designer &amp; Design Engineer">
+  <meta property="og:description" content="Product Designer, der baut, was er gestaltet: Versicherungsanträge, Designsysteme, Analytics und Spielmechaniken.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/de/">
+    <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Roman Blagov",
+    "jobTitle": "Senior Product Designer",
+    "url": "https://serpentweb.github.io/portfolio/de/",
+    "email": "mailto:hello@example.com",
+    "sameAs": [
+        "https://www.linkedin.com/in/your-profile"
+    ],
+    "knowsLanguage": [
+        "ru",
+        "de",
+        "en"
+    ],
+    "knowsAbout": [
+        "Product design",
+        "UX research",
+        "Design systems",
+        "Design tokens",
+        "Front-end development",
+        "Alpine.js",
+        "React",
+        "SwiftUI",
+        "Web analytics",
+        "SEO"
+    ]
+}</script>
+  </head>
+<body class="page-home" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+  <div class="hero-backdrop" aria-hidden="true"></div>  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/de/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/de/#work" @click="menu = false">Projekte</a>
+        <a href="/portfolio/de/#approach" @click="menu = false">Arbeitsweise</a>
+        <a href="/portfolio/de/#about" @click="menu = false">Über mich</a>
+        <a href="/portfolio/de/#contact" @click="menu = false">Kontakt</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang is-current" href="/portfolio/de/" hreflang="de" lang="de"
+           title="Deutsch" aria-current="true">DE</a>
+                <a class="lang" href="/portfolio/ru/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menü">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<section class="stage" id="top" x-data="stage">
+  <div class="stage__pin">
+    <div class="stage__card">
+      <span class="stage__glow" aria-hidden="true"></span>
+      <span class="stage__mark" aria-hidden="true">Blagov</span>
+
+      <h1 class="stage__title">
+        <span class="stage__a">Ich gestalte digitale Services</span>
+        <span class="stage__b">und baue sie selbst</span>
+      </h1>
+
+      <div class="stage__photo">
+        <img class="stage__img" src="/portfolio/assets/img/portrait.webp" alt="Roman Blagov" width="1120" height="1400" srcset="/portfolio/assets/img/portrait-640.webp 640w, /portfolio/assets/img/portrait.webp 1120w" sizes="(min-width: 960px) 640px, (min-width: 640px) 520px, 90vw" loading="eager" fetchpriority="high" decoding="async">        <div class="stage__shadow" aria-hidden="true"><img class="stage__img" src="/portfolio/assets/img/portrait.webp" alt="" width="1120" height="1400" srcset="/portfolio/assets/img/portrait-640.webp 640w, /portfolio/assets/img/portrait.webp 1120w" sizes="(min-width: 960px) 640px, (min-width: 640px) 520px, 90vw" loading="eager" fetchpriority="high" decoding="async"></div>
+      </div>
+
+      <div class="stage__panel">
+        <p class="stage__lede">Hallo, ich bin Roman Blagov, Product Designer mit über 6 Jahren Erfahrung in Research, Produktdesign und Designsystemen für B2C- und B2B2C-Services.</p>
+        <div class="stage__cta">
+          <a class="btn btn--light" href="#work">Ausgewählte Projekte</a>
+          <a class="btn btn--ghost" href="#contact">Kontakt</a>        </div>
+
+      </div>
+
+      <div class="stage__foot">
+        <span><small>Autor</small><b>Roman Blagov</b>Product Designer in Deutschland</span>
+        <span class="r"><small>Aktuell</small><b>Care Concept AG</b>einziger Designer: Research, UI, Frontend</span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"></div>
+
+<section class="marquee" aria-label="Werkzeuge und Methoden, mit denen ich arbeite">
+  <div class="marquee__viewport">
+    <ul class="marquee__track">
+            <li>Figma</li>
+            <li>FigJam</li>
+            <li>Framer</li>
+            <li>Mixpanel</li>
+            <li>Matomo</li>
+            <li>Jobs to be Done</li>
+            <li>Lean Canvas</li>
+            <li>Usability-Tests</li>
+            <li>Spielerumfragen</li>
+            <li>Journey Mapping</li>
+            <li>Design Tokens</li>
+            <li>SwiftUI</li>
+            <li>React</li>
+            <li>Alpine.js</li>
+            <li>PHP</li>
+            <li>JavaScript</li>
+            <li aria-hidden="true">Figma</li>
+            <li aria-hidden="true">FigJam</li>
+            <li aria-hidden="true">Framer</li>
+            <li aria-hidden="true">Mixpanel</li>
+            <li aria-hidden="true">Matomo</li>
+            <li aria-hidden="true">Jobs to be Done</li>
+            <li aria-hidden="true">Lean Canvas</li>
+            <li aria-hidden="true">Usability-Tests</li>
+            <li aria-hidden="true">Spielerumfragen</li>
+            <li aria-hidden="true">Journey Mapping</li>
+            <li aria-hidden="true">Design Tokens</li>
+            <li aria-hidden="true">SwiftUI</li>
+            <li aria-hidden="true">React</li>
+            <li aria-hidden="true">Alpine.js</li>
+            <li aria-hidden="true">PHP</li>
+            <li aria-hidden="true">JavaScript</li>
+          </ul>
+  </div>
+  <p class="marquee__caption wrap">Werkzeuge und Methoden, mit denen ich arbeite</p>
+</section>
+
+<section id="work" class="work wrap">
+  <div class="section-head">
+    <h2>Ausgewählte Projekte</h2>
+    <p>Jedes Projekt nennt seinen Stand: live, abgeschlossen, in Umsetzung, in der Einführung, gebaut oder Konzept.</p>
+  </div>
+
+    <ol class="cards">
+        <li class="card card--featured">
+      <a class="card__link" href="/portfolio/de/work/email-campaign-builder/">
+        <div class="card__media">
+        <figure class="shot shot--contain"><img src="/portfolio/assets/img/cases/eb-modern-canvas.webp" alt="Mail Editor v3.1 mit Blockbibliothek, Layers-Panel, E-Mail-Arbeitsfläche und Blockeigenschaften" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-modern-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-modern-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></figure>          <span class="status status--shipped">Live</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026</span>
+          </div>
+          <h3 class="card__title">Ein interner E-Mail-Kampagnen-Builder für Outlook-sichere, CMS-fertige Mailings</h3>
+          <p class="card__teaser">Niemand hatte es bestellt: Ich habe ein Problem bei der Erstellung von Marketing-Mailings erkannt und einen blockbasierten Builder gestaltet und gebaut, der Outlook-sicheres, CMS-fertiges HTML exportiert – heute im Einsatz im Marketing.</p>
+          <ul class="tags"><li>Product Discovery</li><li>Interne Tools</li><li>UX/UI</li><li>Design Engineering</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/insurance-design-system/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Illustrative Vorschau, kein Originalscreen des Produkts: Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Illustrativer Screen — das Original wird später ergänzt.</figcaption></figure>          <span class="status status--in-progress">In Umsetzung · teilweise live</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026</span>
+          </div>
+          <h3 class="card__title">Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail</h3>
+          <p class="card__teaser">Das Fundament für ein Designsystem über gewachsene PHP-Website, Online-Anträge und E-Mail – eine token-fähige CSS/PHP-Architektur und ein Migrationspfad, der laufende Formulare nicht brechen darf.</p>
+          <ul class="tags"><li>Designsysteme</li><li>Design Tokens</li><li>Frontend-Architektur</li><li>Design Engineering</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/player-research/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-gaming-photo.webp" alt="Illustratives Foto zum kompetitiven Gaming" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-gaming-photo-640.webp 640w, /portfolio/assets/img/cases/case-gaming-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>          <span class="status status--done">Abgeschlossen</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>PLAYT.net · Clash Paradise · 2024–2025</span>
+          </div>
+          <h3 class="card__title">Was 119 Spieler uns gesagt haben – und was es für das Produkt bedeutete</h3>
+          <p class="card__teaser">Eine Spielerbefragung für die kompetitive Gaming-Plattform Clash Paradise: 23 Fragen, 119 Antworten, jede Zahl mit eigenem n. Belohnungen und Matchmaking-Fairness erwiesen sich als Schwachstellen, nicht die Optik; daraus wurden sechs Design-Implikationen.</p>
+          <ul class="tags"><li>Spieler-Research</li><li>Umfragedesign</li><li>Datenanalyse</li><li>Gaming</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/insurance-application/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Illustrative Vorschau, kein Originalscreen des Produkts: Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Illustrativer Screen — das Original wird später ergänzt.</figcaption></figure>          <span class="status status--in-progress">In Umsetzung · teilweise live</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026</span>
+          </div>
+          <h3 class="card__title">Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet</h3>
+          <p class="card__teaser">Die Geschäftsleitung wollte mehr Klicks auf „Jetzt buchen“. Ich habe das Ziel auf angenommene Anträge umgestellt, 19 prüfbare Verlust-Hypothesen kartiert, festgelegt, wie eine neue UI auf dem bestehenden Formularvertrag aufsetzen kann, und überführe den Antrag auf eine Headless-API (Sandbox).</p>
+          <ul class="tags"><li>UX-Research</li><li>Produktstrategie</li><li>Formulare &amp; Flows</li><li>Umsetzung</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/mindfultime/">
+        <div class="card__media">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="MindfulTime: Timer und Aktivitätsauswahl" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"><figcaption>Originalscreen aus dem lokalen Figma-Archiv exportiert.</figcaption></figure>          <span class="status status--built">Eigenprojekt · MVP gebaut</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Side project · 2026</span>
+          </div>
+          <h3 class="card__title">MindfulTime: Zeiterfassung ohne schlechtes Gewissen</h3>
+          <p class="card__teaser">Eine native App für iPhone &amp; Apple Watch, die das KVT-Aktivitätenprotokoll auf Zeiterfassung überträgt: Erholung zählt, nichts ist ein Versagen. Solo gestaltet und in SwiftUI gebaut – mit Widgets, Siri und HealthKit.</p>
+          <ul class="tags"><li>iOS &amp; watchOS</li><li>Verhaltensdesign</li><li>SwiftUI</li><li>End-to-End</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/competitive-progression/">
+        <div class="card__media">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/clash-games-screen.webp" alt="Clash Paradise: mobiler Spielekatalog" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/clash-games-screen-640.webp 640w, /portfolio/assets/img/cases/clash-games-screen.webp 720w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="720" height="1559"><figcaption>Originalscreen aus dem lokalen Figma-Archiv exportiert.</figcaption></figure>          <span class="status status--concept">Konzept</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>PLAYT.net · Clash Paradise · 2023–2025</span>
+          </div>
+          <h3 class="card__title">Progressionskonzept für Clash Paradise: Level, Achievements und Belohnungen</h3>
+          <p class="card__teaser">Ein Progressionskonzept für eine kompetitive Gaming-Plattform: Fortschritt nach jedem Match, auch nach verlorenen, getrennt vom Skill-Rang gezeigt, dazu das komponentenbasierte Designsystem der Screens.</p>
+          <ul class="tags"><li>Gamification</li><li>Produktmechaniken</li><li>Designsysteme</li><li>Mobile-first</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/matomo-analytics/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/analytics-demo.webp" alt="Illustratives Produktanalyse-Dashboard mit fiktiven Daten — nicht die tatsächliche Matomo-Oberfläche" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/analytics-demo-640.webp 640w, /portfolio/assets/img/cases/analytics-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Illustrativer Screen mit fiktiven Daten, weder das tatsächliche Matomo-Dashboard noch Ergebnisse von Care Concept. Das Original wird später ergänzt.</figcaption></figure>          <span class="status status--rollout">Eingerichtet · Einführung läuft</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026 · Kurzer Case</span>
+          </div>
+          <h3 class="card__title">Vom Klick-und-Bounce-Auftrag zur Antrags-Conversion je Produkt in Matomo</h3>
+          <p class="card__teaser">Aus dem Auftrag „mehr Klicks, weniger Bounce“ wurden Conversion zum Antrag je Produkt, ein Tracking-Vertrag mit 8 Events und ein verständlicher Plan für Entwickler, Marketing und Product Owner. In Matomo eingerichtet; die Nutzung im Team beginnt gerade.</p>
+          <ul class="tags"><li>Analytics</li><li>Measurement Design</li><li>Matomo</li><li>Interdisziplinär</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/prenatal-genetics-discovery/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-genetics-photo.webp" alt="Illustratives Foto für einen Service für pränatale Genetik" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-genetics-photo-640.webp 640w, /portfolio/assets/img/cases/case-genetics-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>          <span class="status status--shipped">Live</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Royalgen · 2024–2025</span>
+          </div>
+          <h3 class="card__title">Product Discovery und UX-Strategie für einen pränatalen Gentest-Service</h3>
+          <p class="card__teaser">Jobs to be Done statt Personas, ein Lean Canvas mit dem Product Owner, Prototypen und Usability-Tests mit einer sensiblen Nutzergruppe – UX-Strategie für ein pränatales Gentest-Produkt bis zum MVP-Launch.</p>
+          <ul class="tags"><li>Product Discovery</li><li>Jobs to be Done</li><li>UX-Strategie</li><li>Health Tech</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card">
+      <a class="card__link" href="/portfolio/de/work/insurance-website-trust/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-marketing-photo.webp" alt="Illustratives Arbeitsplatzfoto zur Gestaltung des Cases — kein Screenshot der Care-Concept-Website" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-marketing-photo-640.webp 640w, /portfolio/assets/img/cases/case-marketing-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"><figcaption>Stilistische Illustration für den Case, kein Website-Screenshot und kein Ergebnis des Redesigns.</figcaption></figure>          <span class="status status--concept">Konzept</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>Care Concept AG · 2026 · Kurzer Case</span>
+          </div>
+          <h3 class="card__title">Eine Versicherungs-Website auf wahrgenommenes Vertrauen hin neu gestalten</h3>
+          <p class="card__teaser">Ein visuelles und vertrauensbildendes Redesign der Care-Concept-Website – gestützt auf 12 prüfbare Hypothesen zur bestehenden Seite, mit einer vorgeschlagenen Studie, die wahrgenommenes Vertrauen messen soll, statt es zu behaupten.</p>
+          <ul class="tags"><li>Visual Design</li><li>Vertrauen &amp; Glaubwürdigkeit</li><li>Mobile-first</li><li>UX-Research</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+        <li class="card card--closing">
+      <a class="card__link" href="/portfolio/de/work/git-learning-games/">
+        <div class="card__media">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/gitty-play-screen.webp" alt="Gitty Pritty: Spielscreen mit Erklärung der Staging Area" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/gitty-play-screen-640.webp 640w, /portfolio/assets/img/cases/gitty-play-screen.webp 1600w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1600" height="1131"><figcaption>Originalscreen des Gitty-Pritty-Prototyps, aus dem PDF der Masterarbeit an der TH Köln (2025) extrahiert.</figcaption></figure>          <span class="status status--concept">Konzept</span>        </div>
+        <div class="card__body">
+          <div class="card__meta">
+            <span>TH Köln · Master’s thesis · 2024–2025</span>
+          </div>
+          <h3 class="card__title">Zwei Wege, Git zu lernen: Lernspiele gestalten und testen</h3>
+          <p class="card__teaser">Masterarbeit: ein Fantasy-Abenteuer mit rundenbasierten Kämpfen und ein visueller Simulator mit Roboter-Mentor zum Lernen von Git &amp; GitHub – erforscht mit Studierenden und Lehrenden, im Playtest verglichen.</p>
+          <ul class="tags"><li>HCI-Research</li><li>Game Design</li><li>EdTech</li><li>Playtesting</li></ul>          <span class="card__more">Case lesen</span>
+        </div>
+      </a>
+    </li>
+      </ol>
+</section>
+
+<section id="approach" class="process expanding-surface" x-data="expandingSurface">
+  <video class="section-video" x-data="backgroundVideo" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
+         poster="/portfolio/assets/img/decorative/process-video-poster.webp"
+         data-src="/portfolio/assets/img/decorative/generated_texture%202.mp4"></video>
+  <div class="process__inner" x-data="process(6)" @mouseleave="resume()" @focusout="$nextTick(() => resume())">
+  <div class="section-head">
+    <h2>Von der ersten Frage bis zum gemessenen Ergebnis</h2>
+    <p>Wählen Sie eine Phase, um die Aufgaben und das jeweilige Ergebnis zu sehen.</p>
+  </div>
+
+  <div class="process__board" style="--cols: 6" :class="{ 'is-auto': auto }">
+    <div class="process__cols" aria-hidden="true">
+            <span class="process__col is-on" style="--i: 0" :class="{ 'is-on': on === 0 }"><em>Schritt 1</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 1" :class="{ 'is-on': on === 1 }"><em>Schritt 2</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 2" :class="{ 'is-on': on === 2 }"><em>Schritt 3</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 3" :class="{ 'is-on': on === 3 }"><em>Schritt 4</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 4" :class="{ 'is-on': on === 4 }"><em>Schritt 5</em><i class="process__fill"></i></span>
+            <span class="process__col" style="--i: 5" :class="{ 'is-on': on === 5 }"><em>Nach dem Release</em><i class="process__fill"></i></span>
+          </div>
+    <ol class="process__steps">
+            <li class="process__step is-on" style="--i: 0" :class="{ 'is-on': on === 0 }" @mouseenter="pick(0)">
+        <button type="button" class="process__bar" @focus="pick(0)" @click="pick(0)"
+                :aria-expanded="(on === 0).toString()" aria-expanded="true">
+          <span class="process__label">Schritt 1</span>Research        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Interviews und Umfragen</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Journey Map mit Non-Happy-Paths</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Audit der vorhandenen Analytics</li>
+                      </ul>
+          <p><small>Ergebnis</small>Probleme nach Risiko sortiert</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 1" :class="{ 'is-on': on === 1 }" @mouseenter="pick(1)">
+        <button type="button" class="process__bar" @focus="pick(1)" @click="pick(1)"
+                :aria-expanded="(on === 1).toString()" aria-expanded="false">
+          <span class="process__label">Schritt 2</span>Hypothesen        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Eine Hypothese pro vermutetem Abbruch</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Je eine Kennzahl und Prüfung</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Event-Plan vor dem Release</li>
+                      </ul>
+          <p><small>Ergebnis</small>Hypothesenkarte und Messplan</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 2" :class="{ 'is-on': on === 2 }" @mouseenter="pick(2)">
+        <button type="button" class="process__bar" @focus="pick(2)" @click="pick(2)"
+                :aria-expanded="(on === 2).toString()" aria-expanded="false">
+          <span class="process__label">Schritt 3</span>Prototyp        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Kernstrecken als Klick-Prototypen</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Usability-Tests und Playtests</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Iterationen auf Basis der Ergebnisse</li>
+                      </ul>
+          <p><small>Ergebnis</small>Ein getesteter Prototyp</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 3" :class="{ 'is-on': on === 3 }" @mouseenter="pick(3)">
+        <button type="button" class="process__bar" @focus="pick(3)" @click="pick(3)"
+                :aria-expanded="(on === 3).toString()" aria-expanded="false">
+          <span class="process__label">Schritt 4</span>Designsystem        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Tokens und Komponenten</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Zustände, Fehler, Sonderfälle</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Dokumentation für Entwickler</li>
+                      </ul>
+          <p><small>Ergebnis</small>Screens aus gemeinsamen Bausteinen</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 4" :class="{ 'is-on': on === 4 }" @mouseenter="pick(4)">
+        <button type="button" class="process__bar" @focus="pick(4)" @click="pick(4)"
+                :aria-expanded="(on === 4).toString()" aria-expanded="false">
+          <span class="process__label">Schritt 5</span>Frontend        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Den Code schreibe ich selbst</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Geprüft an technischen und rechtlichen Grenzen</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Übergabe an das Team</li>
+                      </ul>
+          <p><small>Ergebnis</small>Ein funktionierendes Produkt, nicht nur Mock-ups</p>        </div></div>
+      </li>
+            <li class="process__step" style="--i: 5" :class="{ 'is-on': on === 5 }" @mouseenter="pick(5)">
+        <button type="button" class="process__bar" @focus="pick(5)" @click="pick(5)"
+                :aria-expanded="(on === 5).toString()" aria-expanded="false">
+          <span class="process__label">Nach dem Release</span>Messen        </button>
+        <div class="process__detail"><div>
+          <ul>
+                        <li style="--k: 0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Baseline und Vergleich</li>
+                        <li style="--k: 1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Den größten Verlust finden</li>
+                        <li style="--k: 2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Ändern und erneut messen</li>
+                      </ul>
+          <p><small>Ergebnis</small>Entscheidungen auf Basis von Zahlen</p>        </div></div>
+      </li>
+          </ol>
+  </div>
+    <div class="outcomes">
+    <div class="outcomes__intro">
+      <span class="eyebrow">Was aus den Projekten entstanden ist</span>
+      <h3>Das Marketing nutzt den E-Mail-Builder</h3>
+      <p>Care Concept · das Werkzeug zur Vorbereitung von HTML-E-Mails selbst initiiert, gestaltet und entwickelt.</p>
+      <a class="btn btn--primary" href="/portfolio/de/work/email-campaign-builder/">Mehr zum Projekt <span aria-hidden="true">↗</span></a>
+      <span class="outcomes__status"><i aria-hidden="true"></i>Im Einsatz</span>
+    </div>
+    <div class="outcomes__results">
+            <a class="outcomes__item" href="/portfolio/de/work/prenatal-genetics-discovery/">
+        <b>MVP</b>
+        <div><h4>Service für pränatale Genetik gestartet</h4><p>Royalgen · zum Launch beigetragen: UX-Strategie, JTBD, Prototypen und Usability-Tests.</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+            <a class="outcomes__item" href="/portfolio/de/work/player-research/">
+        <b>119</b>
+        <div><h4>Spielerantworten für die Produktanalyse</h4><p>PLAYT.net · Umfrage konzipiert, durchgeführt und ausgewertet: 94 vollständige und 25 teilweise Antworten. Eine Grundlage für weitere Produktentscheidungen.</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+            <a class="outcomes__item" href="/portfolio/de/work/git-learning-games/">
+        <b>4 von 5</b>
+        <div><h4>Studierende fanden Teamprozesse verständlicher erklärt</h4><p>TH Köln · im qualitativen Vergleich zweier Prototypen half Gitty Pritty laut den Teilnehmenden besser, Team- und Repository-Prozesse zu verstehen. Daraus entstand die Richtung für die nächste Iteration.</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+          </div>
+  </div>
+    </div>
+</section>
+
+<section id="about" class="about wrap">
+  <div class="about-scene" x-data="aboutScene">
+  <div class="about-scene__pin">
+  <div class="about-scene__card">
+    <div class="about__intro">
+    <h2 class="sr">Über mich</h2>
+    <p class="about__statement">Research, Design und Code aus einer Hand.</p>
+    <div class="about__foot">
+      <span><b>Roman Blagov</b>Product Designer in Deutschland</span>
+      <span class="r"><b>Produktansatz</b>Entscheidungen auf Basis von Research und Daten</span>
+    </div>
+  </div>
+  
+  <div class="bento">
+    <figure class="bento__photo">
+      <picture>
+        <source media="(min-width: 1100px)" srcset="/portfolio/assets/img/about-wide-960.webp 960w, /portfolio/assets/img/about-wide.webp 1920w" sizes="98vw">
+        <img class="bento__img" src="/portfolio/assets/img/about.webp" alt="Roman Blagov" width="1120" height="1400" srcset="/portfolio/assets/img/about-640.webp 640w, /portfolio/assets/img/about.webp 1120w" sizes="(min-width: 1728px) 792px, (min-width: 961px) 44vw, 90vw" loading="lazy" decoding="async">      </picture>
+    </figure>
+    <div class="bento__stats">
+
+        <div class="bento__stat bento__stat--accent"><b>6+</b><span>Jahre Erfahrung in Research, Produktdesign und Designsystemen</span></div>
+        <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--0" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-connections">
+      <path class="pv-guide" d="M20 14H380M20 82H380"/>
+      <path class="pv-link" d="M44 48H106M158 48H260M296 48H356"/>
+      <path class="pv-dash" d="M132 76V90H368"/>
+      <path class="pv-arrow" d="m340 44 4 4-4 4"/>
+    </g>
+    <g class="pv-from"><circle class="pv-soft" cx="32" cy="48" r="12"/></g>
+    <g class="pv-emphasis">
+      <circle class="pv-focus-ring" cx="132" cy="48" r="35"/>
+      <rect class="pv-solid" x="106" y="22" width="52" height="52" rx="14"/>
+      <path class="pv-white" d="M123 49L129 55L142 41"/>
+    </g>
+    <g class="pv-to">
+      <rect class="pv-outline" x="260" y="30" width="36" height="36" rx="10"/>
+      <circle class="pv-soft" cx="368" cy="48" r="12"/>
+    </g>
+    <path class="pv-tick" d="M126 6H138M132 1V11"/>
+    </svg>
+</div>
+  <h3>Beim riskantesten Schritt anfangen</h3>
+  <p>Ich kartiere die Journey inklusive Non-Happy-Paths und mache aus jedem vermuteten Abbruch eine prüfbare Hypothese. Verbessert wird zuerst dort, wo Nutzer am ehesten scheitern.</p>
+</article>
+
+        <div class="bento__tile bento__tile--system">
+      <div class="sysmap" aria-hidden="true">
+        <svg viewBox="0 0 320 150" preserveAspectRatio="none">
+          <path class="sysmap__ln" d="M160 75 62 28M160 75 258 28M160 75 62 122M160 75 258 122"/>
+        </svg>
+        <span class="sysmap__n sysmap__n--0">Research</span><span class="sysmap__n sysmap__n--1">Design</span><span class="sysmap__n sysmap__n--2">Code</span><span class="sysmap__n sysmap__n--3">Analytics</span>        <span class="sysmap__c">Produkt</span>
+      </div>
+      <h3>Ich sehe ein Produkt als System</h3>
+      <p>Ein Online-Antrag hängt am Backend, an der Analytics, an der Marke und an den Menschen, die Anträge bearbeiten. Ich gestalte mit allen im Blick.</p>
+    </div>
+    
+    <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--3" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-connections">
+      <path class="pv-guide" d="M20 9V87H380M20 19H380M20 41H380M20 63H380"/>
+      <path class="pv-dash" d="M20 41H380"/>
+      <path class="pv-range" d="M80 49V72M168 32V61M256 14V44"/>
+      <path class="pv-link" d="M73 49H87M73 72H87M161 32H175M161 61H175M249 14H263M249 44H263"/>
+    </g>
+    <g class="pv-from">
+      <circle class="pv-soft" cx="80" cy="61" r="7"/>
+      <circle class="pv-soft" cx="168" cy="46" r="7"/>
+    </g>
+    <g class="pv-emphasis">
+      <circle class="pv-focus-ring" cx="256" cy="29" r="15"/>
+      <circle class="pv-solid" cx="256" cy="29" r="7"/>
+    </g>
+    <g class="pv-to">
+      <rect class="pv-solid" x="334" y="16" width="32" height="32" rx="9"/>
+      <path class="pv-white" d="m342 32 5 5 10-11"/>
+    </g>
+    <path class="pv-tick" d="M80 90V94M168 90V94M256 90V94"/>
+    </svg>
+</div>
+  <h3>Messen statt raten</h3>
+  <p>Events und Kennzahlen definiere ich vor dem Release, damit eine Änderung an Zahlen statt an Meinungen beurteilt wird – bei Care Concept habe ich dafür die Matomo-Grundlage aufgebaut.</p>
+</article>
+    </div>
+    <div class="bento__tiles">
+        <div class="bento__tile bento__tile--data">
+      <div class="spark" aria-hidden="true">
+        <svg viewBox="0 0 320 120" preserveAspectRatio="none">
+          <path class="spark__grid" d="M0 30H320M0 60H320M0 90H320"/>
+          <path class="spark__area" d="M0 104 C40 98 70 96 110 86 S180 70 220 54 290 26 320 14 V120 H0Z"/>
+          <path class="spark__ln" pathLength="1" d="M0 104 C40 98 70 96 110 86 S180 70 220 54 290 26 320 14"/>
+        </svg>
+      </div>
+      <h3>Daten vor Geschmack</h3>
+      <p>Zuerst Umfragen, Journey Maps und Analytics-Events, danach folgen die visuellen Entscheidungen.</p>
+    </div>
+            <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--1" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-from">
+      <rect class="pv-outline" x="20" y="8" width="64" height="22" rx="7"/>
+      <rect class="pv-solid" x="20" y="38" width="26" height="24" rx="6"/>
+      <rect class="pv-soft" x="58" y="38" width="26" height="24" rx="6"/>
+      <rect class="pv-outline" x="20" y="70" width="64" height="18" rx="5"/>
+    </g>
+    <g class="pv-connections">
+      <path class="pv-dash" d="M98 19H118V79H98M118 48H186"/>
+      <path class="pv-arrow" d="m179 43 5 5-5 5"/>
+    </g>
+    <g class="pv-to">
+      <rect class="pv-paper" x="206" y="7" width="174" height="82" rx="12"/>
+      <path class="pv-guide" d="M206 27H380"/>
+      <circle class="pv-dot" cx="219" cy="17" r="2"/>
+      <circle class="pv-dot" cx="227" cy="17" r="2"/>
+      <circle class="pv-dot" cx="235" cy="17" r="2"/>
+      <rect class="pv-soft" x="219" y="38" width="148" height="12" rx="4"/>
+      <g class="pv-emphasis"><rect class="pv-solid" x="219" y="60" width="34" height="19" rx="6"/></g>
+      <rect class="pv-soft" x="265" y="60" width="102" height="7" rx="3"/>
+      <path class="pv-link" d="M266 77H346"/>
+    </g>
+    </svg>
+</div>
+  <h3>Gestalten, was sich bauen lässt</h3>
+  <p>Den Frontend-Code schreibe ich selbst (PHP, JavaScript, Alpine.js, React; SwiftUI für eigene Apps) – so wird jede Entscheidung an echten technischen und rechtlichen Grenzen geprüft.</p>
+</article>
+        <article class="bento__tile bento__tile--principle">
+  <div class="principle-visual principle-visual--2" x-data="principleVisual" aria-hidden="true">
+  <svg viewBox="0 0 400 96" fill="none" focusable="false">
+      <g class="pv-connections">
+      <path class="pv-link" d="M200 36V49M68 60V49H332V60M200 49V60"/>
+      <circle class="pv-dot" cx="200" cy="49" r="3"/>
+    </g>
+    <g class="pv-emphasis">
+      <rect class="pv-solid" x="160" y="4" width="80" height="32" rx="10"/>
+      <rect class="pv-white-fill" x="173" y="13" width="9" height="9" rx="2"/>
+      <circle class="pv-white-fill" cx="200" cy="17.5" r="4.5"/>
+      <path class="pv-white" d="M218 14H227M218 21H227M173 29H227"/>
+    </g>
+        <g class="pv-from">
+      <rect class="pv-paper" x="18" y="60" width="100" height="32" rx="7"/>
+      <path class="pv-guide" d="M18 70H118"/>
+      <rect class="pv-soft" x="26" y="76" width="20" height="11" rx="3"/>
+      <path class="pv-link" d="M57 78H105M57 85H90"/>
+    </g>
+        <g class="pv-to">
+      <rect class="pv-paper" x="150" y="60" width="100" height="32" rx="7"/>
+      <path class="pv-guide" d="M150 70H250"/>
+      <rect class="pv-soft" x="158" y="76" width="20" height="11" rx="3"/>
+      <path class="pv-link" d="M189 78H237M189 85H222"/>
+    </g>
+        <g class="pv-to">
+      <rect class="pv-paper" x="282" y="60" width="100" height="32" rx="7"/>
+      <path class="pv-guide" d="M282 70H382"/>
+      <rect class="pv-soft" x="290" y="76" width="20" height="11" rx="3"/>
+      <path class="pv-link" d="M321 78H369M321 85H354"/>
+    </g>
+        </svg>
+</div>
+  <h3>Systeme vor Screens</h3>
+  <p>Zuerst lege ich gemeinsame Tokens, Komponenten und Dokumentation an, damit eine einmal gebaute Lösung auf der Website, in Formularen und in E-Mails wiederverwendet werden kann.</p>
+</article>
+            <div class="bento__stat"><b>M.Sc.</b><span>Medieninformatik, TH Köln, 2025</span></div>
+        </div>
+  </div>
+  </div>
+  </div>
+  </div>
+
+  <div class="cv" id="experience">
+    <div class="cv__heading">
+      <p class="eyebrow">Praxis und Wissen</p>
+      <h2>Erfahrung und Ausbildung</h2>
+    </div>
+    <div class="cv__timeline">
+            <section class="cv__group">
+        <h3>Berufserfahrung</h3>
+        <ol>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">01</span>
+            <div><h4>Care Concept AG</h4><p class="cv__meta">Frontend & UX Designer · seit 12/2025</p><p>Einziger Designer im Unternehmen: Online-Anträge, Designsystem, Website, Matomo-Analytics und ein interner E-Mail-Kampagnen-Builder.</p></div>
+            <span class="cv__current">Heute</span>          </li>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">02</span>
+            <div><h4>Royalgen</h4><p class="cv__meta">UX Strategist (projektbasiert) · 03/2024 – 05/2025</p><p>Pränatale Gentests: Jobs to be Done, Lean Canvas mit dem Product Owner, Prototyping, Usability-Tests, MVP-Launch.</p></div>
+                      </li>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">03</span>
+            <div><h4>PLAYT.net AG · Clash Paradise</h4><p class="cv__meta">UX/UI Designer (Werkstudent) · 05/2023 – 05/2025</p><p>Kompetitive Gaming-Plattform: Spielerumfrage, Journey-Analyse, Konzepte und Prototypen, Designsystem und UI-Standards, Landingpages.</p></div>
+                      </li>
+                  </ol>
+      </section>
+            <section class="cv__group">
+        <h3>Ausbildung</h3>
+        <ol>
+                    <li class="cv__entry">
+            <span class="cv__index" aria-hidden="true">01</span>
+            <div><h4>M.Sc. Medieninformatik</h4><p class="cv__meta">TH Köln · Abschluss 06/2025 (120 ECTS)</p><p>Masterarbeit: <a href="/portfolio/de/work/git-learning-games/">Konzeption und Playtest zweier Lernspiele für Git & GitHub</a> – Studierendenumfrage, Interviews mit Lehrenden, zwei Prototypen, vergleichender Playtest.</p></div>
+                      </li>
+                  </ol>
+      </section>
+          </div>
+    <div class="cv__details">
+            <section class="cv__group"><h3>Führung &amp; Engagement</h3><ul>
+        <li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">01</span><p>Einen langsamen manuellen Workflow im Marketing erkannt und unaufgefordert den E-Mail-Kampagnen-Builder gebaut, mit dem das Team heute arbeitet</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">02</span><p>Schnittstelle zwischen Geschäftsleitung, Fachbereich und IT für Website und Online-Anträge</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">03</span><p>Mentoring eines Junior-Kollegen</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">04</span><p>Kanban im Web-Team eingeführt</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">05</span><p>Reviews von Code und SEO-kritischen Änderungen (z. B. URL-Erhalt)</p></li>      </ul></section>
+            <section class="cv__group"><h3>Kompetenzen</h3><ul>
+        <li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">01</span><p>Produkt & UX: Research, Audits, Journey Mapping, Prototyping, Usability-Tests</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">02</span><p>Designsysteme: Figma-Variablen, Tokens, Komponentenarchitektur, Dokumentation</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">03</span><p>Design Engineering: HTML/CSS, JavaScript, Alpine.js, React, PHP, Headless-APIs, SwiftUI</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">04</span><p>Research: Umfragen & statistische Auswertung, JTBD, Lean Canvas, Interviews, Playtests</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">05</span><p>Analytics: Matomo-Events und Funnel-Definitionen, Dashboards, technisches SEO</p></li>      </ul></section>
+            <section class="cv__group"><h3>Referenzen</h3><ul>
+        <li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">01</span><p>Arbeitszeugnis der PLAYT.net AG (06/2025)</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">02</span><p>Empfehlungsschreiben der Royalgen (05/2025)</p></li><li class="cv__detail-entry"><span class="cv__index" aria-hidden="true">03</span><p>Beides auf Anfrage</p></li>      </ul></section>
+            <section class="cv__group cv__languages"><h3>Sprachen</h3><p class="cv__language-list">Russisch (Muttersprache) · Deutsch · Englisch</p></section>
+    </div>
+      </div>
+</section>
+
+  </main>
+
+    <footer id="contact" class="contact-footer expanding-surface" x-data="expandingSurface">
+    <video class="section-video" x-data="backgroundVideo" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
+           poster="/portfolio/assets/img/decorative/footer-video-poster.webp"
+           data-src="/portfolio/assets/img/decorative/generated_texture.mp4"></video>
+    <div class="contact-footer__inner">
+    <div class="contact-footer__top">
+      <div class="contact-footer__invitation">
+        <p class="eyebrow">Eine Herausforderung fürs Produkt?</p>
+        <h2>Lass uns sprechen</h2>
+        <p>Offen für Senior- / Lead-Product-Design-Rollen in Deutschland und remote.</p>
+        <a class="contact-footer__email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav aria-label="Navigation">
+        <h3>Navigation</h3>
+        <a href="#work">Projekte</a>
+        <a href="#approach">Arbeitsweise</a>
+        <a href="#about">Über mich</a>
+        <a href="#experience">Erfahrung und Ausbildung</a>
+      </nav>
+      <nav aria-label="Anderswo">
+        <h3>Anderswo</h3>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn ↗</a>
+                <a href="mailto:hello@example.com">Schreiben Sie mir ↗</a>
+        <div class="contact-footer__languages">
+                    <a href="/portfolio/en/" lang="en">EN</a>
+                    <a href="/portfolio/de/" lang="de" aria-current="true">DE</a>
+                    <a href="/portfolio/ru/" lang="ru">RU</a>
+                  </div>
+      </nav>
+    </div>
+    <div class="contact-footer__bottom">
+      <span>© 2026 Roman Blagov</span>
+      <nav aria-label="Legal">
+        <a href="/portfolio/de/impressum/">Impressum</a>
+        <a href="/portfolio/de/datenschutz/">Datenschutz</a>
+      </nav>
+      <a class="totop" href="#top">Nach oben ↑</a>
+    </div>
+    <div class="contact-footer__wordmark" aria-hidden="true">Blagov</div>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Schließen ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

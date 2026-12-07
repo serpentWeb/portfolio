@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Концепция прогрессии для Clash Paradise: уровни, достижения и награды – Roman Blagov</title>
+  <meta name="description" content="Кейс: концепция прогрессии, достижений и наград и компонентная дизайн-система для игровой платформы Clash Paradise (PLAYT.net).">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/ru/work/competitive-progression/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/competitive-progression/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/competitive-progression/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/competitive-progression/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/competitive-progression/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Концепция прогрессии для Clash Paradise: уровни, достижения и награды – Roman Blagov">
+  <meta property="og:description" content="Кейс: концепция прогрессии, достижений и наград и компонентная дизайн-система для игровой платформы Clash Paradise (PLAYT.net).">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/ru/work/competitive-progression/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/clash-games-screen.webp">  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Концепция прогрессии для Clash Paradise: уровни, достижения и награды",
+            "description": "Кейс: концепция прогрессии, достижений и наград и компонентная дизайн-система для игровой платформы Clash Paradise (PLAYT.net).",
+            "inLanguage": "ru",
+            "url": "https://serpentweb.github.io/portfolio/ru/work/competitive-progression/",
+            "keywords": "Геймификация, Продуктовые механики, Дизайн-системы, Mobile-first",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/ru/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Проекты",
+                    "item": "https://serpentweb.github.io/portfolio/ru/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Концепция прогрессии для Clash Paradise: уровни, достижения и награды",
+                    "item": "https://serpentweb.github.io/portfolio/ru/work/competitive-progression/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Перейти к содержимому</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/ru/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/ru/#work" @click="menu = false">Проекты</a>
+        <a href="/portfolio/ru/#approach" @click="menu = false">Как я работаю</a>
+        <a href="/portfolio/ru/#about" @click="menu = false">Обо мне</a>
+        <a href="/portfolio/ru/#contact" @click="menu = false">Контакты</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/competitive-progression/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang" href="/portfolio/de/work/competitive-progression/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang is-current" href="/portfolio/ru/work/competitive-progression/" hreflang="ru" lang="ru"
+           title="Русский" aria-current="true">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Меню">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/ru/#work">← Все проекты</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">PLAYT.net · Clash Paradise · 2023–2025</p>
+        <h1>Концепция прогрессии для Clash Paradise: уровни, достижения и награды</h1>
+        <p class="case__lede">Концепция прогрессии для соревновательной игровой платформы: прогресс после каждого матча, в том числе проигранного, отдельно от рейтинга навыка, плюс компонентная дизайн-система экранов.</p>
+        <ul class="tags"><li>Геймификация</li><li>Продуктовые механики</li><li>Дизайн-системы</li><li>Mobile-first</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/clash-games-screen.webp" data-alt="Мобильный каталог игр Clash Paradise" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/clash-games-screen.webp" alt="Мобильный каталог игр Clash Paradise" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/clash-games-screen-640.webp 640w, /portfolio/assets/img/cases/clash-games-screen.webp 720w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="720" height="1559"></button><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Компания</dt><dd>PLAYT.net AG · продукт: Clash Paradise</dd></div><div><dt>Роль</dt><dd>UX/UI-дизайнер (Werkstudent) — продуктовые механики, дизайн-система, лендинги</dd></div><div><dt>Период</dt><dd>Май 2023 – май 2025</dd></div><div><dt>Команда</dt><dd>Продакт-менеджмент, разработка, кросс-функциональная работа с маркетингом</dd></div><div><dt>Исследовательская база</dt><dd>Опрос игроков, 119 ответов — <a href="/portfolio/ru/work/player-research/">отдельный кейс</a></dd></div><div><dt>Статус</dt><dd>Система прогрессии: <span class="status status--concept">Концепт</span> · дизайн-система: развивалась и поддерживалась в течение работы</dd></div><div><dt>Инструменты и стек</dt><dd>Figma · FigJam · Framer · Mixpanel · Atomic Design · дизайн-токены · Scrumban → Kanban</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="На этой странице">
+      <p class="toc__title">На этой странице</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Обзор</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Задача и проблема</a></li>
+                <li><a href="#goals" :class="{ 'is-active': active === 'goals' }">Цели</a></li>
+                <li><a href="#research-base" :class="{ 'is-active': active === 'research-base' }">Исследовательская база</a></li>
+                <li><a href="#players" :class="{ 'is-active': active === 'players' }">Сегменты игроков</a></li>
+                <li><a href="#model" :class="{ 'is-active': active === 'model' }">Модель прогрессии</a></li>
+                <li><a href="#fairness" :class="{ 'is-active': active === 'fairness' }">Честность и злоупотребления</a></li>
+                <li><a href="#ui" :class="{ 'is-active': active === 'ui' }">Интерфейс</a></li>
+                <li><a href="#system" :class="{ 'is-active': active === 'system' }">Дизайн-система</a></li>
+                <li><a href="#beyond" :class="{ 'is-active': active === 'beyond' }">Ещё в PLAYT</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Итоги</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Обзор</h2>
+        <p class="lead">Clash Paradise от PLAYT.net — кроссплатформенная веб-платформа соревновательных браузерных игр: бесплатная практика, баттлы в реальном времени и турниры, миссии, ежемесячные лиги и денежные призы. В роли UX/UI-дизайнера я разработал концепцию прогрессии — уровни, достижения и награды, которые поощряют участие, не подрывая честную конкуренцию, — и развивал компонентную дизайн-систему, на которой работает интерфейс. Концепция опирается на проведённый мной опрос игроков, описанный в <a href="/portfolio/ru/work/player-research/">отдельном кейсе</a>.</p>
+<p>В Arbeitszeugnis моя роль описана как ведущее участие в стратегическом развитии и пользовательско-ориентированной оптимизации продукта — от концепции, прототипирования и тестирования новых функций до анализа пользовательских путей, опросов, дизайн-системы и лендингов.</p>
+      </section>
+            <section id="problem">
+        <h2>Задача и проблема</h2>
+        <p>Clash Paradise живёт за счёт игроков, которые возвращаются соревноваться. Но в соревновательном продукте большинство игроков проигрывает большую часть матчей, а призы достаются немногим. Прогрессия — очевидный ответ, но рискованный: прогресс для многих не должен выглядеть как навык, а любая награда провоцирует фарм, смурфинг, договорные матчи или ощущение, что успех покупается за деньги.</p>
+<p>Моя задача: спроектировать слой прогрессии и интерфейса — уровни, достижения, награды и экраны, которые их показывают, — на основе последовательной компонентной дизайн-системы, по которой может работать разработка.</p>
+<aside class="callout callout--insight"><span class="callout__kind">Инсайт</span><strong class="callout__title">Гипотеза: прогресс должен быть виден и после поражения</strong><div class="callout__body"><p>Рабочая гипотеза: если единственная обратная связь после матча — «ты проиграл», то игроку после нескольких поражений незачем возвращаться. Прогресс должен вознаграждать участие и рост, а не только победы.</p></div></aside>      </section>
+            <section id="goals">
+        <h2>Цели</h2>
+        <ol>
+<li><strong>Вознаграждать участие, а не только победы</strong> — видимый прогресс после каждого матча, в том числе проигранного.</li>
+<li><strong>Сохранить честную конкуренцию</strong> — статус отдельно от навыка, защита от фарма, смурфинга, договорных матчей и ощущения pay-to-win.</li>
+<li><strong>Опираться на то, что игроки уже ценят</strong> — призы, любимые игры и миссии, — а не конкурировать с этим.</li>
+<li><strong>Сохранить растущий кроссплатформенный интерфейс последовательным</strong> — компонентные UI-стандарты, по которым может работать разработка.</li>
+</ol>
+<p><strong>Критерии успеха</strong> (предложены, не измерялись): удержание D1/D7, матчи на активного игрока в неделю, доля игроков, дошедших до 5-го уровня, и оценка удовлетворённости наградами в повторном опросе относительно базовых 3,94.</p>
+      </section>
+            <section id="research-base">
+        <h2>Исследовательская база</h2>
+        <p>Концепция опирается на опрос игроков, который я разработал, провёл и проанализировал (119 ответов, 94 полных). Здесь важнее всего четыре вывода:</p>
+<ul>
+<li>Награды — самая низко оценённая область: 3,94 из 5 (n = 101) против 4,52 в целом (n = 111).</li>
+<li>43 из 111 игроков очень часто получают слишком сильных соперников — поражение для них обычный опыт.</li>
+<li>Визиты ведут любимые игры и призы; миссии (32 из 111) и подъём в лиге (22 из 111) — второстепенные мотивы.</li>
+<li>В открытых ответах повторяются сомнения в честности и злоупотребления через мультиаккаунты; 103 из 119 респондентов отвечали с мобильного.</li>
+</ul>
+<p>Метод, все выводы и ограничения: <a href="/portfolio/ru/work/player-research/">Что сказали 119 игроков</a>.</p>
+      </section>
+            <section id="players">
+        <h2>Сегменты игроков (концепция)</h2>
+        <p>Концепция сопоставляет трём рабочим сегментам то, что их удерживает:</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>Сегмент</th><th>Мотивация</th><th>Что даёт им система</th></tr></thead>
+<tbody>
+<tr><td>Соревнующиеся</td><td>Ранг, мастерство, признание</td><td>Рейтинг по навыку, престижные достижения</td></tr>
+<tr><td>Постоянные игроки</td><td>Привычка, принадлежность к сообществу</td><td>Уровни за участие, серии, сезонные цели</td></tr>
+<tr><td>Новички</td><td>Понимание, первые успехи</td><td>Достижения онбординга, быстрые первые повышения уровня</td></tr>
+</tbody>
+</table></div>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Модель мотивации и сегменты игроков"><strong class="ph__title">Модель мотивации и сегменты игроков</strong></div></figure>      </section>
+            <section id="model">
+        <h2>Модель прогрессии (концепция)</h2>
+        <p>Три механики с разными задачами, связанные между собой:</p>
+<ul>
+<li><strong>Уровни (XP)</strong> — долгосрочный прогресс, зарабатывается участием и не теряется после поражения.</li>
+<li><strong>Достижения</strong> — конкретные цели (закрыто / в процессе / открыто), которые знакомят с платформой и вознаграждают навык или разнообразие.</li>
+<li><strong>Награды</strong></li>
+</ul>
+<p>Петля: действия → XP → уровни → разблокировки, с заметным моментом повышения уровня сразу после матча — в том числе проигранного.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Как связаны уровни, достижения и награды"><strong class="ph__title">Как связаны уровни, достижения и награды</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Кривая XP и темп прогрессии по уровням"><strong class="ph__title">Кривая XP и темп прогрессии по уровням</strong></div></figure>      </section>
+            <section id="fairness">
+        <h2>Честность и злоупотребления</h2>
+        <p>Любая награда создаёт стимул её обойти — а игроки уже упоминали мультиаккаунты и честность в опросе. Концепция закрывает очевидные эксплойты:</p>
+<ul>
+<li><strong>Фарм</strong> — лимиты XP / убывающая отдача за повторяющиеся действия с малыми усилиями.</li>
+<li><strong>Договорные матчи и смурфинг</strong></li>
+<li><strong>Ощущение pay-to-win</strong> — награды прогрессии дают статус, а не преимущество.</li>
+</ul>
+<aside class="callout callout--decision"><span class="callout__kind">Решение</span><strong class="callout__title">Разделить статус и навык</strong><div class="callout__body"><p>Уровень показывает вовлечённость, ранг — навык. Смешав их, мы позволили бы гриндерам выглядеть чемпионами — и разочаровали бы обе группы, особенно тех, кто и так часто получает слишком сильных соперников.</p></div></aside>      </section>
+            <section id="ui">
+        <h2>Интерфейс</h2>
+        <div class="shots shots--2"><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/clash-achievements-screen.webp" data-alt="Карточки достижений и прогресс в Clash Paradise" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/clash-achievements-screen.webp" alt="Карточки достижений и прогресс в Clash Paradise" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/clash-achievements-screen-640.webp 640w, /portfolio/assets/img/cases/clash-achievements-screen.webp 720w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="720" height="1559"></button><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure><figure class="shot shot--normal shot--portrait"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/clash-games-screen.webp" data-alt="Мобильный каталог игр Clash Paradise" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/clash-games-screen.webp" alt="Мобильный каталог игр Clash Paradise" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/clash-games-screen-640.webp 640w, /portfolio/assets/img/cases/clash-games-screen.webp 720w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="720" height="1559"></button><figcaption>Реальный экран, экспортированный из локального архива Figma.</figcaption></figure></div><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Анимация повышения уровня"><strong class="ph__title">Анимация повышения уровня</strong></div></figure>      </section>
+            <section id="system">
+        <h2>Mobile-first дизайн-система</h2>
+        <p>Интерфейс построен на дизайн-системе платформы, которую я структурно расширял и последовательно поддерживал всё время работы; вместе с разработкой я внедрял компонентные UI-стандарты. Система построена по Atomic Design: цветовые и типографские токены и компоненты для соревновательного контента — карточки матчей, турнирные сетки, лидерборды и значки — с документацией и спецификациями для разработки.</p>
+<p>Команда работала по Scrumban, а затем по Kanban, поэтому дизайн поставлялся небольшими непрерывными порциями вместе с продакт-менеджментом и разработкой.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Обзор дизайн-системы PLAYT.net"><strong class="ph__title">Обзор дизайн-системы PLAYT.net</strong></div></figure>      </section>
+            <section id="beyond">
+        <h2>Ещё в PLAYT</h2>
+        <ul>
+<li><strong>Лендинги и маркетинговые визуалы</strong> — творческое и техническое участие в создании лендингов и визуальных маркетинговых материалов вместе с кросс-функциональными командами, включая немецкие и английские тексты заголовков.</li>
+<li><strong>Пользовательские пути</strong> — постоянный анализ путей и логики взаимодействия количественными и качественными методами, например анализ глубины скролла мобильного лендинга.</li>
+<li><strong>Концепции функций</strong> — концепция, прототипирование и пользовательское тестирование новых UI- и продуктовых функций.</li>
+</ul>
+      </section>
+            <section id="results">
+        <h2>Итоги</h2>
+        <p><strong>Что сделано.</strong></p>
+<ul>
+<li>Концепция прогрессии из трёх связанных механик — уровни (XP), достижения и награды — и петля действия → XP → уровни → разблокировки, включая прогресс после проигранного матча.</li>
+<li>Правила честности: статус отдельно от рейтинга навыка, лимиты XP / убывающая отдача против фарма, награды прогрессии как статус, а не преимущество.</li>
+<li>Три рабочих сегмента игроков — соревнующиеся, постоянные, новички — с тем, что система даёт каждому.</li>
+<li>Развитие дизайн-системы и компонентные UI-стандарты в течение всей работы; лендинги и маркетинговые визуалы.</li>
+</ul>
+<p><strong>Исследовательская база.</strong> Концепция нацелена на две самые слабые области опроса игроков — награды и честность матчмейкинга (<a href="/portfolio/ru/work/player-research/">отдельный кейс</a>).</p>
+<p><strong>Что не измерялось.</strong> Система прогрессии осталась концепцией: запуск ни одной её части не подтверждён, поэтому результатов по удержанию или вовлечённости нет, а влияние дизайн-системы на скорость handoff никогда не измерялось. Для проверки: тест прототипа с игроками из каждого сегмента, затем поэтапный запуск с измерением удержания D1/D7, матчей на активного игрока в неделю, доли игроков, дошедших до 5-го уровня, и оценки наград в повторном опросе относительно базовых 3,94.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Чему я научился</span><strong class="callout__title">Сценарии злоупотреблений продумывались вместе с прогрессией</strong><div class="callout__body"><p>Проектировать прогрессию значило одновременно продумывать сценарии злоупотреблений: решить, чего уровень никогда не должен означать (навык) и чего награда никогда не должна покупать (преимущество), было таким же продуктовым решением, как сама кривая XP.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Следующий кейс">
+    <a href="/portfolio/ru/work/matomo-analytics/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/analytics-demo.webp" alt="Иллюстративный дашборд продуктовой аналитики с вымышленными данными — не реальный интерфейс Matomo" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/analytics-demo-640.webp 640w, /portfolio/assets/img/cases/analytics-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Следующий кейс</span>
+        <strong>От задания про клики и отказы к конверсии в заявку по каждому продукту в Matomo</strong>
+        <span>Care Concept AG · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Наверх ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/ru/imprint/">Impressum (выходные данные)</a>
+        <a href="/portfolio/ru/privacy/">Конфиденциальность</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Закрыть ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

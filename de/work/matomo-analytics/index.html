@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vom Klick-und-Bounce-Auftrag zur Antrags-Conversion je Produkt in Matomo – Roman Blagov</title>
+  <meta name="description" content="Kurze Case Study: Audit eines bestehenden Matomo-Setups und Definition von Zielen, Events und Segmenten für ein crossfunktionales Team bei Care Concept.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/de/work/matomo-analytics/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/matomo-analytics/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/matomo-analytics/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/matomo-analytics/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/matomo-analytics/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Vom Klick-und-Bounce-Auftrag zur Antrags-Conversion je Produkt in Matomo – Roman Blagov">
+  <meta property="og:description" content="Kurze Case Study: Audit eines bestehenden Matomo-Setups und Definition von Zielen, Events und Segmenten für ein crossfunktionales Team bei Care Concept.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/de/work/matomo-analytics/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/analytics-demo.webp">  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Vom Klick-und-Bounce-Auftrag zur Antrags-Conversion je Produkt in Matomo",
+            "description": "Kurze Case Study: Audit eines bestehenden Matomo-Setups und Definition von Zielen, Events und Segmenten für ein crossfunktionales Team bei Care Concept.",
+            "inLanguage": "de",
+            "url": "https://serpentweb.github.io/portfolio/de/work/matomo-analytics/",
+            "keywords": "Analytics, Measurement Design, Matomo, Interdisziplinär",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/de/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Projekte",
+                    "item": "https://serpentweb.github.io/portfolio/de/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Vom Klick-und-Bounce-Auftrag zur Antrags-Conversion je Produkt in Matomo",
+                    "item": "https://serpentweb.github.io/portfolio/de/work/matomo-analytics/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/de/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/de/#work" @click="menu = false">Projekte</a>
+        <a href="/portfolio/de/#approach" @click="menu = false">Arbeitsweise</a>
+        <a href="/portfolio/de/#about" @click="menu = false">Über mich</a>
+        <a href="/portfolio/de/#contact" @click="menu = false">Kontakt</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/matomo-analytics/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang is-current" href="/portfolio/de/work/matomo-analytics/" hreflang="de" lang="de"
+           title="Deutsch" aria-current="true">DE</a>
+                <a class="lang" href="/portfolio/ru/work/matomo-analytics/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menü">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/de/#work">← Alle Projekte</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>Vom Klick-und-Bounce-Auftrag zur Antrags-Conversion je Produkt in Matomo</h1>
+        <p class="case__lede">Aus dem Auftrag „mehr Klicks, weniger Bounce“ wurden Conversion zum Antrag je Produkt, ein Tracking-Vertrag mit 8 Events und ein verständlicher Plan für Entwickler, Marketing und Product Owner. In Matomo eingerichtet; die Nutzung im Team beginnt gerade.</p>
+        <ul class="tags"><li>Analytics</li><li>Measurement Design</li><li>Matomo</li><li>Interdisziplinär</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/analytics-demo.webp" data-alt="Illustratives Produktanalyse-Dashboard mit fiktiven Daten — nicht die tatsächliche Matomo-Oberfläche" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/analytics-demo.webp" alt="Illustratives Produktanalyse-Dashboard mit fiktiven Daten — nicht die tatsächliche Matomo-Oberfläche" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/analytics-demo-640.webp 640w, /portfolio/assets/img/cases/analytics-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrativer Screen mit fiktiven Daten, weder das tatsächliche Matomo-Dashboard noch Ergebnisse von Care Concept. Das Original wird später ergänzt.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Unternehmen</dt><dd>Care Concept AG</dd></div><div><dt>Rolle</dt><dd>Einziger Designer · Measurement Owner – Zieldefinition, Tracking-Plan, Event-Vertrag, Segmente, Onboarding des Teams</dd></div><div><dt>Zeitraum</dt><dd>2026 · Audit des Live-Setups im Juli · Plan im September neu fokussiert · eingerichtet bis November</dd></div><div><dt>Team</dt><dd>Ich (Measurement Owner) · 2 Entwickler – Website-Code und Matomo-Admin · Marketingleitung und 3 Product Owner als Business Owner · Datenschutzverantwortliche für Consent</dd></div><div><dt>Status</dt><dd><span class="status status--rollout">Eingerichtet · Einführung läuft</span> Eingerichtet; die Nutzung im Team beginnt gerade</dd></div><div><dt>Tools &amp; Stack</dt><dd>Matomo (self-hosted) · Goals · Funnels · Heatmaps & Session Recordings (nur mit Consent) · Matomo Tag Manager · dataLayer-Event-Vertrag</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="Auf dieser Seite">
+      <p class="toc__title">Auf dieser Seite</p>
+      <ol>
+                <li><a href="#task" :class="{ 'is-active': active === 'task' }">Aufgabe &amp; Ziele</a></li>
+                <li><a href="#process" :class="{ 'is-active': active === 'process' }">Vorgehen</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Ergebnisse</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="task">
+        <h2>Aufgabe, Problem &amp; Ziele</h2>
+        <p class="lead">Matomo lief bei Care Concept bereits: Seitenaufrufe, Referrer, vier Custom Variables und ein Ziel „Abschluss“ speisten das Reporting an den Vorstand. Offen blieb, wo Menschen mit Interesse an einem Produkt auf dem Weg zum Online-Antrag aussteigen. Ich habe aus einem vagen Auftrag ein messbares Ziel und ein Messsystem gemacht, mit dem Entwickler, Marketing und Product Owner arbeiten können.</p>
+<p><strong>Ausgangslage (Audit, Juli 2026).</strong> Ein direkter JavaScript-Tracker; Seitenaufrufe, Link-Tracking, Referrer und Kanäle; Custom Variables <code>lang</code>, <code>tarif</code>, <code>vmnr</code>, <code>vmmx</code>; Ziel 2 „Abschluss“, manuell ausgelöst, höchstens einmal pro Besuch, ohne Umsatz. Der Tag Manager war verfügbar, die Website hatte aber keinen Container, und der geprüfte Ereignis-Bericht (27.07.2026) enthielt keine Events. Die Vorstandsberichte mussten weiter funktionieren.</p>
+<p><strong>Der Auftrag.</strong> Die Geschäftsleitung wollte die Klick-Conversion von „Jetzt buchen“ auf Produktseiten steigern und die Bounce Rate der Formulare senken – maßgeblich war am Ende der Umsatz. Beide Zahlen sind Diagnosen: Produkte werden in unterschiedlichen Situationen gekauft, und niemand wusste, wie viele Formulare abgebrochen, fehlerhaft oder ohne Zahlung abgeschickt wurden.</p>
+<p><strong>Ziele</strong> (Produktfokus mit dem Business abgestimmt):</p>
+<ul>
+<li>Erste Welle: Conversion zum abgeschickten Antrag steigern für <strong>Care College, Care Austria und Care Travel</strong> (der Basistarif, nicht Care Travel PLUS) – getrennt je Produkt gemessen.</li>
+<li>Primäre Kennzahl je Produkt: Clean-B2C-Besuche mit <code>application_submitted</code> ÷ Clean-B2C-Besuche mit <code>product_view</code> desselben Produkts, innerhalb eines Besuchs. Keine Misch-Rate – eine Verschiebung im Produktmix würde Wachstum vortäuschen.</li>
+<li>Zeigen, <em>wo</em> auf dem Weg Produktseite → Formular → Schritt → abgeschickter Antrag Menschen verloren gehen, und wie viele.</li>
+<li>Das System für Analytics-Neulinge nutzbar machen – Entwickler, Marketing, Product Owner –, nicht nur für einen Designer.</li>
+<li>Nichts kaputt machen: Vorstandsberichte bleiben vergleichbar; keine personenbezogenen Daten, Feldwerte oder Gesundheitsangaben in der Analytics.</li>
+</ul>
+<p>Ein numerisches Ziel wird bewusst erst nach vier Wochen stabiler Baseline gesetzt.</p>
+      </section>
+            <section id="process">
+        <h2>Vorgehen</h2>
+        <p><strong>1 · Erst auditieren, dann planen.</strong> Ich arbeitete ohne Admin-Rechte – die liegen bei einem Entwickler. Die Analyse des Live-Tracking-Snippets und der Berichte brachte konkrete Risiken zutage:</p>
+<ul>
+<li>Custom Variables werden <em>nach</em> <code>trackPageView</code> gesetzt – der erste Hit, auf einer Landingpage oft der einzige, geht so vermutlich ohne Produktkontext raus (im Netzwerk-Request zu prüfen).</li>
+<li><code>care-austria.at</code> und <code>.com</code> fehlen in <code>setDomains</code>: Der Weg eines Prioritätsprodukts kann in zwei Besuche zerfallen und seine ursprüngliche Quelle verlieren.</li>
+<li>Funnels und Heatmaps/Session Recordings sind aktiv, Form Analytics wurde bewusst nicht gekauft, und das Tracking-Skript wartet bereits auf Consent.</li>
+</ul>
+<p>Jede Korrektur, die Vorstandszahlen berührt, folgt dem Ablauf „Snapshot → Änderung → Abgleich“.</p>
+<p><strong>2 · Den Mess-Vertrag definieren.</strong> 8 Kern-Events für die erste Welle: <code>product_view</code>, <code>cta_clicked</code>, <code>begin_checkout</code>, <code>form_step_viewed</code>, <code>form_step_submit_attempted</code>, <code>form_step_completed</code>, <code>form_step_error</code>, <code>application_submitted</code>. Der Vertrag trennt, was eine Person getan hat, von dem, was der Server bestätigt: Ein Klick ist kein geladenes Formular, ein Versuch kein abgeschlossener Schritt, und <code>application_submitted</code> (das Backend hat den Antrag angenommen) ist weder spätere Annahme noch Zahlung. Jeder Schritt hat genau eine Abschlussquelle – den AJAX-Callback oder den nächsten serverseitig gerenderten Block –, damit nichts doppelt zählt. Die drei Formulare unterscheiden sich (Care Austria fragt Gesundheitsangaben ab, Care Travel nicht); sie teilen ein Event-Vokabular, bekommen aber eigene Step-IDs.</p>
+<p><strong>3 · Nach beobachtetem Verhalten segmentieren, nicht nach Personas.</strong> Besuche werden nach Produktkontext × beobachteter Stufe eingeordnet (Interesse → Absicht → qualifiziert → Antragsteller → konvertiert). Drei Produkt-Kohorten – Clean B2C + Care College / Care Austria / Care Travel; Makler und von Maklern vermittelte Besuche laufen getrennt, damit ein Makler mit mehreren Policen den Endkunden-Funnel nicht verzerrt.</p>
+<p><strong>4 · Privacy by Design.</strong> Keine personenbezogenen Daten, Feldwerte, Gesundheitsangaben, rohen Makler-IDs oder vollständigen Fehlertexte in der Analytics; Heatmaps und Recordings erst nach einer Consent-Entscheidung und mit Maskierung – und beim Schritt mit Gesundheitsfragen nicht ohne schriftliche Freigabe der Datenschutzverantwortlichen.</p>
+<p><strong>5 · Nutzbar machen für ein Team ohne Analytics-Erfahrung.</strong> Ein One-Pager für die Geschäftsleitung und ein interaktiver Arbeits-Hub: 42 Tickets nach Rollen (Designer · Entwickler 1 für den Website-Code · Entwickler 2 für Matomo), jedes beginnt mit „was tun / warum / wer / wie sieht fertig aus“, dazu Glossar, Gates mit Definition of Done, Decision Log und eine QA-Kette von der Nutzeraktion bis zum Besucher-Log. Als der rein sequenzielle Plan ins Stocken zu geraten drohte, habe ich eine parallele Spur ergänzt, die sofort die vorhandenen Berichte zu Seiten, Transitions und Zielen auswertet.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Das Ergebnis messen, nicht den Button</strong><div class="callout__body"><p>Klicks auf „Jetzt buchen“ und die Bounce Rate der Formulare bleiben Diagnosen. Erfolg ist die Bestätigung des Antrags durch den Server – der erste Moment, der für das Business zählt.</p></div></aside><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Von der Produktseite zum abgeschickten Antrag"><strong class="ph__title">Von der Produktseite zum abgeschickten Antrag</strong></div></figure><figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/analytics-demo.webp" data-alt="Illustratives Produktanalyse-Dashboard mit fiktiven Daten — nicht die tatsächliche Matomo-Oberfläche" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/analytics-demo.webp" alt="Illustratives Produktanalyse-Dashboard mit fiktiven Daten — nicht die tatsächliche Matomo-Oberfläche" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/analytics-demo-640.webp 640w, /portfolio/assets/img/cases/analytics-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrativer Screen mit fiktiven Daten, weder das tatsächliche Matomo-Dashboard noch Ergebnisse von Care Concept. Das Original wird später ergänzt.</figcaption></figure>      </section>
+            <section id="results">
+        <h2>Ergebnisse</h2>
+        <p><span class="status status--rollout">Eingerichtet · Einführung läuft</span> Matomo ist eingerichtet, und das Team beginnt gerade, damit zu arbeiten (November 2026). Auf Basis der neuen Daten wurde noch keine Produktentscheidung getroffen – dieser Case zeigt das Fundament, keine Wirkung.</p>
+<ul class="metrics"><li class="metric"><span class="metric__value">3</span><span class="metric__label">Produkt-Funnels mit getrennter Conversion</span><span class="metric__note">Care College · Care Austria · Care Travel</span></li><li class="metric"><span class="metric__value">8</span><span class="metric__label">Kern-Events im Vertrag der ersten Welle</span><span class="metric__note">vom Produktaufruf bis zum abgeschickten Antrag</span></li><li class="metric"><span class="metric__value">42</span><span class="metric__label">Tickets im rollenbasierten Arbeitsplan</span><span class="metric__note">Designer · Website-Entwickler · Matomo-Admin</span></li><li class="metric"><span class="metric__value">4</span><span class="metric__label">technische Verträge</span><span class="metric__note">URL, dataLayer, Segment-Registry, Matomo-Spezifikation</span></li></ul><p>Was sich schon geändert hat: Der Auftrag hat sich von Button-Klicks und Bounce Rate zu einem überprüfbaren Ergebnis je Produkt verschoben, und die Definitionen von Schritt, Fehler und Antrag sind für Entwickler und Business gleichermaßen festgehalten.</p>
+<p><strong>Als Nächstes:</strong> vier Wochen Baseline sammeln, den größten Verlust in jedem Produkt-Funnel finden, diesen Schritt mit Heatmaps, Recordings oder User Research untersuchen, ändern und erneut messen – der erste Kreislauf Daten → Entscheidung → Änderung → Ergebnis.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Was ich gelernt habe</span><strong class="callout__title">Schreiben für ein Team ohne Erfahrung mit Event-Tracking</strong><div class="callout__body"><p>Die Nutzer des Messsystems waren hier Entwickler, Marketing und Product Owner ohne Erfahrung mit Event-Tracking. Einfache Sprache und ein klares „so sieht fertig aus“ waren genauso wichtig wie das Event-Schema.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Nächstes Projekt">
+    <a href="/portfolio/de/work/prenatal-genetics-discovery/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-genetics-photo.webp" alt="Illustratives Foto für einen Service für pränatale Genetik" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-genetics-photo-640.webp 640w, /portfolio/assets/img/cases/case-genetics-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Nächstes Projekt</span>
+        <strong>Product Discovery und UX-Strategie für einen pränatalen Gentest-Service</strong>
+        <span>Royalgen · 2024–2025</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Nach oben ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/de/impressum/">Impressum</a>
+        <a href="/portfolio/de/datenschutz/">Datenschutz</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Schließen ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

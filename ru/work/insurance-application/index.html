@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сделать страховую заявку измеримой до редизайна – Roman Blagov</title>
+  <meta name="description" content="Кейс: исследование пути пользователя, контракт измерений, спецификация потока данных legacy-формы и миграция онлайн-заявок Care Concept на headless API.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/ru/work/insurance-application/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/insurance-application/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/insurance-application/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Сделать страховую заявку измеримой до редизайна – Roman Blagov">
+  <meta property="og:description" content="Кейс: исследование пути пользователя, контракт измерений, спецификация потока данных legacy-формы и миграция онлайн-заявок Care Concept на headless API.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/ru/work/insurance-application/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/insurance-application-demo.webp">  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Сделать страховую заявку измеримой до редизайна",
+            "description": "Кейс: исследование пути пользователя, контракт измерений, спецификация потока данных legacy-формы и миграция онлайн-заявок Care Concept на headless API.",
+            "inLanguage": "ru",
+            "url": "https://serpentweb.github.io/portfolio/ru/work/insurance-application/",
+            "keywords": "UX-исследования, Продуктовая стратегия, Формы и флоу, Реализация",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/ru/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Проекты",
+                    "item": "https://serpentweb.github.io/portfolio/ru/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Сделать страховую заявку измеримой до редизайна",
+                    "item": "https://serpentweb.github.io/portfolio/ru/work/insurance-application/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Перейти к содержимому</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/ru/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/ru/#work" @click="menu = false">Проекты</a>
+        <a href="/portfolio/ru/#approach" @click="menu = false">Как я работаю</a>
+        <a href="/portfolio/ru/#about" @click="menu = false">Обо мне</a>
+        <a href="/portfolio/ru/#contact" @click="menu = false">Контакты</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/insurance-application/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang" href="/portfolio/de/work/insurance-application/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang is-current" href="/portfolio/ru/work/insurance-application/" hreflang="ru" lang="ru"
+           title="Русский" aria-current="true">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Меню">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/ru/#work">← Все проекты</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>Сделать страховую заявку измеримой до редизайна</h1>
+        <p class="case__lede">Руководство просило больше кликов по «Jetzt buchen». Я переформулировал цель в принятые заявки, составил карту из 19 проверяемых гипотез потерь, описал, как новый UI встаёт на существующий контракт формы, и перевожу заявку на headless API (песочница).</p>
+        <ul class="tags"><li>UX-исследования</li><li>Продуктовая стратегия</li><li>Формы и флоу</li><li>Реализация</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/insurance-application-demo.webp" data-alt="Иллюстративное превью, не оригинальный экран продукта: Сделать страховую заявку измеримой до редизайна" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Сделать страховую заявку измеримой до редизайна" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Иллюстративный экран — оригинал будет добавлен позже.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Роль</dt><dd>UX- и фронтенд-дизайнер — единственный дизайнер в компании: исследование пути, interaction design, спецификация потока данных, миграция на headless API</dd></div><div><dt>Период</dt><dd>Май 2026 — спецификация потока данных · авг.–сент. 2026 — исследование пути и предложение руководству · окт. 2026 — headless API в песочнице · работа продолжается</dd></div><div><dt>Команда</dt><dd>Я + IT-отдел (три разработчика: Vanilla JS, jQuery, PHP, AJAX); решения принимает руководство.</dd></div><div><dt>Статус</dt><dd><span class="status status--in-progress">В работе · частично запущено</span></dd></div><div><dt>Инструменты и стек</dt><dd>Legacy PHP · jQuery/AJAX · Alpine.js · headless API · Matomo · HTML-карта пути</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="На этой странице">
+      <p class="toc__title">На этой странице</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Проблема и цели</a></li>
+                <li><a href="#context" :class="{ 'is-active': active === 'context' }">Контекст и ограничения</a></li>
+                <li><a href="#audit" :class="{ 'is-active': active === 'audit' }">Исследование пути</a></li>
+                <li><a href="#journey" :class="{ 'is-active': active === 'journey' }">Путь пользователя</a></li>
+                <li><a href="#findings" :class="{ 'is-active': active === 'findings' }">Ключевые находки</a></li>
+                <li><a href="#hypotheses" :class="{ 'is-active': active === 'hypotheses' }">Гипотезы и приоритеты</a></li>
+                <li><a href="#redesign" :class="{ 'is-active': active === 'redesign' }">Решения</a></li>
+                <li><a href="#edge-cases" :class="{ 'is-active': active === 'edge-cases' }">Ошибки и восстановление</a></li>
+                <li><a href="#build" :class="{ 'is-active': active === 'build' }">Реализация</a></li>
+                <li><a href="#measurement" :class="{ 'is-active': active === 'measurement' }">Измерения</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Итоги</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Задача, проблема и цели</h2>
+        <p class="lead">Care Concept продаёт туристическое и международное медицинское страхование онлайн — в Online-Antrag визит превращается в договор. Когда в августе 2026 руководство поставило в повестку редизайн заявок, я переформулировал задачу: сначала сделать заявку измеримой и найти, где люди, вероятно, теряются; затем менять интерфейс, не ломая хрупкий legacy-контракт; и вынести бизнес-логику за headless API, чтобы форму можно было встраивать куда угодно.</p>
+<h3>Проблема</h3>
+<ul>
+<li><strong>Исходная постановка измеряла не то.</strong> Первый запрос руководства — больше кликов по «Jetzt buchen» и ниже bounce rate у форм. Но никто не видел незавершённых заявок, ошибок на шагах и заявок без оплаты, а в многошаговых AJAX-формах URL не меняется — bounce rate почти ничего не говорит.</li>
+<li><strong>Заметный UX/UI-долг.</strong> Устаревший вид, длинные формы, мелкие touch targets, дата в трёх полях — потенциал очевиден, но доказать, какая правка помогает, было нечем.</li>
+<li><strong>Хрупкая архитектура.</strong> Каждый шаг отправляет всю форму через AJAX в один PHP-бэкенд; состояние между шагами живёт примерно в 936 скрытых полях; партнёры встраивают формы через iframe; в IT три разработчика.</li>
+<li><strong>Два соблазнительных коротких пути.</strong> Копировать конкурентов (без доказательства, что это подходит нашим клиентам) и сделать кучу быстрых UI-правок (ещё один слой legacy, который потом придётся выбросить).</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">~936</span><span class="metric__label">скрытых полей переносят состояние заявки между legacy-шагами</span></li><li class="metric"><span class="metric__value">6</span><span class="metric__label">legacy-форм шагов, каждая валидируется на сервере</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">разработчика в IT, все на стеке Vanilla JS / jQuery / PHP</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">приоритетных продукта: Care College, Care Austria, Care Travel</span></li></ul><h3>Цели</h3>
+<ol class="steps">
+<li><strong>Один результат, о котором договорились все:</strong> итоговая конверсия в заявку для Care College, Care Austria и Care Travel — заявка, принятая бэкендом, а не клик по кнопке.</li>
+<li><strong>Найти этапы, где заявители теряются</strong> — в виде проверяемых гипотез, а не мнений.</li>
+<li><strong>Обновить интерфейс формы, не ломая legacy-контракт с бэкендом.</strong></li>
+<li><strong>Отделить бизнес-логику от интерфейса</strong> (валидация, тарифы, workflow, отправка), чтобы партнёры получали компоненты или API, а не только iframe.</li>
+</ol>
+<p><strong>Критерии успеха</strong> (будут измеряться относительно baseline, которого пока нет): принятые заявки на загруженную форму по каждому продукту; попытки отправки против завершённых шагов; ошибки по группам полей; разрыв между мобильными и десктопом.</p>
+<p>Пилотный продукт — <strong>Care College</strong>: медицинская страховка для тех, кто едет в Германию на языковые курсы, в Studienkolleg или на похожее обучение, в трёх уровнях — Basic, Comfort и Premium. В Tariffinder она предлагается до 40 лет.</p>
+      </section>
+            <section id="context">
+        <h2>Контекст и ограничения</h2>
+        <p>Заявки годами росли на серверном PHP, jQuery и AJAX. Прежде чем что-то проектировать, я задокументировал, как на самом деле идут данные (спецификация потока данных, май 2026). Ограничения, которые определили все последующие решения:</p>
+<ul>
+<li><strong>Жёсткий legacy-контракт.</strong> Каждое изменение поля вызывает <code>executesend()</code>, который сериализует форму и отправляет её в один PHP-бэкенд; бэкенд загружает заявку по <code>antragscode</code>, перезаписывает её из POST и валидирует текущий шаг. Дата — три отдельных поля; пустая дата — <code>""</code> для одних полей и <code>"--"</code> для других; значения чувствительны к регистру (<code>Ja/Nein</code> в вопросах о здоровье, <code>ja/nein</code> для дополнительной страховки, <code>m/w</code>).</li>
+<li><strong>Регулируемый контент.</strong> Четыре предварительных вопроса о здоровье, затем около 95 вопросов да/нет с зависимыми подвопросами и внешний шаг оценки; прямое списание с IBAN/BIC или PayPal; версии AGB; сроки хранения данных по GDPR.</li>
+<li><strong>Партнёрские продажи.</strong> Партнёрские сайты встраивают формы через iframe. Шаги разной высоты и меняются после AJAX-валидации, поэтому iframe должен подстраивать высоту через <code>postMessage</code>.</li>
+<li><strong>Маленькая команда.</strong> Три разработчика; любая перестройка конкурирует с текущей работой.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Ограничение</span><strong class="callout__title">Редизайн не «с чистого листа»</strong><div class="callout__body"><p>Во время изменений заявки должны были продолжать продавать. Это исключило big-bang-перезапуск: новые UI-компоненты заменяют старые поля по одному, и каждая замена обязана отправлять ровно те же ключи и значения, что и раньше.</p></div></aside>      </section>
+            <section id="audit">
+        <h2>Исследование: от заметок по экранам к карте гипотез</h2>
+        <p>Я начал с экспертного прохождения пути Care College экран за экраном: поиск или AI-ассистент → главная или продуктовый лендинг → Tariffinder или обзор продуктов → страница продукта → Online-Antrag → подтверждение → письмо с PDF. Персона — 22-летний абитуриент языковой школы, впервые на сайте, с ограниченным бюджетом и визовым дедлайном; инструменты — эвристики Нильсена и законы UX.</p>
+<p>Затем я перестроил это в conversion journey: колонки — этапы цели человека, а не экраны, и для каждого этапа фиксируются цель, что человек уже знает, информационная потребность, точки решения, conversion gate, обходы, восстановление и уход. Я настаивал на четырёх слоях, которые экранный аудит обычно теряет: <strong>информационная потребность, точки решения, восстанавливаемость и non-happy paths</strong>.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Решение</span><strong class="callout__title">Экспертная карта — это список гипотез, а не находок</strong><div class="callout__body"><p>Критическая ревизия 4 сентября 2026 показала: подробная карта была чистым экспертным мнением без единой цифры — и использовала названия событий GA4, хотя в компании Matomo, где уже была история (просмотры страниц, Transitions, цель «Abschluss»). Я переписал её в карту гипотез: каждая боль стала гипотезой с типом, кодом evidence и способом проверки в Matomo.</p></div></aside><ul>
+<li><strong>7 этапов и 7 conversion gates (G0–G6)</strong> — Discover, Orient, Qualify, выбор тарифа, оценка и решение, оформление, подтверждение и получение.</li>
+<li><strong>19 гипотез о потерях (H1–H19)</strong>, каждая с типом: friction, uncertainty, detour, blocker, leakage или path share.</li>
+<li><strong>Коды evidence:</strong> E — эксперт, A — аналитика, U — исследование с людьми, S — поддержка. Строка только с E никогда не получает статус «подтверждено».</li>
+<li><strong>Две проверки на гипотезу:</strong> что показывают уже существующие отчёты Matomo сегодня и каким событием согласованного контракта воронки это будет видно позже.</li>
+<li><strong>Решения остаются вне карты</strong> — идеи паркуются отдельно и приоритизируются только после данных.</li>
+</ul>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Карта гипотез Care College: 7 этапов, gates G0–G6, основной путь, обходы и восстановление"><strong class="ph__title">Карта гипотез Care College: 7 этапов, gates G0–G6, основной путь, обходы и восстановление</strong></div><figcaption>Основной путь, обходы и семь gates пути Care College.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Фрагмент таблицы гипотез: ID, gate, гипотеза, тип, evidence, проверка"><strong class="ph__title">Фрагмент таблицы гипотез: ID, gate, гипотеза, тип, evidence, проверка</strong></div></figure>      </section>
+            <section id="journey">
+        <h2>Путь пользователя и non-happy paths</h2>
+        <p>Карта показывает не одну воронку, а сеть маршрутов, которые допускает сайт:</p>
+<ul>
+<li><strong>Основной:</strong> поиск → главная → Tariffinder (4 вопроса-фильтра) → результаты с тремя уровнями Care College → страница продукта → Online-Antrag → подтверждение → письмо с PDF.</li>
+<li><strong>Прямой вход:</strong> из поиска или AI-ассистента сразу на страницу продукта — мимо Tariffinder, поэтому страница сама должна объяснить, кому подходит, какие варианты, сколько стоит и что дальше.</li>
+<li><strong>Короткий путь:</strong> «Jetzt buchen» на карточке Tariffinder ведёт прямо в форму, минуя страницу продукта.</li>
+<li><strong>Каталог:</strong> обзор продуктов с 22 продуктами.</li>
+<li><strong>Обходы:</strong> в FAQ (без breadcrumbs, восстановление слабое или среднее) и к другим продуктам (Care Economy, Care Student).</li>
+<li><strong>Non-happy paths в форме и после неё:</strong> ошибка после отправки, нет нужных данных (IBAN, адрес), техническая ошибка, письмо с подтверждением в спаме.</li>
+</ul>
+<aside class="callout callout--insight"><span class="callout__kind">Инсайт</span><strong class="callout__title">Полезнее недочётов UI — конфликты между целью и системой</strong><div class="callout__body"><p>Самыми полезными оказались места, где цель человека и ответ системы противоречат друг другу: человек сужает выбор, а сайт снова его расширяет — «Weitere Produkte für Sie» появляется ровно в момент выбора уровня тарифа. Ожидаемый риск потерь максимален на G4 (страница продукта → заявка) и G5 (форма).</p></div></aside><figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Карта пути Care College: этапы, слои и non-happy paths"><strong class="ph__title">Карта пути Care College: этапы, слои и non-happy paths</strong></div></figure>      </section>
+            <section id="findings">
+        <h2>Что показал анализ</h2>
+        <p>Выделились три паттерна. Все они — экспертные гипотезы, пока данные Matomo или исследование с людьми их не подтвердят.</p>
+<h3>1 · Выбор тарифа разбросан по трём несовместимым форматам</h3>
+<p>Ещё до формы страница Care College показывает одни и те же три уровня трижды: таблица покрытия примерно на 35 строк, отдельная матрица премий (возраст × срок) и три маркетинговые карточки. Ни один формат не показывает цену и ключевые различия вместе — заявителю приходится сводить их в голове. Ещё раз уровни уже появлялись в результатах Tariffinder.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="До: один выбор тарифа в виде таблицы покрытия, матрицы премий и маркетинговых карточек"><strong class="ph__title">До: один выбор тарифа в виде таблицы покрытия, матрицы премий и маркетинговых карточек</strong></div></figure><aside class="callout callout--insight"><span class="callout__kind">Инсайт</span><strong class="callout__title">Сложно решить, а не ввести данные</strong><div class="callout__body"><p>Главный вопрос на этом этапе: «Basic, Comfort или Premium — и что я реально получаю за +6,50 € или +20,50 € в месяц?» Страница заставляет заявителя собирать ответ из трёх мест ещё до начала формы.</p></div></aside><h3>2 · Условия допуска проверяются только после ввода данных</h3>
+<p>Правила допуска живут в серверной валидации шагов. В задокументированном legacy-e-Antrag шаг 1 отклоняет страну проживания Австрия, начало страховки дальше чем через шесть месяцев или раньше даты въезда, а также возраст от 75 лет. Гипотеза H17 карты говорит то же про Care College: его ограничения (возраст старше 40, пребывание дольше пяти лет) обнаруживаются только внутри формы, а не на странице продукта.</p>
+<figure class="shot shot--phone"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="До: ошибка допуска, которая появляется только внутри формы"><strong class="ph__title">До: ошибка допуска, которая появляется только внутри формы</strong></div></figure><h3>3 · Механика формы работает против смартфона</h3>
+<p>Длинная форма, где ошибки видны только после отправки (H14), дата в трёх отдельных полях без подсказок формата для даты, IBAN и телефона (H15), мелкие переключатели и radio-кнопки (H16) — а на странице продукта широкая таблица покрытия, которая на смартфоне теряет связь с колонками (H4F). Предположение, что большинство заявителей пользуются смартфоном, по данным ещё не проверено.</p>
+<figure class="shot shot--phone"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="До: таблица покрытия на смартфоне"><strong class="ph__title">До: таблица покрытия на смартфоне</strong></div></figure>      </section>
+            <section id="hypotheses">
+        <h2>Гипотезы и приоритеты</h2>
+        <p>Гипотезы, ближе всего относящиеся к заявке, и способ проверки каждой:</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>ID · gate</th><th>Гипотеза</th><th>Как проверяем</th></tr></thead>
+<tbody>
+<tr><td>H9 · G3</td><td>«Jetzt buchen» в результатах Tariffinder отправляет людей в форму без страницы продукта — и они чаще бросают заполнение.</td><td>Transitions результаты → форма; завершение по маршруту входа (страница продукта против результатов Tariffinder)</td></tr>
+<tr><td>H10 · G4</td><td>Люди уходят со страницы продукта в FAQ и не возвращаются.</td><td>Transitions страница продукта → FAQ → назад / уход; завершение с обходом и без</td></tr>
+<tr><td>H14 · G5</td><td>Ошибки появляются только после отправки; несколько попыток, часть людей сдаётся.</td><td>Попытки отправки против завершённых шагов; ошибки по коду ошибки × группе полей</td></tr>
+<tr><td>H15 · G5</td><td>Дата в трёх полях и отсутствие подсказок формата вызывают ошибки формата.</td><td>Коды ошибок для неверной даты, IBAN, телефона</td></tr>
+<tr><td>H16 · G5</td><td>Мелкие элементы управления на смартфоне ведут к большему числу ошибок и отказов.</td><td>Воронка и доля ошибок по устройству</td></tr>
+<tr><td>H17 · G5</td><td>Ограничения допуска обнаруживаются внутри формы.</td><td>Ошибки типа «eligibility»; интервью</td></tr>
+<tr><td>H18 · G6</td><td>Страница «Спасибо» не объясняет, что будет дальше.</td><td>Темы обращений в поддержку; в Matomo не измеряется</td></tr>
+</tbody>
+</table></div>
+<p>11 из 19 гипотез можно проверить отчётами, которые в Matomo уже есть (страницы входа, Transitions, цель «Abschluss», воронка по URL); остальным нужны новые события воронки, данные поддержки или интервью.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Решение</span><strong class="callout__title">Приоритет задают данные, а не оценки severity</strong><div class="callout__body"><p>Я сознательно не ранжировал бэклог по экспертной severity. Риск потерь в карте лишь говорит, куда смотреть в первую очередь; порядок работы определяет измеренный отвал, как только заработает воронка, а детальный анализ пути строится один раз — для gate, который данные покажут худшим.</p></div></aside>      </section>
+            <section id="redesign">
+        <h2>Ключевые решения</h2>
+        <h3>Фундамент важнее косметики</h3>
+<p>К встрече с руководством в августе 2026 я подготовил один аргумент: конкуренты — источник идей, но они не могут доказать, что работает для наших клиентов, а без воронки не можем доказать и мы. Куча быстрых UI-правок в legacy-форме создала бы ещё один слой, который при перестройке придётся выбросить. Поэтому порядок такой: сделать результат измеримым, исправлять то, что переживёт любую перестройку, и ставить новый UI на отдельный фундамент.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Решение</span><strong class="callout__title">Alpine.js хранит состояние UI, сервер получает исходные поля</strong><div class="callout__body"><p>Правило в моей спецификации потока данных: новые компоненты могут выглядеть и вести себя иначе, но данные по-прежнему попадают на сервер только через поля формы с исходными именами и форматами значений. Alpine.js держит состояние интерфейса; бэкенд о нём не знает. Это позволяет заменять поля по одному и сравнивать POST-payload до и после.</p></div></aside><h3>Отделить бизнес-логику</h3>
+<p>Второе решение — архитектурное: валидация, расчёт тарифа, последовательность шагов и отправка уходят за headless API. Мой аргумент для руководства — продажи: быстрее подключать продукты на партнёрских платформах, с компонентами или API, а не только через iframe.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Legacy-путь заявки против целевого"><strong class="ph__title">Legacy-путь заявки против целевого</strong></div></figure><h3>Направление для шага выбора тарифа</h3>
+<p>Из находки 1: одно представление, в котором цена и ключевые различия идут вместе. Среди отложенных идей — строка «что даёт доплата», калькулятор цены (возраст + срок → цена) и одна основная кнопка действия. Ни одна пока не выбрана — это произойдёт после baseline.</p>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/insurance-application-demo.webp" data-alt="Иллюстративное превью, не оригинальный экран продукта: Сравнение тарифов — редизайн на десктопе" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Сравнение тарифов — редизайн на десктопе" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Иллюстративный экран — оригинал будет добавлен позже.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Сравнение тарифов — редизайн на смартфоне"><strong class="ph__title">Сравнение тарифов — редизайн на смартфоне</strong></div></figure></div>      </section>
+            <section id="edge-cases">
+        <h2>Ошибки, валидация и восстановление</h2>
+        <p>Спецификация фиксирует, как новые компоненты должны обращаться с non-happy paths:</p>
+<ul>
+<li><strong>Живая валидация остаётся на сервере.</strong> При изменении поле вызывает <code>executesend()</code> в режиме только проверки; бэкенд отвечает JSON, где названы контейнер ошибки, поле и локализованные тексты, — так сообщение может появиться у поля. Кастомные компоненты должны сначала обновить скрытое поле и вызвать проверку в <code>$nextTick</code>, иначе сервер проверит старое значение.</li>
+<li><strong>Datepicker, который соблюдает контракт.</strong> Интерфейс может быть кастомным, но он записывает три скрытых поля с исходными именами: день 1–31, месяц 1–12, год из четырёх цифр, ведущие нули — только в отображении.</li>
+<li><strong>Задокументированные риски восстановления.</strong> Возврат к шагу до вопросов о здоровье сбрасывает ответы о здоровье; блокировка перезагрузки не даёт отправить заявку дважды; сохраняются ли введённые данные после ошибки — пока неизвестно (в карте: восстановление «неизвестно»).</li>
+<li><strong>Проверка допуска до формы</strong> — одна из отложенных идей по находке 2, пока не реализована.</li>
+</ul>
+<div class="shots shots--3"><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Ошибка поля из серверной валидации"><strong class="ph__title">Ошибка поля из серверной валидации</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Datepicker на Alpine.js, заполняющий три скрытых поля"><strong class="ph__title">Datepicker на Alpine.js, заполняющий три скрытых поля</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Состояние «не подходите по условиям» с выходом"><strong class="ph__title">Состояние «не подходите по условиям» с выходом</strong></div></figure></div>      </section>
+            <section id="build">
+        <h2>Реализация: headless API</h2>
+        <p>Поскольку я работаю и над фронтендом, редизайн должен выходить кодом, а не передачей макетов. В октябре 2026 я переводил архитектуру онлайн-заявок на headless API. Отчёт о состоянии перечислял 51 класс, среди них:</p>
+<ul>
+<li><strong>Слой API:</strong> контроллер, caller context, rate limiting, журнал запросов, политика встраивания в iframe для партнёров.</li>
+<li><strong>Логика форм:</strong> реестр форм с публичным кешем схем, движок валидации, описание workflow с графом, линтером и движком.</li>
+<li><strong>Тарифы:</strong> тарифный движок с калькуляторами на основе источников, в том числе для студентов языковых курсов.</li>
+<li><strong>Заявки:</strong> привязка версий, репозиторий заявок, конвейер отправки, файловый сервис и журнал событий для аудита.</li>
+<li><strong>Представление и эксплуатация:</strong> оформление под партнёра, серверный рендеринг, миграции, health check, структурированное логирование.</li>
+</ul>
+<p><strong>Статус: только песочница</strong> — боевая отправка выключена. Production блокирует не код, а решения: реальный email-endpoint и шаблоны писем, договор с платёжным провайдером, справочник партнёров из CRM, HTTPS и partitioned cookies для iframe, staging- и production-инфраструктура, версионирование AGB, срок хранения по GDPR и PKI для доступа сервер-сервер. Эти оставшиеся задачи я оценил для команды из трёх человек.</p>
+<p>Новый интерфейс должен использовать компоненты из <a href="/portfolio/ru/work/insurance-design-system/">дизайн-системы</a>.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Архитектура: legacy PHP-форма против headless API с компонентами на Alpine.js"><strong class="ph__title">Архитектура: legacy PHP-форма против headless API с компонентами на Alpine.js</strong></div></figure>      </section>
+            <section id="measurement">
+        <h2>Измерения</h2>
+        <p>Matomo уже собирал просмотры страниц, custom variables и одну цель — «Abschluss». Не хватало воронки, которая разделяет то, что делает человек, и то, что подтверждает система. Согласованный контракт первой волны:</p>
+<ul>
+<li><strong>Просмотр страницы продукта → клик по кнопке действия → форма действительно загрузилась</strong> — клик ещё не начатая заявка.</li>
+<li><strong>Показ шага → попытка отправки → шаг завершён (подтверждён бэкендом) → ошибка шага</strong>, ошибки нормализованы как код ошибки × группа полей × тип (валидация, допуск, оплата, техника).</li>
+<li><strong>Заявка отправлена</strong> = принята бэкендом — это цель. Показ подтверждения — QA-сигнал, а не вторая конверсия.</li>
+<li><strong>Сегменты</strong>, например визиты по ссылке брокера, учитываются отдельно, чтобы повторные заявки брокера не искажали потребительскую воронку. Персональные данные, значения полей и ответы о здоровье в аналитику не попадают.</li>
+</ul>
+<p>Поскольку партнёрские страницы встраивают форму через iframe, форма дополнительно сообщает родительской странице о старте и отправке через <code>postMessage</code> (<code>iframe_form_start</code>, <code>iframe_form_submit</code>).</p>
+<p><strong>Статус на 1 ноября 2026:</strong> Matomo настроен, команда только начинает им пользоваться, продуктовых решений на основе его данных ещё не было.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Воронка заявки по шагам и сегментам в Matomo"><strong class="ph__title">Воронка заявки по шагам и сегментам в Matomo</strong></div></figure>      </section>
+            <section id="results">
+        <h2>Итоги и следующие шаги</h2>
+        <p><strong>Измеренного результата пока нет.</strong> Новый путь не запущен в production, baseline нет — сравнения «до/после» тоже нет. Что существует сегодня:</p>
+<ul>
+<li><strong>Спецификация потока данных legacy-e-Antrag с точностью до поля:</strong> шесть форм шагов, состояние в скрытых полях, серверные проверки по шагам, JSON-контракт ошибок и правила миграции полей на Alpine.js.</li>
+<li><strong>Карта гипотез Care College:</strong> 7 этапов, 7 gates, 19 гипотез о потерях, у каждой — проверка в Matomo.</li>
+<li><strong>Headless API в песочнице</strong> (51 класс по отчёту о состоянии за октябрь 2026) и конкретный список бизнес- и инфраструктурных решений, нужных для production.</li>
+<li><strong>Контракт воронки</strong>, где успех — это заявка, принятая бэкендом.</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">19</span><span class="metric__label">гипотез о потерях на карте, у каждой — проверка в Matomo</span></li><li class="metric"><span class="metric__value">51</span><span class="metric__label">класс в песочнице headless API</span><span class="metric__note">по отчёту о состоянии, октябрь 2026</span></li></ul><p><strong>Дальше:</strong> собрать baseline, проверить по нему гипотезы о форме (H9–H18), вывести первый продукт из песочницы и провести юзабилити-тесты на задачах («попробуйте оформить этот тариф») до и после.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Чему я научился</span><strong class="callout__title">Превратить карту в план измерений</strong><div class="callout__body"><p>Карта пути без данных — это список мнений. Полезной она стала, когда у каждой строки появились тип, код evidence и способ проверки, — и когда идеи отправились на парковку вне карты, пока данные не покажут, с чего начинать.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Следующий кейс">
+    <a href="/portfolio/ru/work/mindfultime/">
+      <div class="next__preview">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="Таймер и выбор активностей MindfulTime" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></figure>      </div>
+      <div class="next__copy">
+        <span>Следующий кейс</span>
+        <strong>MindfulTime: учёт времени без чувства вины</strong>
+        <span>Side project · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Наверх ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/ru/imprint/">Impressum (выходные данные)</a>
+        <a href="/portfolio/ru/privacy/">Конфиденциальность</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Закрыть ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

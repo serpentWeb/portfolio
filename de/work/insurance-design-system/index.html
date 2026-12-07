@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail – Roman Blagov</title>
+  <meta name="description" content="Case Study: Fundament eines Multi-Channel-Designsystems bei Care Concept – Business Case, token-fähige CSS/PHP-Architektur und sichere Migration gewachsener Versicherungsformulare.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/de/work/insurance-design-system/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/insurance-design-system/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/insurance-design-system/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/insurance-design-system/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/insurance-design-system/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail – Roman Blagov">
+  <meta property="og:description" content="Case Study: Fundament eines Multi-Channel-Designsystems bei Care Concept – Business Case, token-fähige CSS/PHP-Architektur und sichere Migration gewachsener Versicherungsformulare.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/de/work/insurance-design-system/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/design-system-demo.webp">  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail",
+            "description": "Case Study: Fundament eines Multi-Channel-Designsystems bei Care Concept – Business Case, token-fähige CSS/PHP-Architektur und sichere Migration gewachsener Versicherungsformulare.",
+            "inLanguage": "de",
+            "url": "https://serpentweb.github.io/portfolio/de/work/insurance-design-system/",
+            "keywords": "Designsysteme, Design Tokens, Frontend-Architektur, Design Engineering",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/de/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Projekte",
+                    "item": "https://serpentweb.github.io/portfolio/de/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail",
+                    "item": "https://serpentweb.github.io/portfolio/de/work/insurance-design-system/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/de/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/de/#work" @click="menu = false">Projekte</a>
+        <a href="/portfolio/de/#approach" @click="menu = false">Arbeitsweise</a>
+        <a href="/portfolio/de/#about" @click="menu = false">Über mich</a>
+        <a href="/portfolio/de/#contact" @click="menu = false">Kontakt</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/insurance-design-system/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang is-current" href="/portfolio/de/work/insurance-design-system/" hreflang="de" lang="de"
+           title="Deutsch" aria-current="true">DE</a>
+                <a class="lang" href="/portfolio/ru/work/insurance-design-system/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menü">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/de/#work">← Alle Projekte</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail</h1>
+        <p class="case__lede">Das Fundament für ein Designsystem über gewachsene PHP-Website, Online-Anträge und E-Mail – eine token-fähige CSS/PHP-Architektur und ein Migrationspfad, der laufende Formulare nicht brechen darf.</p>
+        <ul class="tags"><li>Designsysteme</li><li>Design Tokens</li><li>Frontend-Architektur</li><li>Design Engineering</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/design-system-demo.webp" data-alt="Illustrative Vorschau, kein Originalscreen des Produkts: Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Illustrative Vorschau, kein Originalscreen des Produkts: Ein Designsystem für gewachsene Versicherungs-Website, Anträge und E-Mail" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrativer Screen — das Original wird später ergänzt.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Unternehmen</dt><dd>Care Concept AG</dd></div><div><dt>Rolle</dt><dd>Einziger Designer · Fundament des Designsystems & Frontend-Architektur</dd></div><div><dt>Zeitraum</dt><dd>2026 – laufend · Business Case Aug. 2026 · CSS/PHP-Architektur ab Okt. 2026</dd></div><div><dt>Team</dt><dd>Ich (einziger Designer, schreibe auch Frontend-Code) · Abstimmung mit dem dreiköpfigen IT-Team</dd></div><div><dt>Status</dt><dd><span class="status status--in-progress">In Umsetzung · teilweise live</span></dd></div><div><dt>Tools &amp; Stack</dt><dd>Figma · Design Tokens (DTCG-nah, Ziel) · PHP · CSS (CUBE CSS + ITCSS, Cascade Layers – Ziel) · Alpine.js · Legacy jQuery/AJAX</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="Auf dieser Seite">
+      <p class="toc__title">Auf dieser Seite</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Überblick</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Problem &amp; Ziele</a></li>
+                <li><a href="#business-case" :class="{ 'is-active': active === 'business-case' }">Business Case</a></li>
+                <li><a href="#audit" :class="{ 'is-active': active === 'audit' }">Analyse des Bestands</a></li>
+                <li><a href="#architecture" :class="{ 'is-active': active === 'architecture' }">Architektur</a></li>
+                <li><a href="#tokens" :class="{ 'is-active': active === 'tokens' }">Tokens &amp; Grundlagen</a></li>
+                <li><a href="#components" :class="{ 'is-active': active === 'components' }">Komponenten</a></li>
+                <li><a href="#channels" :class="{ 'is-active': active === 'channels' }">Kanäle</a></li>
+                <li><a href="#adoption" :class="{ 'is-active': active === 'adoption' }">Einführung &amp; Governance</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Ergebnisse</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Überblick</h2>
+        <p class="lead">Website, Online-Anträge und Marketing-Mails von Care Concept sind über Jahre auf einem eigenen PHP-Stack gewachsen – jeweils eigenständig gestaltet. Als einziger Designer im Unternehmen, der auch den Frontend-Code schreibt, lege ich das Fundament für ein Designsystem über alle diese Kanäle: eine token-fähige CSS/PHP-Architektur, ein Komponentenmodell und einen Migrationspfad, der laufende Versicherungsanträge nicht brechen darf.</p>
+<p><span class="status status--in-progress">In Umsetzung · teilweise live</span> Von den beiden Designsystemen, an denen ich gearbeitet habe – das andere bei PLAYT –, ist dieses das reifere. Wie weit es über Seiten und Personen hinweg genutzt wird, ist noch nicht gemessen; dieser Case zeigt das Fundament und die Entscheidungen dahinter.</p>
+      </section>
+            <section id="problem">
+        <h2>Problem &amp; Ziele</h2>
+        <p><strong>Das Problem war schleichender Wildwuchs, nicht eine schlechte Seite.</strong> Es hatten sich Stile angesammelt, die nicht mehr zusammenpassten, teils Überbleibsel früheren Codes; wie ich es bei der Vorbereitung auf das Gespräch mit der Geschäftsführung formulierte: noch ein wenig, und die Seite beginnt auseinanderzufallen. Gleichzeitig stand ein Redesign der Online-Anträge zur Debatte. Neue Screens auf dieser Basis hätten nur die nächste Legacy-Schicht hinzugefügt.</p>
+<h3>Ziele</h3>
+<ul>
+<li><strong>Eine visuelle Sprache</strong> – konsistent und vertrauenswürdig auf Website, in den Online-Anträgen und in E-Mails.</li>
+<li><strong>Code, der Tokens nutzen kann</strong> – CSS und PHP/HTML-Komponenten so umbauen, dass das künftige Figma-Token-System auf den Code abgebildet wird, statt von Hand abgetippt zu werden.</li>
+<li><strong>Migration im laufenden Betrieb</strong> – Schritt für Schritt ersetzen, ohne AJAX-Validierung, Formulare, iframe-<code>postMessage</code>-Events oder Analytics zu brechen.</li>
+<li><strong>Die nächste Änderung günstiger machen</strong> – eine neue Tarifseite oder ein neuer Formularschritt soll aus vorhandenen Bausteinen entstehen, nicht von null.</li>
+<li><strong>Vorausbauen statt hinterherlaufen</strong> – Wettbewerber anschauen, aber nach den Bedürfnissen der Nutzer entscheiden statt ihre Muster zu kopieren.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Rahmenbedingung</span><strong class="callout__title">Laufendes Geschäft und ein dreiköpfiges IT-Team</strong><div class="callout__body"><p>Das interne IT-Team besteht aus drei Entwicklern mit Vanilla JS, jQuery, PHP und AJAX. Ein Big-Bang-Rewrite hätte dieses Team stark belastet und das Geschäft angehalten – deshalb muss jeder Teil des Systems neben Legacy-Seiten laufen und auf ihrem Stack wartbar bleiben.</p></div></aside>      </section>
+            <section id="business-case">
+        <h2>Den Business Case bei der Geschäftsführung vertreten</h2>
+        <p>Im August 2026 wollte die Geschäftsführung über ein Redesign der Online-Anträge sprechen. Ich bereitete vor, die Anfrage neu zu rahmen: Die veralteten Formulare waren ein Symptom. Darunter lagen ein Frontend ohne gemeinsame Grundlagen, keine Conversion-Analytics, die zeigen, ob eine Änderung wirkt, und eine Formulararchitektur, die Partnerseiten nur über iframes erreicht.</p>
+<p>Deshalb plädierte ich für drei verbundene Stränge mit jeweils eigenem Aufwand in Personenstunden: eine neue Antragsarchitektur mit Headless API und Frontend-Komponenten (<a href="/portfolio/de/work/insurance-application/">zum Case</a>), Messung (<a href="/portfolio/de/work/matomo-analytics/">zum Case</a>) sowie ein Frontend-Refactoring mit einem Designsystem in Figma – dieser Case.</p>
+<aside class="callout callout--insight"><span class="callout__kind">Erkenntnis</span><strong class="callout__title">Das Formular-Redesign war ein Symptom</strong><div class="callout__body"><p>Mein Einstieg in die Diskussion: Die Online-Anträge zu ändern behandelt das Symptom; die Ursache liegt tiefer – erst die Beschwerden lindern, dann den Behandlungsplan vereinbaren. Das Risiko habe ich selbst benannt: „Quick Wins jetzt“ können zu einem Haufen kleiner Fixes werden, die später neu gemacht werden müssen.</p></div></aside>      </section>
+            <section id="audit">
+        <h2>Analyse des Bestands</h2>
+        <p>Die Analyse begann dort, wo Fehler am teuersten sind – beim Online-Antrag. Seine mehrstufigen Formulare laden PHP-Blöcke per AJAX, validieren Felder serverseitig und tragen ihren Zustand zwischen den Schritten in rund 936 Hidden Inputs. Bevor ein Bedienelement durch eine neue Komponente ersetzt wird, ist der Datenvertrag in einer eAntrag-Data-Flow-Spezifikation festgehalten:</p>
+<ul>
+<li><strong>Datumswerte</strong> bleiben in Tag-/Monat-/Jahr-Felder mit exakten Namen aufgeteilt; ein eigener Datepicker muss in diese schreiben.</li>
+<li><strong>Werte sind case-sensitiv und teils historisch</strong> (<code>Ja/Nein</code>, <code>ja/nein</code>, <code>m/w</code>, <code>Oesterreich</code>) – visuelle Vereinheitlichung darf sie nicht „aufräumen“.</li>
+<li><strong>Leerwerte unterscheiden sich je Feldgruppe</strong> – leerer String in einigen, <code>--</code> in anderen.</li>
+<li><strong>Live-Validierung</strong> bei blur/change ruft weiterhin das alte <code>executesend()</code> auf; Alpine.js-State ersetzt die Hidden Fields nicht.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Rahmenbedingung</span><strong class="callout__title">Der Datenvertrag des Formulars bleibt unverändert</strong><div class="callout__body"><p>Eine neue Komponente darf ändern, wie ein Feld aussieht und sich verhält – niemals die Namen, Formate und Werte, die der Server erhält.</p></div></aside><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Ausgabe des eigenen CSS-Analyzers"><strong class="ph__title">Ausgabe des eigenen CSS-Analyzers</strong></div></figure><figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Interface-Inventur: dasselbe Element in vielen Varianten"><strong class="ph__title">Interface-Inventur: dasselbe Element in vielen Varianten</strong></div></figure>      </section>
+            <section id="architecture">
+        <h2>Zielarchitektur: token-fähiges CSS &amp; PHP</h2>
+        <p>Die Hauptseite ist eigenes PHP, kein CMS-Theme – mit gewachsenem HTML, CSS und JavaScript, Formularen und AJAX-Abhängigkeiten. Tokens in Figma helfen nicht, wenn der Code darunter sie nicht nutzen kann. Deshalb habe ich mir im Oktober 2026, noch bevor die Figma-Token-Bibliothek existierte, vorgenommen, CSS und PHP/HTML-Komponenten so umzubauen, dass der Code dafür bereit ist.</p>
+<p>Die Zielarchitektur, vorgeschlagen im Oktober 2026:</p>
+<ul>
+<li><strong>Token-first</strong> – Tokens im DTCG-nahen Format, bereit für den Abgleich mit Figma.</li>
+<li><strong>CSS-Struktur</strong> – CUBE CSS kombiniert mit ITCSS, geordnet über CSS Cascade Layers, damit neues und altes CSS mit vorhersehbarer Priorität nebeneinander bestehen.</li>
+<li><strong>Fünf Ebenen</strong> – semantische Tokens → CSS-Architektur → PHP-Komponenten → JS-Verhalten → Seitentemplates.</li>
+<li><strong>Atomic Design für die Struktur, Tokens für die Entscheidungen</strong> – Atome, Moleküle und Organismen beschreiben, wie Komponenten verschachtelt sind; Tokens beschreiben die Werte, die sie teilen.</li>
+<li><strong>Komponenten mit API</strong> – Inventar, Varianten und Zustände, Dokumentation; Regressions-, Accessibility- und visuelle Tests.</li>
+</ul>
+<p>Geplante Reihenfolge: Architektur-Audit → Tokens → Komponenten → CSS-Refactoring → Tests & Migration → Abgleich mit Figma. Interaktive Teile werden Alpine.js-Komponenten, die sich in bestehende PHP-Templates einfügen, sodass neues und altes Markup auf derselben Seite leben kann; die ersten geplanten sind Formularelemente wie der Datepicker.</p>
+<aside class="callout callout--constraint"><span class="callout__kind">Rahmenbedingung</span><strong class="callout__title">Nichts kaputt machen, was funktioniert</strong><div class="callout__body"><p>Die Migration darf AJAX-Validierung, Alpine.js, Formulare, <code>postMessage</code> zwischen iframes und Analytics nicht brechen – der laufende Antrag und sein Tracking hängen davon ab.</p></div></aside><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Ebenen der neuen Frontend-Architektur"><strong class="ph__title">Ebenen der neuen Frontend-Architektur</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Dieselbe Komponente in Figma und im Code"><strong class="ph__title">Dieselbe Komponente in Figma und im Code</strong></div></figure>      </section>
+            <section id="tokens">
+        <h2>Tokens &amp; Grundlagen</h2>
+        <p>Das Token-Modell hat drei Ebenen:</p>
+<ol class="steps">
+<li><strong>Primitives</strong> – Rohpalette, Größen und Radien (z. B. <code>blue-600</code>, <code>space-4</code>).</li>
+<li><strong>Semantische Tokens</strong> – Bedeutung statt Wert (z. B. <code>color-action-primary</code>, <code>color-feedback-error</code>).</li>
+<li><strong>Komponenten-Tokens</strong> – nur dort, wo eine Komponente eine eigene Entscheidung braucht (z. B. <code>button-radius</code>).</li>
+</ol>
+<p>Die Ausgangswerte existieren bereits im Code: Der E-Mail-Builder definiert die Marke als Konstanten – Primärblau <code>#00499a</code>, Akzentorange <code>#f59b00</code>, Hintergrund <code>#f0f2f5</code>, Noto Sans mit Arial/Helvetica-Fallback. Sie sind die ersten Kandidaten für Primitives; eine gemeinsame Token-Quelle für alle Kanäle ist das Ziel. Barrierefreiheit, responsives Verhalten und adaptive Typografie gehören zu den Grundlagen, nicht zu einer späteren Prüfung.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Figma Variables: Primitive → Semantisch → Komponente"><strong class="ph__title">Figma Variables: Primitive → Semantisch → Komponente</strong></div></figure><div class="shots shots--2"><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Typo-Skala und Textstile"><strong class="ph__title">Typo-Skala und Textstile</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Raster mit ganzzahligen Spaltenbreiten"><strong class="ph__title">Raster mit ganzzahligen Spaltenbreiten</strong></div></figure></div>      </section>
+            <section id="components">
+        <h2>Komponenten</h2>
+        <p>Komponenten entstehen mit Varianten und Properties statt losgelöster Kopien; Zustände werden als Teil der Komponente gestaltet. Der geplante Kernsatz folgt dem, was die Versicherungsstrecken tatsächlich brauchen: Buttons, Inputs, Selects, der Datepicker, die Tarifkarte, Infoboxen und Akkordeons – jeweils mit den Zuständen default, hover, focus, filled, error und disabled.</p>
+<figure class="shot shot--wide"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/design-system-demo.webp" data-alt="Illustrative Vorschau, kein Originalscreen des Produkts: Überblick Komponentenbibliothek" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/design-system-demo.webp" alt="Illustrative Vorschau, kein Originalscreen des Produkts: Überblick Komponentenbibliothek" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/design-system-demo-640.webp 640w, /portfolio/assets/img/cases/design-system-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrativer Screen — das Original wird später ergänzt.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Alle Zustände eines Formularfelds"><strong class="ph__title">Alle Zustände eines Formularfelds</strong></div></figure><h3>Eine Komponentenentscheidung: die Tarifkarte</h3>
+<p>Auf der Seite zur internationalen Krankenversicherung stellen drei Marketingkarten unter „Wählen Sie zwischen drei Tarifstufen“ Care Expat World Basic, Comfort und Premium mit Slogans und Fließtext vor. Im Oktober 2026 habe ich erwogen, sie durch echte Tariflisten zu ersetzen – Leistungen und Preise, weiterhin mit Link zum Antrag. Die Abwägung: Der beschreibende Text, der Suchrelevanz trägt, würde wegfallen. Vor der Entscheidung habe ich geprüft, was die Seite für SEO verlieren würde und warum.</p>
+      </section>
+            <section id="channels">
+        <h2>Drei Kanäle mit unterschiedlichen technischen Grenzen</h2>
+        <p>Das System muss Kanäle mit sehr unterschiedlichen technischen Grenzen bedienen:</p>
+<ul>
+<li><strong>Website</strong> – eigene PHP-Seiten; mein Redesign hat den visuellen Stil vereinheitlicht, Vertrauenssignale ergänzt und die Orientierung verbessert (<a href="/portfolio/de/work/insurance-website-trust/">zum Case</a>).</li>
+<li><strong>Online-Anträge</strong> – mehrstufige PHP/AJAX-Formulare, auch per iframe auf Partnerseiten eingebettet, auf dem Weg zu einer Headless API mit Alpine.js-Komponenten (<a href="/portfolio/de/work/insurance-application/">zum Case</a>).</li>
+<li><strong>E-Mail</strong> – HTML für das Mailsystem mit fester Breite von 600 px, zusammengestellt im E-Mail-Builder, den das Marketing bereits nutzt (<a href="/portfolio/de/work/email-campaign-builder/">zum Case</a>).</li>
+</ul>
+<p>Deshalb ist das Ziel: Tokens einmal definieren und in dem Format ausliefern, das jeder Kanal lesen kann – CSS Custom Properties im Web, Inline-Werte in E-Mails.</p>
+<div class="shots shots--3"><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Tokens angewendet: Website"><strong class="ph__title">Tokens angewendet: Website</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Tokens angewendet: Antragsformular"><strong class="ph__title">Tokens angewendet: Antragsformular</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Tokens angewendet: Transaktions-E-Mail"><strong class="ph__title">Tokens angewendet: Transaktions-E-Mail</strong></div></figure></div>      </section>
+            <section id="adoption">
+        <h2>Einführung &amp; Governance</h2>
+        <p>Governance gibt es bisher dort, wo ein Kanal bereits genutzt wird: Für den E-Mail-Builder existiert eine Anleitung in einfacher Sprache, wie man einen Block ändert, einen Parameter hinzufügt und ein neues Modul anlegt. Dieses Muster – dokumentierte Bausteine, die andere erweitern können – ist das Vorbild für das gesamte System.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Dokumentationsseite einer Komponente"><strong class="ph__title">Dokumentationsseite einer Komponente</strong></div></figure>      </section>
+            <section id="results">
+        <h2>Ergebnisse</h2>
+        <p><strong>Stand: in Arbeit, noch kein gemessenes Ergebnis.</strong> Es gibt keine Zahlen zu Nutzung, Entwicklungsgeschwindigkeit, Fehlern oder Konsistenz. Was heute existiert:</p>
+<ul>
+<li><strong>Ein Business Case</strong>, der Antrags-Redesign, Messung und ein Frontend-Refactoring mit Figma-Designsystem zu einem Programm verbindet (August 2026).</li>
+<li><strong>Eine Zielarchitektur</strong> für CSS und PHP – fünf Ebenen von semantischen Tokens bis zu Seitentemplates, token-first und geschichtet, damit neuer und alter Code koexistieren (Oktober 2026).</li>
+<li><strong>Ein schriftlicher Datenvertrag</strong> für die Antragsformulare – rund 936 Hidden-State-Felder, aufgeteilte Datumsfelder, case-sensitive Werte –, der die Regeln für den Ersatz von Bedienelementen durch Alpine.js-Komponenten festlegt.</li>
+<li><strong>Markenwerte im Code</strong> im modularen E-Mail-Builder, den das Marketing bereits nutzt – der erste Kanal, der mit gemeinsamen Werten arbeitet.</li>
+<li><strong>Eine neu gestaltete Website</strong> mit vereinheitlichtem Stil und Vertrauenssignalen; die Wirkung auf Vertrauen ist noch nicht getestet.</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">5</span><span class="metric__label">Ebenen in der Zielarchitektur</span><span class="metric__note">Tokens → CSS → PHP-Komponenten → JS → Templates</span></li><li class="metric"><span class="metric__value">~936</span><span class="metric__label">Hidden-Formularfelder, die die Migration erhalten muss</span><span class="metric__note">aus der eAntrag-Data-Flow-Spezifikation</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">Kanäle im Umfang</span><span class="metric__note">Website · Online-Anträge · E-Mail</span></li></ul><p><strong>Vorgeschlagene Messgrößen für die nächste Phase:</strong> eindeutige Farb- und Schriftgrößenwerte im Legacy-CSS vs. Tokens, Anteil der Templates auf der neuen CSS-Schicht, genutzte Komponenten je Kanal und die Zeit bis zu einer neuen Tarifseite oder einem neuen Formularschritt – als Baseline erfasst, bevor die Migration weitergeht.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Was ich gelernt habe</span><strong class="callout__title">Noch zu beweisen: Die nächste Seite entsteht günstiger</strong><div class="callout__body"><p>Schnelle lokale Fixes fühlen sich produktiv an, werden aber zur nächsten Legacy-Schicht. Ein Designsystem rechtfertigt sich, wenn die nächste Tarifseite oder der nächste Formularschritt günstiger entsteht – diesen Test muss es noch bestehen.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Nächstes Projekt">
+    <a href="/portfolio/de/work/player-research/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/case-gaming-photo.webp" alt="Illustratives Foto zum kompetitiven Gaming" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-gaming-photo-640.webp 640w, /portfolio/assets/img/cases/case-gaming-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Nächstes Projekt</span>
+        <strong>Was 119 Spieler uns gesagt haben – und was es für das Produkt bedeutete</strong>
+        <span>PLAYT.net · Clash Paradise · 2024–2025</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Nach oben ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/de/impressum/">Impressum</a>
+        <a href="/portfolio/de/datenschutz/">Datenschutz</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Schließen ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Что сказали 119 игроков — и что это значило для продукта – Roman Blagov</title>
+  <meta name="description" content="Кейс: разработка, проведение и анализ опроса игроков (119 ответов) для игровой платформы Clash Paradise (PLAYT.net) и перевод выводов в дизайн-импликации.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/ru/work/player-research/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/player-research/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/player-research/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/player-research/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/player-research/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Что сказали 119 игроков — и что это значило для продукта – Roman Blagov">
+  <meta property="og:description" content="Кейс: разработка, проведение и анализ опроса игроков (119 ответов) для игровой платформы Clash Paradise (PLAYT.net) и перевод выводов в дизайн-импликации.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/ru/work/player-research/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/case-gaming-photo.webp">  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Что сказали 119 игроков — и что это значило для продукта",
+            "description": "Кейс: разработка, проведение и анализ опроса игроков (119 ответов) для игровой платформы Clash Paradise (PLAYT.net) и перевод выводов в дизайн-импликации.",
+            "inLanguage": "ru",
+            "url": "https://serpentweb.github.io/portfolio/ru/work/player-research/",
+            "keywords": "Исследование игроков, Дизайн опросов, Анализ данных, Гейминг",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/ru/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Проекты",
+                    "item": "https://serpentweb.github.io/portfolio/ru/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Что сказали 119 игроков — и что это значило для продукта",
+                    "item": "https://serpentweb.github.io/portfolio/ru/work/player-research/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Перейти к содержимому</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/ru/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/ru/#work" @click="menu = false">Проекты</a>
+        <a href="/portfolio/ru/#approach" @click="menu = false">Как я работаю</a>
+        <a href="/portfolio/ru/#about" @click="menu = false">Обо мне</a>
+        <a href="/portfolio/ru/#contact" @click="menu = false">Контакты</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/player-research/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang" href="/portfolio/de/work/player-research/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang is-current" href="/portfolio/ru/work/player-research/" hreflang="ru" lang="ru"
+           title="Русский" aria-current="true">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Меню">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/ru/#work">← Все проекты</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">PLAYT.net · Clash Paradise · 2024–2025</p>
+        <h1>Что сказали 119 игроков — и что это значило для продукта</h1>
+        <p class="case__lede">Опрос игроков соревновательной платформы Clash Paradise: 23 вопроса, 119 ответов, у каждой цифры свой n. Слабыми местами оказались награды и честность матчмейкинга, а не визуал; из выводов получились шесть дизайн-импликаций.</p>
+        <ul class="tags"><li>Исследование игроков</li><li>Дизайн опросов</li><li>Анализ данных</li><li>Гейминг</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/case-gaming-photo.webp" data-alt="Иллюстративная фотография соревновательного гейминга" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Увеличить изображение"><img src="/portfolio/assets/img/cases/case-gaming-photo.webp" alt="Иллюстративная фотография соревновательного гейминга" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-gaming-photo-640.webp 640w, /portfolio/assets/img/cases/case-gaming-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Компания</dt><dd>PLAYT.net AG · продукт: Clash Paradise</dd></div><div><dt>Роль</dt><dd>UX/UI-дизайнер (Werkstudent) — разработка, проведение и анализ опроса</dd></div><div><dt>Период</dt><dd>Опрос готовился в дек. 2024 – фев. 2025</dd></div><div><dt>Метод</dt><dd>Онлайн-опрос игроков, 23 пронумерованных вопроса, ответы на немецком и английском</dd></div><div><dt>Выборка</dt><dd>119 ответов (94 полных, 25 частичных) · n = 92–111 по основным вопросам</dd></div><div><dt>Команда</dt><dd>Продакт-менеджмент, разработка</dd></div><div><dt>Статус</dt><dd><span class="status status--done">Завершено</span> Опрос проведён и проанализирован</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="На этой странице">
+      <p class="toc__title">На этой странице</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Обзор</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Задача и проблема</a></li>
+                <li><a href="#goals" :class="{ 'is-active': active === 'goals' }">Цели</a></li>
+                <li><a href="#survey" :class="{ 'is-active': active === 'survey' }">Анкета</a></li>
+                <li><a href="#data" :class="{ 'is-active': active === 'data' }">Сбор и данные</a></li>
+                <li><a href="#findings" :class="{ 'is-active': active === 'findings' }">Выводы опроса</a></li>
+                <li><a href="#implications" :class="{ 'is-active': active === 'implications' }">Дизайн-импликации</a></li>
+                <li><a href="#limitations" :class="{ 'is-active': active === 'limitations' }">Ограничения</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Итоги</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Обзор</h2>
+        <p class="lead">Clash Paradise от PLAYT.net — кроссплатформенная веб-платформа соревновательных браузерных игр с баттлами, турнирами, миссиями, ежемесячными лигами и денежными призами. Я разработал, провёл и проанализировал опрос игроков, чтобы заменить мнения данными: 119 игроков рассказали, что их возвращает, насколько честными ощущаются матчи и награды и где продукт даёт сбои. Анализ дал ясный порядок приоритетов — сначала награды и честность матчмейкинга, а не визуал.</p>
+<aside class="callout callout--insight"><span class="callout__kind">Инсайт</span><strong class="callout__title">Коротко</strong><div class="callout__body"><p>Игроки оценивают продукт в целом на 4,52 из 5 — а награды лишь на 3,94, и 43 из 111 говорят, что очень часто получают слишком сильных соперников. Хорошая общая оценка скрывала два самых слабых места опыта.</p></div></aside>      </section>
+            <section id="problem">
+        <h2>Задача и проблема</h2>
+        <p>Соревновательная платформа живёт за счёт игроков, которые возвращаются. Но большинство игроков проигрывает большую часть матчей, призы достаются немногим, а любая механика наград провоцирует злоупотребления. Без данных об игроках решения о том, что строить дальше — больше игр, новые механики, визуальные обновления, прогрессию, — опирались бы на мнения о том, что игрокам важно и где им трудно.</p>
+<p>Моя задача: спроектировать опрос, охватывающий весь опыт, провести его с реальными игроками, честно проанализировать ответы и превратить их в приоритеты и дизайн-импликации для продуктовой команды. Именно это указано в Arbeitszeugnis: разработка, проведение и анализ целевых пользовательских опросов с фокусом на data-driven UX-менеджмент.</p>
+      </section>
+            <section id="goals">
+        <h2>Цели</h2>
+        <ol>
+<li><strong>Измерить удовлетворённость по областям</strong> — общее впечатление, внешний вид, удобство и награды по одной шкале 1–5, чтобы области можно было сравнить.</li>
+<li><strong>Понять мотивацию</strong> — зачем игроки приходят, что тянет их в события и что побуждает покупать Coins.</li>
+<li><strong>Найти трение</strong> — воспринимаемая честность матчмейкинга, понятность правил событий, частота и типы технических проблем.</li>
+<li><strong>Собрать бэклог от игроков</strong> — желаемые функции, игры и жанры, открытые идеи улучшений — плюс согласия на последующие интервью.</li>
+<li><strong>Отчитаться честно</strong> — каждая цифра со своим знаменателем, никаких выводов сверх того, что может показать разовый опрос.</li>
+</ol>
+<p><strong>Критерии успеха:</strong> пригодный для отчёта датасет, ранжированный список слабых мест и дизайн-импликации, с которыми может работать продуктовая команда.</p>
+      </section>
+            <section id="survey">
+        <h2>Дизайн анкеты</h2>
+        <p>В выгруженной анкете 23 пронумерованных вопроса: 20 об опыте плюс согласие на интервью, контактные данные и согласие на обработку. В ней четыре оценки по шкале 1–5, одиночный и множественный выбор, условные уточняющие вопросы и открытые ответы; отвечали на немецком и английском.</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>Область</th><th>Вопросы</th><th>Формат</th></tr></thead>
+<tbody>
+<tr><td>Удовлетворённость и рекомендации</td><td>Общее впечатление; порекомендовал бы ты Clash Paradise друзьям</td><td>Оценка 1–5; выбор</td></tr>
+<tr><td>Вовлечённость</td><td>Частота визитов; что мотивирует заходить</td><td>Одиночный выбор; множественный выбор</td></tr>
+<tr><td>Честность</td><td>Как ощущается матчмейкинг</td><td>Множественный выбор</td></tr>
+<tr><td>Конкуренты</td><td>Активен ли на других платформах; на каких</td><td>Выбор; открытый</td></tr>
+<tr><td>Внешний вид и удобство</td><td>Оценка внешнего вида; насколько удобно</td><td>Оценки 1–5</td></tr>
+<tr><td>События</td><td>Понятны ли правила; что мотивирует участвовать; что мотивировало бы</td><td>Выбор; открытый уточняющий</td></tr>
+<tr><td>Технический UX</td><td>Были ли технические проблемы; какие; как часто</td><td>Выбор; условные уточняющие</td></tr>
+<tr><td>Монетизация и награды</td><td>Что мотивирует покупать Coins; удовлетворённость наградами</td><td>Множественный выбор; оценка 1–5</td></tr>
+<tr><td>Пожелания</td><td>Дополнительные функции; игры или жанры; что улучшить</td><td>Множественный выбор; открытый</td></tr>
+<tr><td>Последующий контакт</td><td>Согласие на интервью; контакт; согласие на обработку</td><td>Выбор; форма</td></tr>
+</tbody>
+</table></div>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Структура анкеты: области, типы вопросов и условная логика"><strong class="ph__title">Структура анкеты: области, типы вопросов и условная логика</strong></div></figure>      </section>
+            <section id="data">
+        <h2>Сбор и обработка данных</h2>
+        <p><strong>Ответы.</strong> 119 ответов с уникальным Response ID: 94 отмечены как завершённые, 25 — частичные. 103 респондента отвечали с мобильного устройства, 11 — с десктопа, 5 — с планшета.</p>
+<p><strong>Правила для цифр в этом кейсе</strong> (пересчитаны по сырой выгрузке):</p>
+<ul>
+<li>Частичные ответы сохраняются; каждый вопрос показывается со своим знаменателем (n = 92–111 для основных вопросов, меньше для условных уточняющих), никогда не от всех 119.</li>
+<li>Пустые ответы остаются пустыми — без импутации и без числового кода для «нет ответа».</li>
+<li>Множественный выбор раскладывается на варианты и считается по каждому варианту, поэтому доли могут в сумме превышать 100%.</li>
+<li>Немецкие и английские ответы объединяются (например, «Ja» и «Yes»).</li>
+<li>Контактные данные, никнеймы и поля согласия исключены из анализа и нигде не показываются.</li>
+<li>Открытые ответы прочитаны качественно; частотная таблица по ним не заявляется.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Ограничение</span><strong class="callout__title">Две версии одних и тех же данных</strong><div class="callout__body"><p>Есть две выгрузки с одинаковыми 119 Response ID, но с разными значениями в нескольких ячейках: мотивация визитов у 6 ответов, матчмейкинг у 4, частота визитов и частота проблем — по 1 (плюс другой порядок строк у 34). Я сравнил их по Response ID и не перезаписал ни одну. Все цифры взяты из основной выгрузки; четыре оценки, значения по матчмейкингу и остальные ключевые цифры совпадают в обеих версиях — расходятся лишь мотивы визитов, на одно-два упоминания.</p></div></aside>      </section>
+            <section id="findings">
+        <h2>Выводы опроса</h2>
+        <div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>Оценка (1–5)</th><th>n</th><th>Среднее</th><th>Оценили на 4–5</th></tr></thead>
+<tbody>
+<tr><td>Общее впечатление</td><td>111</td><td>4,52</td><td>97 из 111</td></tr>
+<tr><td>Внешний вид</td><td>104</td><td>4,52</td><td>91 из 104</td></tr>
+<tr><td>Удобство</td><td>103</td><td>4,27</td><td>82 из 103</td></tr>
+<tr><td>Удовлетворённость наградами</td><td>101</td><td>3,94</td><td>68 из 101</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Награды — самое слабое звено.</strong> 33 из 101 оценивают награды на 3 и ниже — треть, против 14 из 111 для общего впечатления.</li>
+<li><strong>Матчмейкинг часто кажется нечестным.</strong> 43 из 111 очень часто получают слишком сильных соперников; 39 из 111 говорят, что большинство баттлов честные и равные (множественный выбор).</li>
+<li><strong>Визиты ведут любимые игры и призы.</strong> Любимые игры — 48 из 111, выигрыш денег — 46, миссии — 32, соревнование с другими — 32, подъём в лиге — 22 (множественный выбор). 57 из 92 участвуют в событиях прежде всего ради шанса на крупный выигрыш.</li>
+<li><strong>Игроки хотят больше контента.</strong> 72 из 100 хотят больше игр, 31 — другие форматы турниров, 19 — социальные функции вроде чата или прямых вызовов, 13 — больше персонализации.</li>
+<li><strong>Готовность рекомендовать высокая, но частично «за награду».</strong> 86 из 104 порекомендовали бы Clash Paradise; 12 — только за дополнительный reward; 6 — нет.</li>
+<li><strong>Правила событий понятны большинству.</strong> 89 из 104 ответили «да»; 10 ни разу не участвовали в событиях.</li>
+<li><strong>Технические проблемы — в основном обрывы соединения и вылеты.</strong> 34 из 101 сталкивались с техническими проблемами — чаще всего с обрывами соединения (20 из 34) и вылетами игры (19 из 34).</li>
+<li><strong>Coins покупают ради призов.</strong> 40 из 101 никогда не покупали Coins; главный мотив покупки — шанс выиграть реальные деньги (43 из 101).</li>
+<li><strong>Очень активная мобильная аудитория.</strong> 60 из 111 заходят минимум раз в день; 103 из 119 отвечали с мобильного; 38 из 111 играют и на других платформах.</li>
+</ul>
+<p>Повторяющиеся темы открытых ответов: больше разнообразия игр, честность наград и матчей, больше турниров, чат и прямые вызовы, проблемы с загрузкой, злоупотребления через мультиаккаунты, платежи и вывод средств.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Опрос игроков: ключевые выводы"><strong class="ph__title">Опрос игроков: ключевые выводы</strong></div></figure>      </section>
+            <section id="implications">
+        <h2>От выводов к дизайн-импликациям</h2>
+        <div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>#</th><th>Сигнал</th><th>Дизайн-импликация</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Награды 3,94 (n = 101) при общем впечатлении 4,52</td><td>Приоритет — награды и прогрессия, а не визуальный слой.</td></tr>
+<tr><td>2</td><td>43 из 111 часто получают слишком сильных соперников; честность и мультиаккаунты в открытых ответах</td><td>Поражение — норма: прогресс должен идти от участия и роста, отображаться отдельно от рейтинга навыка и быть защищён от злоупотреблений.</td></tr>
+<tr><td>3</td><td>Впереди любимые игры и призы; миссии и подъём в лиге мотивируют треть игроков или меньше</td><td>Статусный прогресс может дополнять призы — опираясь на знакомый паттерн миссий, а не конкурируя с игрой на призы.</td></tr>
+<tr><td>4</td><td>72 из 100 хотят больше игр; 31 — другие форматы турниров</td><td>Разнообразие игр и новые форматы турниров — самые сильные кандидаты в роадмап со стороны игроков.</td></tr>
+<tr><td>5</td><td>Удобство 4,27 ниже внешнего вида 4,52; 34 из 101 сталкивались с техническими проблемами, в основном обрывы соединения и вылеты</td><td>Спроектировать надёжные состояния переподключения, загрузки и ошибок и более понятные флоу раньше, чем визуальную полировку.</td></tr>
+<tr><td>6</td><td>103 из 119 отвечали с мобильного; 60 из 111 заходят ежедневно</td><td>Проектировать и тестировать mobile-first, под короткие частые сессии.</td></tr>
+</tbody>
+</table></div>
+<p>Концепция прогрессии и наград отвечает на импликации 1–3: <a href="/portfolio/ru/work/competitive-progression/">Концепция прогрессии для Clash Paradise</a>.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="От сигналов опроса к дизайн-импликациям"><strong class="ph__title">От сигналов опроса к дизайн-импликациям</strong></div></figure>      </section>
+            <section id="limitations">
+        <h2>Ограничения</h2>
+        <ul>
+<li><strong>Самоотбор.</strong> Игроки сами решали, отвечать ли; результаты описывают респондентов, а не всю базу игроков.</li>
+<li><strong>Очень активные респонденты.</strong> 60 из 111 заходят минимум раз в день, поэтому оценки, вероятно, смещены в плюс, а редкие и ушедшие игроки представлены слабо.</li>
+<li><strong>Разовый срез.</strong> Нет сравнения «до/после» — опрос показывает текущее состояние опыта, а не то, что его изменило.</li>
+<li><strong>Не стандартизированная шкала.</strong> Вопрос об удобстве — один вопрос 1–5, а не SUS или другая валидированная шкала.</li>
+<li><strong>Разные знаменатели.</strong> Из-за частичных ответов и условных вопросов n по вопросам различается (92–111 для основных).</li>
+<li><strong>Расхождение версий.</strong> В выгрузке 23 пронумерованных вопроса, в прежних заметках — утверждённая версия из 19; две выгрузки различаются в нескольких ячейках.</li>
+<li><strong>Без причинных выводов.</strong> Корреляции из прежних заметок здесь не приводятся.</li>
+</ul>
+      </section>
+            <section id="results">
+        <h2>Итоги</h2>
+        <ul class="metrics"><li class="metric"><span class="metric__value">119</span><span class="metric__label">ответов в опросе игроков</span><span class="metric__note">94 полных, 25 частичных</span></li><li class="metric"><span class="metric__value">4,52</span><span class="metric__label">общее впечатление (1–5)</span><span class="metric__note">n = 111; 97 оценили на 4–5</span></li><li class="metric"><span class="metric__value">3,94</span><span class="metric__label">удовлетворённость наградами (1–5)</span><span class="metric__note">n = 101; самая низкая из четырёх оценок</span></li><li class="metric"><span class="metric__value">43 из 111</span><span class="metric__label">часто получают слишком сильных соперников</span><span class="metric__note">матчмейкинг, множественный выбор</span></li></ul><p><strong>Что мы узнали.</strong> Игрокам нравится Clash Paradise и его внешний вид. Слабые места — награды (3,94) и честность матчмейкинга (43 из 111), затем удобство (4,27) и надёжность (34 из 101 сталкивались с техническими проблемами, в основном обрывы соединения и вылеты). Визиты ведут любимые игры и призы; главное пожелание — больше игр (72 из 100).</p>
+<p><strong>Что сделано.</strong></p>
+<ul>
+<li>Анкета из 23 вопросов об удовлетворённости, мотивации, честности, событиях, технических проблемах, монетизации и пожеланиях — с ответами на немецком и английском.</li>
+<li>Датасет из 119 ответов со знаменателем по каждому вопросу и двумя версиями выгрузки, сравненными по Response ID.</li>
+<li>Шесть дизайн-импликаций; концепция прогрессии и наград отвечает на три из них.</li>
+<li>Пул для качественного продолжения: 40 из 95 игроков согласились на короткое интервью.</li>
+</ul>
+<p><strong>Что не измерялось.</strong> Опрос — это базовая линия, а не результат: он не показывает изменений во времени и не доказывает эффекта последующих дизайн-решений. Следующий шаг — повторить те же вопросы-оценки после изменений в наградах и матчмейкинге и сравнить с базовыми 3,94 и сигналом 43 из 111.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Чему я научился</span><strong class="callout__title">Оценки по отдельным вопросам показали то, чего не видно в общих 4,52</strong><div class="callout__body"><p>Общие 4,52 выглядят как «всё хорошо». Только разбор по отдельным вопросам — каждый со своим n — показал, что самые слабые места — награды и честность матчмейкинга, а не визуал.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Следующий кейс">
+    <a href="/portfolio/ru/work/insurance-application/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Иллюстративное превью, не оригинальный экран продукта: Сделать страховую заявку измеримой до редизайна" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Следующий кейс</span>
+        <strong>Сделать страховую заявку измеримой до редизайна</strong>
+        <span>Care Concept AG · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Наверх ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/ru/imprint/">Impressum (выходные данные)</a>
+        <a href="/portfolio/ru/privacy/">Конфиденциальность</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Закрыть ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

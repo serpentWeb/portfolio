@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet – Roman Blagov</title>
+  <meta name="description" content="Case Study: Journey-Research, Messvertrag, Datenfluss-Spezifikation des Legacy-Antrags und Migration auf eine Headless-API für die Online-Anträge von Care Concept.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/de/work/insurance-application/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/insurance-application/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/insurance-application/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/insurance-application/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet – Roman Blagov">
+  <meta property="og:description" content="Case Study: Journey-Research, Messvertrag, Datenfluss-Spezifikation des Legacy-Antrags und Migration auf eine Headless-API für die Online-Anträge von Care Concept.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/de/work/insurance-application/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/insurance-application-demo.webp">  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet",
+            "description": "Case Study: Journey-Research, Messvertrag, Datenfluss-Spezifikation des Legacy-Antrags und Migration auf eine Headless-API für die Online-Anträge von Care Concept.",
+            "inLanguage": "de",
+            "url": "https://serpentweb.github.io/portfolio/de/work/insurance-application/",
+            "keywords": "UX-Research, Produktstrategie, Formulare & Flows, Umsetzung",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/de/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Projekte",
+                    "item": "https://serpentweb.github.io/portfolio/de/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet",
+                    "item": "https://serpentweb.github.io/portfolio/de/work/insurance-application/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/de/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/de/#work" @click="menu = false">Projekte</a>
+        <a href="/portfolio/de/#approach" @click="menu = false">Arbeitsweise</a>
+        <a href="/portfolio/de/#about" @click="menu = false">Über mich</a>
+        <a href="/portfolio/de/#contact" @click="menu = false">Kontakt</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/insurance-application/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang is-current" href="/portfolio/de/work/insurance-application/" hreflang="de" lang="de"
+           title="Deutsch" aria-current="true">DE</a>
+                <a class="lang" href="/portfolio/ru/work/insurance-application/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menü">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/de/#work">← Alle Projekte</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">Care Concept AG · 2026</p>
+        <h1>Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet</h1>
+        <p class="case__lede">Die Geschäftsleitung wollte mehr Klicks auf „Jetzt buchen“. Ich habe das Ziel auf angenommene Anträge umgestellt, 19 prüfbare Verlust-Hypothesen kartiert, festgelegt, wie eine neue UI auf dem bestehenden Formularvertrag aufsetzen kann, und überführe den Antrag auf eine Headless-API (Sandbox).</p>
+        <ul class="tags"><li>UX-Research</li><li>Produktstrategie</li><li>Formulare &amp; Flows</li><li>Umsetzung</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/insurance-application-demo.webp" data-alt="Illustrative Vorschau, kein Originalscreen des Produkts: Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Illustrative Vorschau, kein Originalscreen des Produkts: Einen Versicherungsantrag messbar machen, bevor man ihn neu gestaltet" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrativer Screen — das Original wird später ergänzt.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Rolle</dt><dd>UX- & Frontend-Designer – einziger Designer im Unternehmen: Journey-Research, Interaction Design, Datenfluss-Spezifikation, Migration auf eine Headless-API</dd></div><div><dt>Zeitraum</dt><dd>Mai 2026 Datenfluss-Spezifikation · Aug.–Sep. 2026 Journey-Research & Vorschlag an die Geschäftsführung · Okt. 2026 Headless-API in der Sandbox · laufend</dd></div><div><dt>Team</dt><dd>Ich + die IT-Abteilung (drei Entwickler: Vanilla JS, jQuery, PHP, AJAX); die Geschäftsführung entscheidet.</dd></div><div><dt>Status</dt><dd><span class="status status--in-progress">In Umsetzung · teilweise live</span></dd></div><div><dt>Tools &amp; Stack</dt><dd>Legacy-PHP · jQuery/AJAX · Alpine.js · Headless-API · Matomo · HTML-Journey-Map</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="Auf dieser Seite">
+      <p class="toc__title">Auf dieser Seite</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Problem &amp; Ziele</a></li>
+                <li><a href="#context" :class="{ 'is-active': active === 'context' }">Kontext &amp; Rahmen</a></li>
+                <li><a href="#audit" :class="{ 'is-active': active === 'audit' }">Journey-Research</a></li>
+                <li><a href="#journey" :class="{ 'is-active': active === 'journey' }">User Journey</a></li>
+                <li><a href="#findings" :class="{ 'is-active': active === 'findings' }">Zentrale Befunde</a></li>
+                <li><a href="#hypotheses" :class="{ 'is-active': active === 'hypotheses' }">Hypothesen &amp; Prioritäten</a></li>
+                <li><a href="#redesign" :class="{ 'is-active': active === 'redesign' }">Entscheidungen</a></li>
+                <li><a href="#edge-cases" :class="{ 'is-active': active === 'edge-cases' }">Fehler &amp; Auswege</a></li>
+                <li><a href="#build" :class="{ 'is-active': active === 'build' }">Umsetzung</a></li>
+                <li><a href="#measurement" :class="{ 'is-active': active === 'measurement' }">Messung</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Ergebnisse</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Aufgabe, Problem und Ziele</h2>
+        <p class="lead">Care Concept verkauft Reise- und internationale Krankenversicherungen online – im Online-Antrag wird aus einem Besuch ein Vertrag. Als die Geschäftsführung im August 2026 ein Redesign der Anträge auf die Agenda setzte, habe ich die Aufgabe neu gerahmt: zuerst den Antrag messbar machen und herausfinden, wo Menschen wahrscheinlich verloren gehen; dann die Oberfläche ändern, ohne den fragilen Legacy-Vertrag zu brechen; und die Geschäftslogik hinter eine Headless-API verlagern, damit sich das Formular überall einbetten lässt.</p>
+<h3>Das Problem</h3>
+<ul>
+<li><strong>Der Auftrag maß das Falsche.</strong> Der erste Wunsch der Geschäftsführung: mehr Klicks auf „Jetzt buchen“ und eine niedrigere Bounce Rate der Formulare. Aber niemand sah abgebrochene Anträge, Fehler in einzelnen Schritten oder Anträge ohne Zahlung – und in mehrstufigen AJAX-Formularen ändert sich die URL nie, die Bounce Rate sagt also wenig.</li>
+<li><strong>Sichtbare UX/UI-Schulden.</strong> Veraltete Optik, lange Formulare, kleine Touch-Ziele, Datumsangaben in drei Feldern – viel Potenzial, aber kein Weg zu belegen, welche Korrektur hilft.</li>
+<li><strong>Fragile Architektur.</strong> Jeder Schritt sendet das ganze Formular per AJAX an ein PHP-Backend; der Zustand zwischen den Schritten steckt in rund 936 Hidden Fields; Partner binden die Formulare per iframe ein; die IT besteht aus drei Entwicklern.</li>
+<li><strong>Zwei verlockende Abkürzungen.</strong> Wettbewerber kopieren (ohne Beleg, dass es zu unseren Kunden passt) und viele schnelle UI-Fixes (eine weitere Legacy-Schicht, die man später wegwirft).</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">~936</span><span class="metric__label">Hidden Fields tragen den Antragszustand zwischen den Legacy-Schritten</span></li><li class="metric"><span class="metric__value">6</span><span class="metric__label">Legacy-Schrittformulare, jedes serverseitig validiert</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">Entwickler in der IT, alle auf Vanilla JS / jQuery / PHP</span></li><li class="metric"><span class="metric__value">3</span><span class="metric__label">Prioritätsprodukte: Care College, Care Austria, Care Travel</span></li></ul><h3>Ziele</h3>
+<ol class="steps">
+<li><strong>Ein Ergebnis, auf das sich alle einigen:</strong> die finale Antrags-Conversion für Care College, Care Austria und Care Travel – ein vom Backend angenommener Antrag, kein Button-Klick.</li>
+<li><strong>Die Stellen finden, an denen Antragsteller verloren gehen</strong> – als prüfbare Hypothesen, nicht als Meinungen.</li>
+<li><strong>Die Formular-Oberfläche modernisieren, ohne den Legacy-Backend-Vertrag zu brechen.</strong></li>
+<li><strong>Geschäftslogik von der Oberfläche trennen</strong> (Validierung, Tarife, Workflow, Übermittlung), damit Partner Komponenten oder eine API statt nur eines iframes bekommen.</li>
+</ol>
+<p><strong>Erfolgskriterien</strong> (gemessen an einer Baseline, die es noch nicht gibt): angenommene Anträge pro geladenem Formular, je Produkt; Absendeversuche vs. abgeschlossene Schritte; Fehler je Feldgruppe; die Lücke zwischen Mobile und Desktop.</p>
+<p>Pilotprodukt ist <strong>Care College</strong>: die Krankenversicherung für Menschen, die für eine Sprachschule, ein Studienkolleg oder eine ähnliche Ausbildung nach Deutschland kommen, in drei Tarifstufen – Basic, Comfort und Premium. Der Tariffinder bietet sie bis 40 Jahre an.</p>
+      </section>
+            <section id="context">
+        <h2>Kontext &amp; Rahmenbedingungen</h2>
+        <p>Die Anträge sind über Jahre auf serverseitigem PHP, jQuery und AJAX gewachsen. Bevor ich etwas gestaltete, habe ich dokumentiert, wie die Daten tatsächlich fließen (Datenfluss-Spezifikation, Mai 2026). Diese Rahmenbedingungen prägten jede spätere Entscheidung:</p>
+<ul>
+<li><strong>Ein strenger Legacy-Vertrag.</strong> Jede Feldänderung ruft <code>executesend()</code> auf, das das Formular serialisiert und an ein PHP-Backend sendet; das Backend lädt den Antrag über seinen <code>antragscode</code>, überschreibt ihn aus dem POST und validiert den aktuellen Schritt. Datumsangaben sind drei getrennte Felder; leere Daten sind je nach Feld <code>""</code> oder <code>"--"</code>; Werte unterscheiden Groß- und Kleinschreibung (<code>Ja/Nein</code> bei Gesundheitsfragen, <code>ja/nein</code> bei der Zusatzversicherung, <code>m/w</code>).</li>
+<li><strong>Regulierte Inhalte.</strong> Vier Gesundheitsvorfragen, danach rund 95 Ja/Nein-Gesundheitsfragen mit abhängigen Unterfragen und ein externer Prüfschritt; Lastschrift mit IBAN/BIC oder PayPal; versionierte AGB; Aufbewahrungsfristen nach DSGVO.</li>
+<li><strong>Vertrieb über Partner.</strong> Partnerseiten binden die Formulare per iframe ein. Die Schritte sind unterschiedlich hoch und ändern sich nach der AJAX-Validierung – das iframe muss seine Höhe per <code>postMessage</code> anpassen.</li>
+<li><strong>Ein kleines Team.</strong> Drei Entwickler; jeder Umbau konkurriert mit dem Tagesgeschäft.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Rahmenbedingung</span><strong class="callout__title">Kein Redesign auf der grünen Wiese</strong><div class="callout__body"><p>Die Anträge mussten während des Umbaus weiter verkaufen. Ein Big-Bang-Relaunch schied damit aus: Neue UI-Komponenten ersetzen alte Eingaben einzeln, und jeder Austausch muss exakt dieselben Schlüssel und Werte senden wie vorher.</p></div></aside>      </section>
+            <section id="audit">
+        <h2>Research: von Screen-Notizen zur Hypothesen-Map</h2>
+        <p>Begonnen habe ich mit einem Experten-Walkthrough der Care-College-Strecke, Screen für Screen: Suche oder KI-Assistent → Startseite oder Produkt-Landingpage → Tariffinder oder Produktübersicht → Produktseite → Online-Antrag → Bestätigung → E-Mail mit PDF. Persona war ein 22-jähriger Sprachschüler beim ersten Besuch, mit knappem Budget und Visumsfrist; als Linsen dienten Nielsens Heuristiken und UX-Gesetze.</p>
+<p>Danach habe ich daraus eine Conversion Journey gebaut: Spalten sind Etappen des Ziels der Person statt Screens, und jede Etappe hält Ziel, Vorwissen, Informationsbedarf, Entscheidungspunkte, Conversion Gate, Umwege, Recovery und Leakage fest. Auf vier Ebenen habe ich bestanden, die Screen-Audits meist verlieren: <strong>Informationsbedarf, Entscheidungspunkte, Recoverability und Non-Happy-Paths</strong>.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Eine Experten-Map ist eine Liste von Hypothesen, keine Befunde</strong><div class="callout__body"><p>Eine kritische Revision am 4. September 2026 zeigte: Die detaillierte Map war reine Expertenmeinung ohne eine einzige Zahl – und nutzte GA4-Eventnamen, obwohl das Unternehmen Matomo einsetzt, das bereits Historie hatte (Pageviews, Transitions, das Ziel „Abschluss“). Ich habe sie in eine Hypothesen-Map umgeschrieben: Jeder Pain Point wurde zu einer Hypothese mit Typ, Evidenz-Code und Prüfweg in Matomo.</p></div></aside><ul>
+<li><strong>7 Etappen und 7 Conversion Gates (G0–G6)</strong> – Discover, Orient, Qualify, Tarif wählen, Bewerten &amp; entscheiden, Beantragen, Bestätigen &amp; erhalten.</li>
+<li><strong>19 Verlust-Hypothesen (H1–H19)</strong>, typisiert als Friction, Uncertainty, Detour, Blocker, Leakage oder Path Share.</li>
+<li><strong>Evidenz-Codes:</strong> E Experte, A Analytics, U Forschung mit Menschen, S Support. Eine Zeile nur mit E kann nie „bestätigt“ werden.</li>
+<li><strong>Zwei Prüfwege pro Hypothese:</strong> was die vorhandenen Matomo-Berichte heute zeigen und welches Event des vereinbarten Funnel-Vertrags es später zeigt.</li>
+<li><strong>Lösungen bleiben außerhalb der Map</strong> – Ideen werden separat geparkt und erst nach Daten priorisiert.</li>
+</ul>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Care-College-Hypothesen-Map: 7 Etappen, Gates G0–G6, Hauptpfad, Umwege und Recovery"><strong class="ph__title">Care-College-Hypothesen-Map: 7 Etappen, Gates G0–G6, Hauptpfad, Umwege und Recovery</strong></div><figcaption>Hauptpfad, Umwege und die sieben Gates der Care-College-Journey.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Ausschnitt der Hypothesentabelle: ID, Gate, Hypothese, Typ, Evidenz, Prüfweg"><strong class="ph__title">Ausschnitt der Hypothesentabelle: ID, Gate, Hypothese, Typ, Evidenz, Prüfweg</strong></div></figure>      </section>
+            <section id="journey">
+        <h2>User Journey &amp; Non-Happy-Paths</h2>
+        <p>Die Map zeigt keinen einzelnen Funnel, sondern ein Netz von Routen, die die Website zulässt:</p>
+<ul>
+<li><strong>Hauptpfad:</strong> Suche → Startseite → Tariffinder (4 Filterfragen) → Ergebnisse mit den drei Care-College-Stufen → Produktseite → Online-Antrag → Bestätigung → E-Mail mit PDF.</li>
+<li><strong>Direkter Einstieg:</strong> von der Suche oder dem KI-Assistenten direkt auf die Produktseite – ohne Tariffinder; die Seite muss also selbst erklären, für wen sie ist, welche Optionen es gibt, was es kostet und was als Nächstes passiert.</li>
+<li><strong>Abkürzung:</strong> „Jetzt buchen“ auf einer Tariffinder-Karte führt direkt ins Formular, an der Produktseite vorbei.</li>
+<li><strong>Katalog:</strong> die Produktübersicht mit 22 Produkten.</li>
+<li><strong>Umwege:</strong> ins FAQ (keine Breadcrumbs, schwache bis mittlere Recovery) und zu anderen Produkten (Care Economy, Care Student).</li>
+<li><strong>Non-Happy-Paths im und nach dem Formular:</strong> ein Fehler nach dem Absenden, fehlende Daten (IBAN, Adresse), ein technischer Fehler, eine Bestätigungs-E-Mail im Spam-Ordner.</li>
+</ul>
+<aside class="callout callout--insight"><span class="callout__kind">Erkenntnis</span><strong class="callout__title">Aufschlussreicher als UI-Mängel: Konflikte zwischen Ziel und System</strong><div class="callout__body"><p>Am aufschlussreichsten waren Stellen, an denen Ziel der Person und Antwort des Systems sich widersprechen: Die Person grenzt die Auswahl ein, die Website erweitert sie wieder – „Weitere Produkte für Sie“ erscheint genau im Moment der Tarifwahl. Das erwartete Verlustrisiko ist bei G4 (Produktseite → Antrag) und G5 (Formular) am höchsten.</p></div></aside><figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Care-College-Journey-Map: Etappen, Ebenen und Non-Happy-Paths"><strong class="ph__title">Care-College-Journey-Map: Etappen, Ebenen und Non-Happy-Paths</strong></div></figure>      </section>
+            <section id="findings">
+        <h2>Was die Analyse gezeigt hat</h2>
+        <p>Drei Muster stachen heraus. Alle sind Experten-Hypothesen, bis Matomo-Daten oder Forschung mit Menschen sie bestätigen.</p>
+<h3>1 · Die Tarifentscheidung ist auf drei unvereinbare Formate verteilt</h3>
+<p>Noch vor dem Formular zeigt die Care-College-Seite dieselben drei Stufen dreimal: eine Leistungstabelle mit rund 35 Zeilen, eine separate Prämienübersicht (Alter × Laufzeit) und drei Marketing-Karten. Keines der Formate zeigt Preis und wesentliche Unterschiede zusammen – der Antragsteller muss sie im Kopf zusammenführen. Schon in den Tariffinder-Ergebnissen tauchten die Stufen einmal auf.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Vorher: eine Tarifwahl als Leistungstabelle, Prämienübersicht und Marketing-Karten"><strong class="ph__title">Vorher: eine Tarifwahl als Leistungstabelle, Prämienübersicht und Marketing-Karten</strong></div></figure><aside class="callout callout--insight"><span class="callout__kind">Erkenntnis</span><strong class="callout__title">Schwer ist das Entscheiden, nicht das Tippen</strong><div class="callout__body"><p>Die Kernfrage in dieser Etappe lautet: „Basic, Comfort oder Premium – und was bekomme ich wirklich für +6,50 € oder +20,50 € im Monat?“ Die Seite lässt den Antragsteller die Antwort aus drei Stellen zusammensetzen, bevor das Formular überhaupt beginnt.</p></div></aside><h3>2 · Voraussetzungen werden erst nach der Dateneingabe geprüft</h3>
+<p>Die Voraussetzungen stecken in der serverseitigen Schrittvalidierung. Im dokumentierten Legacy-e-Antrag lehnt Schritt 1 ein Heimatland Österreich ab, einen Versicherungsbeginn mehr als sechs Monate in der Zukunft oder vor der Einreise sowie ein Alter ab 75. Hypothese H17 der Map sagt dasselbe für Care College: Seine Grenzen (Alter über 40, Aufenthalt über fünf Jahre) zeigen sich erst im Formular, nicht auf der Produktseite.</p>
+<figure class="shot shot--phone"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Vorher: ein Voraussetzungsfehler, der erst im Formular erscheint"><strong class="ph__title">Vorher: ein Voraussetzungsfehler, der erst im Formular erscheint</strong></div></figure><h3>3 · Die Formularmechanik arbeitet gegen das Smartphone</h3>
+<p>Ein langes Formular, in dem Fehler erst nach dem Absenden sichtbar werden (H14), Datumsangaben in drei Feldern ohne Formathinweise für Datum, IBAN oder Telefon (H15), kleine Schalter und Radiobuttons (H16) – und auf der Produktseite eine breite Leistungstabelle, die auf dem Smartphone den Spaltenbezug verliert (H4F). Die Annahme, dass die meisten Antragsteller ein Smartphone nutzen, ist in den Daten noch nicht geprüft.</p>
+<figure class="shot shot--phone"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Vorher: Leistungstabelle auf dem Smartphone"><strong class="ph__title">Vorher: Leistungstabelle auf dem Smartphone</strong></div></figure>      </section>
+            <section id="hypotheses">
+        <h2>Hypothesen &amp; Prioritäten</h2>
+        <p>Die Hypothesen, die dem Antrag am nächsten liegen, jeweils mit Prüfweg:</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>ID · Gate</th><th>Hypothese</th><th>Wie wir prüfen</th></tr></thead>
+<tbody>
+<tr><td>H9 · G3</td><td>„Jetzt buchen“ in den Tariffinder-Ergebnissen schickt Menschen ohne Produktseite ins Formular – und sie brechen häufiger ab.</td><td>Transitions Ergebnisse → Formular; Abschluss nach Einstiegsroute (Produktseite vs. Tariffinder-Ergebnisse)</td></tr>
+<tr><td>H10 · G4</td><td>Menschen wechseln von der Produktseite ins FAQ und kommen nicht zurück.</td><td>Transitions Produktseite → FAQ → zurück / Ausstieg; Abschluss mit vs. ohne Umweg</td></tr>
+<tr><td>H14 · G5</td><td>Fehler erscheinen erst nach dem Absenden; mehrere Versuche, manche geben auf.</td><td>Absendeversuche vs. abgeschlossene Schritte; Fehler nach Fehlercode × Feldgruppe</td></tr>
+<tr><td>H15 · G5</td><td>Datum in drei Feldern und fehlende Formathinweise verursachen Formatfehler.</td><td>Fehlercodes für ungültiges Datum, IBAN, Telefon</td></tr>
+<tr><td>H16 · G5</td><td>Kleine Bedienelemente führen auf dem Smartphone zu mehr Fehlern und Abbrüchen.</td><td>Funnel und Fehlerrate nach Gerät</td></tr>
+<tr><td>H17 · G5</td><td>Voraussetzungen werden erst im Formular entdeckt.</td><td>Fehler vom Typ „eligibility“; Interviews</td></tr>
+<tr><td>H18 · G6</td><td>Die Danke-Seite erklärt nicht, was als Nächstes passiert.</td><td>Support-Themen; in Matomo nicht messbar</td></tr>
+</tbody>
+</table></div>
+<p>11 der 19 Hypothesen lassen sich mit Berichten prüfen, die Matomo bereits hat (Einstiegsseiten, Transitions, Ziel „Abschluss“, URL-basierter Funnel); der Rest braucht die neuen Funnel-Events, Support-Daten oder Interviews.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Priorität kommt aus Daten, nicht aus Severity-Scores</strong><div class="callout__body"><p>Das Backlog habe ich bewusst nicht nach Experten-Severity sortiert. Das Verlustrisiko der Map sagt nur, wo man zuerst hinschaut; die Reihenfolge der Arbeit bestimmt der gemessene Abbruch, sobald der Funnel läuft – und die detaillierte Journey-Analyse wird einmal gebaut, für das Gate, das die Daten als schlechtestes zeigen.</p></div></aside>      </section>
+            <section id="redesign">
+        <h2>Zentrale Entscheidungen</h2>
+        <h3>Fundament vor Kosmetik</h3>
+<p>Für das Gespräch mit der Geschäftsführung im August 2026 habe ich ein Argument vorbereitet: Wettbewerber liefern Ideen, können aber nicht beweisen, was für unsere Kunden funktioniert – und ohne Funnel können wir es auch nicht. Viele schnelle UI-Fixes am Legacy-Formular würden eine weitere Schicht erzeugen, die beim Umbau wieder wegfällt. Die Reihenfolge wurde daher: Ergebnis messbar machen, reparieren, was jeden Umbau überlebt, und neue UI auf ein getrenntes Fundament stellen.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Alpine.js hält den UI-Zustand, der Server bekommt die ursprünglichen Felder</strong><div class="callout__body"><p>Die Regel in meiner Datenfluss-Spezifikation: Neue Komponenten dürfen anders aussehen und sich anders verhalten, aber die Daten erreichen den Server weiterhin nur über Formularfelder mit den ursprünglichen Namen und Wertformaten. Alpine.js hält den UI-Zustand; das Backend weiß nicht, dass es existiert. So lassen sich Eingaben einzeln ersetzen und der POST-Payload vorher und nachher vergleichen.</p></div></aside><h3>Geschäftslogik trennen</h3>
+<p>Die zweite Entscheidung war architektonisch: Validierung, Tarifberechnung, der Ablauf der Schritte und die Übermittlung wandern hinter eine Headless-API. Mein Argument gegenüber der Geschäftsführung war der Vertrieb – die Produkte schneller auf Partnerplattformen verkaufen, mit Komponenten oder einer API statt nur eines iframes.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Legacy-Antragsstrecke vs. Zielstrecke"><strong class="ph__title">Legacy-Antragsstrecke vs. Zielstrecke</strong></div></figure><h3>Richtung für den Tarifschritt</h3>
+<p>Aus Befund 1: eine Darstellung, die Preis und wesentliche Unterschiede gemeinsam trägt. Zu den geparkten Ideen gehören eine Zeile „Was das Upgrade bringt“, ein Tarifrechner (Alter + Laufzeit → Preis) und ein einziger primärer Call-to-Action. Keine davon ist schon gewählt – das passiert nach der Baseline.</p>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/insurance-application-demo.webp" data-alt="Illustrative Vorschau, kein Originalscreen des Produkts: Tarifvergleich – Redesign auf dem Desktop" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Illustrative Vorschau, kein Originalscreen des Produkts: Tarifvergleich – Redesign auf dem Desktop" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button><figcaption>Illustrativer Screen — das Original wird später ergänzt.</figcaption></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Tarifvergleich – Redesign auf dem Smartphone"><strong class="ph__title">Tarifvergleich – Redesign auf dem Smartphone</strong></div></figure></div>      </section>
+            <section id="edge-cases">
+        <h2>Fehler, Validierung &amp; Auswege</h2>
+        <p>Die Spezifikation legt fest, wie neue Komponenten mit Non-Happy-Paths umgehen müssen:</p>
+<ul>
+<li><strong>Live-Validierung bleibt beim Server.</strong> Bei Änderung ruft ein Feld <code>executesend()</code> im reinen Prüfmodus auf; das Backend antwortet mit JSON, das Fehlercontainer, Feld und lokalisierte Texte nennt – die Meldung kann also am Feld erscheinen. Eigene Komponenten müssen zuerst das Hidden Field aktualisieren und die Prüfung in <code>$nextTick</code> auslösen, sonst validiert der Server den alten Wert.</li>
+<li><strong>Ein Datepicker, der den Vertrag respektiert.</strong> Die Oberfläche darf ein eigener Picker sein, schreibt aber drei Hidden Fields mit den ursprünglichen Namen: Tag 1–31, Monat 1–12, vierstelliges Jahr, führende Nullen nur in der Anzeige.</li>
+<li><strong>Dokumentierte Recovery-Risiken.</strong> Wer zu einem Schritt vor den Gesundheitsfragen zurückgeht, verliert die Gesundheitsantworten; eine Reload-Sperre verhindert doppeltes Absenden; ob Eingaben einen Fehler überstehen, ist noch offen (Map: Recovery „unbekannt“).</li>
+<li><strong>Voraussetzungen vor dem Formular prüfen</strong> ist eine der geparkten Ideen zu Befund 2 – noch nicht gebaut.</li>
+</ul>
+<div class="shots shots--3"><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Feldfehler aus der serverseitigen Validierung"><strong class="ph__title">Feldfehler aus der serverseitigen Validierung</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Alpine.js-Datepicker, der drei Hidden Fields befüllt"><strong class="ph__title">Alpine.js-Datepicker, der drei Hidden Fields befüllt</strong></div></figure><figure class="shot shot--normal"><div class="ph" style="aspect-ratio:9/16" role="img" aria-label="Zustand „Voraussetzung nicht erfüllt“ mit Ausweg"><strong class="ph__title">Zustand „Voraussetzung nicht erfüllt“ mit Ausweg</strong></div></figure></div>      </section>
+            <section id="build">
+        <h2>Umsetzung: eine Headless-API</h2>
+        <p>Weil ich auch am Frontend arbeite, soll das Redesign als Code ausgeliefert werden, nicht als Übergabe. Im Oktober 2026 war ich dabei, die Architektur der Online-Anträge auf eine Headless-API umzustellen. Der Statusbericht nannte 51 Klassen, darunter:</p>
+<ul>
+<li><strong>API-Schicht:</strong> Controller, Caller Context, Rate Limiting, Request Log, eine Partner-Frame-Policy für die iframe-Einbindung.</li>
+<li><strong>Formularlogik:</strong> Formular-Registry mit öffentlichem Schema-Cache, eine Validation Engine, eine Workflow-Definition mit Graph, Linter und Engine.</li>
+<li><strong>Tarife:</strong> eine Tarif-Engine mit quellenbasierten Rechnern, darunter einer für Sprachschüler.</li>
+<li><strong>Anträge:</strong> Versionsbindung, ein Application Repository, eine Submission-Pipeline, File Service und ein Audit-Event-Log.</li>
+<li><strong>Darstellung &amp; Betrieb:</strong> Partner-Appearance, serverseitiges Rendering, Migrationen, Health Check, strukturiertes Logging.</li>
+</ul>
+<p><strong>Status: nur Sandbox</strong> – die produktive Übermittlung ist abgeschaltet. Was die Produktion blockiert, sind Entscheidungen, kein Code: ein echter E-Mail-Endpunkt mit Vorlagen, ein Vertrag mit einem Payment-Anbieter, das Partnerverzeichnis aus dem CRM, HTTPS und partitionierte Cookies für iframes, Staging- und Produktionsinfrastruktur, die Versionierung der AGB, eine DSGVO-Aufbewahrungsfrist und eine PKI für den Server-zu-Server-Zugriff. Diese offenen Punkte habe ich für das Dreierteam abgeschätzt.</p>
+<p>Die neue Oberfläche soll Komponenten aus dem <a href="/portfolio/de/work/insurance-design-system/">Designsystem</a> nutzen.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Architektur: Legacy-PHP-Formular vs. Headless-API mit Alpine.js-Komponenten"><strong class="ph__title">Architektur: Legacy-PHP-Formular vs. Headless-API mit Alpine.js-Komponenten</strong></div></figure>      </section>
+            <section id="measurement">
+        <h2>Messung</h2>
+        <p>Matomo erfasste bereits Pageviews, Custom Variables und ein Ziel, „Abschluss“. Es fehlte ein Funnel, der trennt, was Menschen tun und was das System bestätigt. Der vereinbarte Vertrag für die erste Welle:</p>
+<ul>
+<li><strong>Produktseite angesehen → Call-to-Action geklickt → Formular tatsächlich geladen</strong> – ein Klick ist kein begonnener Antrag.</li>
+<li><strong>Schritt angezeigt → Absenden versucht → Schritt abgeschlossen (vom Backend bestätigt) → Schrittfehler</strong>, Fehler normiert als Fehlercode × Feldgruppe × Typ (Validierung, Voraussetzung, Zahlung, Technik).</li>
+<li><strong>Antrag übermittelt</strong> = vom Backend angenommen – das Ziel. Die Bestätigungsansicht ist ein QA-Signal, keine zweite Conversion.</li>
+<li><strong>Segmente</strong> wie maklervermittelte Besuche werden getrennt, damit wiederholte Anträge eines Maklers den Verbraucher-Funnel nicht verzerren. Keine personenbezogenen Daten, Feldwerte oder Gesundheitsantworten in der Analytics.</li>
+</ul>
+<p>Weil Partnerseiten das Formular per iframe einbinden, meldet das Formular Start und Absenden zusätzlich per <code>postMessage</code> an die Elternseite (<code>iframe_form_start</code>, <code>iframe_form_submit</code>).</p>
+<p><strong>Stand 1. November 2026:</strong> Matomo ist eingerichtet, das Team beginnt gerade, es zu nutzen, und noch keine Produktentscheidung beruht auf seinen Daten.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Antrags-Funnel nach Schritt und Segment in Matomo"><strong class="ph__title">Antrags-Funnel nach Schritt und Segment in Matomo</strong></div></figure>      </section>
+            <section id="results">
+        <h2>Ergebnisse &amp; nächste Schritte</h2>
+        <p><strong>Noch kein gemessenes Ergebnis.</strong> Die neue Strecke ist nicht in Produktion und es gibt keine Baseline – einen Vorher-Nachher-Vergleich gibt es also nicht. Was heute existiert:</p>
+<ul>
+<li><strong>Eine feldgenaue Datenfluss-Spezifikation</strong> des Legacy-e-Antrags: sechs Schrittformulare, der Zustand in Hidden Fields, Serverprüfungen je Schritt, der JSON-Fehlervertrag und die Regeln für die Migration der Eingaben auf Alpine.js.</li>
+<li><strong>Eine Care-College-Hypothesen-Map:</strong> 7 Etappen, 7 Gates, 19 Verlust-Hypothesen, jede mit Prüfweg in Matomo.</li>
+<li><strong>Eine Headless-API in der Sandbox</strong> (51 Klassen laut Statusbericht vom Oktober 2026) und eine konkrete Liste der geschäftlichen und infrastrukturellen Entscheidungen für die Produktion.</li>
+<li><strong>Ein Funnel-Vertrag</strong>, der Erfolg als vom Backend angenommenen Antrag definiert.</li>
+</ul>
+<ul class="metrics"><li class="metric"><span class="metric__value">19</span><span class="metric__label">Verlust-Hypothesen kartiert, jede mit Prüfweg in Matomo</span></li><li class="metric"><span class="metric__value">51</span><span class="metric__label">Klassen in der Headless-API-Sandbox</span><span class="metric__note">laut Statusbericht Oktober 2026</span></li></ul><p><strong>Als Nächstes:</strong> Baseline erfassen, die Formular-Hypothesen (H9–H18) daran prüfen, das erste Produkt aus der Sandbox holen und aufgabenbasierte Usability-Tests („Versuchen Sie, diesen Tarif zu beantragen“) vorher und nachher durchführen.</p>
+<aside class="callout callout--learning"><span class="callout__kind">Was ich gelernt habe</span><strong class="callout__title">Aus einer Map einen Messplan machen</strong><div class="callout__body"><p>Eine Journey-Map ohne Daten ist eine Liste von Meinungen. Brauchbar wurde sie erst, als jede Zeile einen Typ, einen Evidenz-Code und einen Prüfweg hatte – und als die Ideen außerhalb der Map geparkt wurden, bis die Daten zeigen, wo man anfängt.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Nächstes Projekt">
+    <a href="/portfolio/de/work/mindfultime/">
+      <div class="next__preview">
+        <figure class="shot shot--normal shot--portrait"><img src="/portfolio/assets/img/cases/mindful-home-screen.webp" alt="MindfulTime: Timer und Aktivitätsauswahl" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/mindful-home-screen-640.webp 640w, /portfolio/assets/img/cases/mindful-home-screen.webp 798w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="798" height="1838"></figure>      </div>
+      <div class="next__copy">
+        <span>Nächstes Projekt</span>
+        <strong>MindfulTime: Zeiterfassung ohne schlechtes Gewissen</strong>
+        <span>Side project · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Nach oben ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/de/impressum/">Impressum</a>
+        <a href="/portfolio/de/datenschutz/">Datenschutz</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Schließen ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

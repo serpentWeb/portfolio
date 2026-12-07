@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zwei Wege, Git zu lernen: Lernspiele gestalten und testen – Roman Blagov</title>
+  <meta name="description" content="Case Study: Masterarbeit (M.Sc. Medieninformatik) an der TH Köln – Research, Game- und UX-Design zweier Lernspiel-Prototypen für Git &amp; GitHub und ein vergleichender Playtest.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/de/work/git-learning-games/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/git-learning-games/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/git-learning-games/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/git-learning-games/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/git-learning-games/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Zwei Wege, Git zu lernen: Lernspiele gestalten und testen – Roman Blagov">
+  <meta property="og:description" content="Case Study: Masterarbeit (M.Sc. Medieninformatik) an der TH Köln – Research, Game- und UX-Design zweier Lernspiel-Prototypen für Git &amp; GitHub und ein vergleichender Playtest.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/de/work/git-learning-games/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/gitty-play-screen.webp">  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "Zwei Wege, Git zu lernen: Lernspiele gestalten und testen",
+            "description": "Case Study: Masterarbeit (M.Sc. Medieninformatik) an der TH Köln – Research, Game- und UX-Design zweier Lernspiel-Prototypen für Git & GitHub und ein vergleichender Playtest.",
+            "inLanguage": "de",
+            "url": "https://serpentweb.github.io/portfolio/de/work/git-learning-games/",
+            "keywords": "HCI-Research, Game Design, EdTech, Playtesting",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/de/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Projekte",
+                    "item": "https://serpentweb.github.io/portfolio/de/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Zwei Wege, Git zu lernen: Lernspiele gestalten und testen",
+                    "item": "https://serpentweb.github.io/portfolio/de/work/git-learning-games/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/de/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/de/#work" @click="menu = false">Projekte</a>
+        <a href="/portfolio/de/#approach" @click="menu = false">Arbeitsweise</a>
+        <a href="/portfolio/de/#about" @click="menu = false">Über mich</a>
+        <a href="/portfolio/de/#contact" @click="menu = false">Kontakt</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang" href="/portfolio/en/work/git-learning-games/" hreflang="en" lang="en"
+           title="English">EN</a>
+                <a class="lang is-current" href="/portfolio/de/work/git-learning-games/" hreflang="de" lang="de"
+           title="Deutsch" aria-current="true">DE</a>
+                <a class="lang" href="/portfolio/ru/work/git-learning-games/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menü">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/de/#work">← Alle Projekte</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">TH Köln · Master’s thesis · 2024–2025</p>
+        <h1>Zwei Wege, Git zu lernen: Lernspiele gestalten und testen</h1>
+        <p class="case__lede">Masterarbeit: ein Fantasy-Abenteuer mit rundenbasierten Kämpfen und ein visueller Simulator mit Roboter-Mentor zum Lernen von Git &amp; GitHub – erforscht mit Studierenden und Lehrenden, im Playtest verglichen.</p>
+        <ul class="tags"><li>HCI-Research</li><li>Game Design</li><li>EdTech</li><li>Playtesting</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/gitty-play-screen.webp" data-alt="Gitty Pritty: Spielscreen mit Erklärung der Staging Area" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/gitty-play-screen.webp" alt="Gitty Pritty: Spielscreen mit Erklärung der Staging Area" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/gitty-play-screen-640.webp 640w, /portfolio/assets/img/cases/gitty-play-screen.webp 1600w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1600" height="1131"></button><figcaption>Originalscreen des Gitty-Pritty-Prototyps, aus dem PDF der Masterarbeit an der TH Köln (2025) extrahiert.</figcaption></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Kontext</dt><dd>Masterarbeit, M.Sc. Medieninformatik, TH Köln – „Konzeption eines GIT und Github-Lernspiels für Studierende“</dd></div><div><dt>Betreuung</dt><dd>Prof. Dr. Raphaela Groten (Erstprüferin) · Prof. Christian Noss (Zweitgutachter)</dd></div><div><dt>Rolle</dt><dd>Einzelarbeit – Research, Konzept, Game- & UX-Design, Prototypen, Playtests</dd></div><div><dt>Zeitraum</dt><dd>November 2024 – Mai 2025 (Studierendenbefragung ab November 2024; Abgabe am 05.05.2025)</dd></div><div><dt>Status</dt><dd><span class="status status--concept">Konzept</span> zwei interaktive Prototypen, in einem moderierten Playtest verglichen</dd></div><div><dt>Methoden</dt><dd>Design Thinking · Analyse von 6 bestehenden Git-Spielen · 2 halbstrukturierte Interviews · Befragungen von Studierenden & Lehrenden · qualitative Inhaltsanalyse · 4 Personas · iterative Playtests · vergleichender Playtest</dd></div><div><dt>Tools &amp; Stack</dt><dd>Figma (klickbarer Mid-Fidelity-Prototyp) · Papierprototyp · questionstar.de (Umfragen) · Excel (Auswertung)</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="Auf dieser Seite">
+      <p class="toc__title">Auf dieser Seite</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Überblick</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Das Problem</a></li>
+                <li><a href="#goals" :class="{ 'is-active': active === 'goals' }">Ziele</a></li>
+                <li><a href="#research" :class="{ 'is-active': active === 'research' }">Research</a></li>
+                <li><a href="#define" :class="{ 'is-active': active === 'define' }">Problemdefinition</a></li>
+                <li><a href="#ideation" :class="{ 'is-active': active === 'ideation' }">Ideenfindung</a></li>
+                <li><a href="#prototypes" :class="{ 'is-active': active === 'prototypes' }">Prototypen</a></li>
+                <li><a href="#playtest" :class="{ 'is-active': active === 'playtest' }">Playtest</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Ergebnisse</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Überblick</h2>
+        <p class="lead">Git ist eine Kernkompetenz für IT-Studierende – und eine der frustrierendsten beim Lernen. In meiner Masterarbeit an der TH Köln habe ich untersucht, warum, zwei sehr unterschiedliche Lernspiel-Prototypen gestaltet – ein Fantasy-Abenteuer und einen visuellen Simulator mit Roboter-Mentor – und sie in einem Playtest mit Studierenden verglichen.</p>
+<ul class="metrics"><li class="metric"><span class="metric__value">50 / 19</span><span class="metric__label">Studierende haben die Umfrage begonnen / vollständig ausgefüllt</span><span class="metric__note">TH Köln, Convenience Sample</span></li><li class="metric"><span class="metric__value">4</span><span class="metric__label">Lehrende in der Lehrendenbefragung</span><span class="metric__note">3 beantworteten die Pflichtfragen</span></li><li class="metric"><span class="metric__value">2</span><span class="metric__label">halbstrukturierte Interviews</span><span class="metric__note">mit wissenschaftlichen Mitarbeitenden</span></li><li class="metric"><span class="metric__value">5</span><span class="metric__label">Studierende im finalen vergleichenden Playtest</span><span class="metric__note">jeweils beide Prototypen, je ca. 20–30 Min.</span></li></ul>      </section>
+            <section id="problem">
+        <h2>Warum Git schwer zu lernen ist</h2>
+        <p>Git-Befehle sind leicht getippt und schwer verstanden: Arbeitsverzeichnis, Staging Area, Commits, Branches und Remotes sind Zustände, die man im Terminal nicht sieht. Einsteiger lernen Befehle auswendig, ohne ein Modell davon, was tatsächlich passiert – und bleiben beim ersten Merge-Konflikt hängen. Hinzu kommt, dass Versionskontrolle in der Lehre oft zu kurz kommt, was Verständnis und Motivation gleichermaßen schadet.</p>
+<p><strong>Zielgruppe:</strong> Studierende IT-orientierter Studiengänge – z. B. Informatik, Medieninformatik, Wirtschaftsinformatik –, die erstmals systematisch mit Versionskontrolle arbeiten.</p>
+      </section>
+            <section id="goals">
+        <h2>Forschungsziel &amp; Ziele</h2>
+        <p><strong>Ziel:</strong> die Schwierigkeiten von Studierenden mit Git und GitHub untersuchen und auf Basis dieser Daten ein Lernspielkonzept entwickeln, das sowohl die Prinzipien der Versionskontrolle als auch praktische Fertigkeiten in typischen Entwicklungsszenarien vermittelt.</p>
+<h3>Forschungsaufgaben</h3>
+<ul>
+<li>Bestehende spielbasierte Ansätze (Learn Git Branching, Oh My Git! u. a.) auf Stärken und Schwächen analysieren.</li>
+<li>Die Schlüsselkompetenzen bestimmen, die Studierende brauchen.</li>
+<li>Ein Spielkonzept entwickeln: Mechaniken, Szenarien, Fortschrittssystem.</li>
+<li>Einen Prototyp bauen und mit Zielnutzern testen.</li>
+<li>Empfehlungen für die Weiterentwicklung formulieren.</li>
+</ul>
+<h3>Lern- & Spielziele</h3>
+<ul>
+<li>ein korrektes mentales Modell und ein systematisches Verständnis von Commit, Branch, Merge, Rebase und Remote</li>
+<li>eine simulierte Umgebung zum Üben von GitHub-Fähigkeiten</li>
+<li>einfache Beispiele, wiederholte Befehlsnutzung und Situationen, die in verschiedenen Kontexten wiederkehren</li>
+<li>Motivation und Selbstwirksamkeit durch direktes Feedback und klare Ziele</li>
+<li>strukturierte, kategorisierte Informationen</li>
+</ul>
+<p><strong>Bewertungskriterien für den Playtest:</strong> Baut das Spiel ein systematisches Verständnis von Git auf, vermittelt es Kollaborationsfähigkeiten auf GitHub (Branches, Merges, Pull Requests), und ist es fesselnd – dazu Usability und wahrgenommene kognitive Belastung.</p>
+      </section>
+            <section id="research">
+        <h2>Research: was Studierende und Lehrende sagen</h2>
+        <p>Ich bin dem Design-Thinking-Prozess gefolgt – Empathize, Define, Ideate, Prototype, Test. Das Research kombinierte vier Quellen:</p>
+<ul>
+<li><strong>Analyse von sechs bestehenden Git-Spielen</strong> – Oh My Git!, Learn Git Branching, Githug, The Git Game, Git Gud, GitHub Minesweeper – nach didaktischen, motivationalen und funktionalen Aspekten.</li>
+<li><strong>Zwei halbstrukturierte Interviews</strong> mit wissenschaftlichen Mitarbeitenden mit praktischer Lehrerfahrung, manuell kodiert mit qualitativer Inhaltsanalyse.</li>
+<li><strong>Eine Studierendenbefragung</strong> (Likert-, Multiple-Choice- und offene Fragen) für Bachelor- und Masterstudierende aus sieben technischen Studiengängen der TH Köln: 50 haben begonnen, 19 vollständig ausgefüllt. Unvollständige Antworten wurden dokumentiert, flossen aber nicht in aggregierte Kennzahlen ein.</li>
+<li><strong>Eine Lehrendenbefragung</strong> ausschließlich mit offenen Fragen: 4 Lehrende nahmen teil, 3 beantworteten die Pflichtfragen.</li>
+</ul>
+<h3>Zentrale Erkenntnisse</h3>
+<ul>
+<li>Branching, Merging und Konfliktlösung sind die Hauptschmerzpunkte; Kommandozeile, Merge-Konflikte und Rebase lösen Stress und Unsicherheit aus.</li>
+<li>Eine Lücke zwischen wahrgenommener und tatsächlicher Schwierigkeit: Grundkonzepte wurden als relativ einfach eingeschätzt, in der Praxis scheiterte es an Merges und Konflikten. 14 von 19 hatten Versionskontrolle mit Kommilitonen genutzt, aber nur 10 von 19 verwalteten ihren eigenen Code mit Git.</li>
+<li>In Teams führen unterschiedliche Kenntnisstände zu chaotischen Repositories und vermeidbaren Konflikten; viele weichen durch Vereinfachen oder Delegieren aus.</li>
+<li>Interviews: Git wird spät und unsystematisch eingeführt, daher nutzen Studierende es nur formal; lokale vs. entfernte Operationen verwirren; Merge-Konflikte werden als Bedrohung erlebt.</li>
+<li>Lehrende: keine eigenen Git-Prüfungsaufgaben und keine Spielelemente im Unterricht; zwei von drei stehen Lernspielen positiv gegenüber, eine Person warnt vor falschen mentalen Modellen.</li>
+<li>Studierende wünschen sich spielerisches Lernen – aber mit sinnvollem Kontext und Geschichte statt oberflächlicher Gamification.</li>
+</ul>
+<p>Sekundärdaten aus einem studentischen Praxisprojekt der TH Köln von 2024 (n = 81) zeigten in dieselbe Richtung: 21 Studierende kannten den Unterschied zwischen Git und einer Hosting-Plattform wie GitHub nicht.</p>
+<p>Aus den Kategorien der Befragung und den deskriptiven Ergebnissen habe ich vier Personas abgeleitet – und jeder eine passende Lernform zugeordnet:</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>Persona</th><th>Kernbedürfnis</th><th>Geeignete Lernformen</th></tr></thead>
+<tbody>
+<tr><td>Unsichere Beginner</td><td>Struktur und Sicherheit, um Überforderung zu vermeiden</td><td>Lineare Tutorials, Missionen mit klaren Zielen, Scaffolding, Mikrolernen, sofortiges Feedback</td></tr>
+<tr><td>Konzentrationssuchende Fortgeschrittene</td><td>Autonomie und passende Herausforderung</td><td>Selbstgesteuertes Lernen, Sandbox, optionale Aufgaben, variable Schwierigkeit, problembasiertes Lernen</td></tr>
+<tr><td>Teamspieler mit heterogenem Wissensstand</td><td>Strukturierte Teamarbeit über Kenntnisstände hinweg</td><td>Kollaborative Szenarien, Gruppenaufgaben mit Git/GitHub, Microlearning-Module</td></tr>
+<tr><td>Pragmatische GUI-Nutzer</td><td>Effizientes, stressfreies Lernen ohne tiefe Interna</td><td>Kontextbezogene Hilfe in der Oberfläche, fehlertolerante Umgebung, interaktive Simulation, sofortiges Feedback</td></tr>
+</tbody>
+</table></div>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Vier Personas für das Git-Lernen"><strong class="ph__title">Vier Personas für das Git-Lernen</strong></div></figure>      </section>
+            <section id="define">
+        <h2>Von Erkenntnissen zur Problemdefinition</h2>
+        <p>Die Synthese ergab drei zentrale Problemfelder: <strong>kognitive Überforderung</strong> (Branching, Merging und Rebasing bleiben im Terminal unsichtbar), <strong>Motivationsdefizite</strong> (Vorlesungen und Text-Tutorials bieten kaum Erfolgserlebnisse) und <strong>Transferprobleme</strong> (Team-Workflows auf GitHub werden selten geübt).</p>
+<p><strong>Point of View:</strong> Studierende, die Git und GitHub lernen, brauchen einen klaren und sicheren Weg, um Branches, Merge-Konflikte und Grundoperationen zu beherrschen – denn die Lehre wirkt einfach, die Nutzung erzeugt aber Unsicherheit, sobald etwas schiefgeht.</p>
+<p>Vier „How might we“-Fragen machten daraus Gestaltungsprobleme. Wie können wir …</p>
+<ul>
+<li>die Lösung von Merge-Konflikten intuitiv verständlich machen?</li>
+<li>die Vermittlung von Branching und Fehlervermeidung vereinfachen?</li>
+<li>die Anspannung bei der Nutzung der Kommandozeile verringern?</li>
+<li>Git und GitHub so in Teamprojekte integrieren, dass unterschiedliche Kenntnisstände berücksichtigt werden?</li>
+</ul>
+      </section>
+            <section id="ideation">
+        <h2>Ideenfindung: eine Metapher, die Git abbildet</h2>
+        <p>Die 16 Lernformen aus der Persona-Synthese wurden auf die drei häufigsten verdichtet – Mikrolernen, sofortiges Feedback und problembasiertes Lernen – und in Mechaniken übersetzt: kurze, getrennte Level, ein sichtbarer Repository-Zustand mit Fehler-Feedback und kaputte Situationen zum Reparieren (eine verkorkste Commit-Historie, ein Merge-Konflikt, verlorene Änderungen).</p>
+<p>Da es eine Einzelarbeit ohne Brainstorming-Gruppe war, habe ich Ideen über Analogien entwickelt und jede Mechanik auf zwei Referenz-Workflows abgebildet: einen 14-stufigen Einzel-Workflow mit Git und einen 18-stufigen Team-Workflow mit Git und GitHub. Die Genre-Wahl stützte sich auf die Studierendenbefragung und Newzoos Global Gamer Study 2024: Rätsel, Strategie, Rollenspiel, Action und Simulation – mit Geschichte und Sammelmechaniken.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Drei Metaphern, zwei verworfen</strong><div class="callout__body"><p>Die Ideen wurden an zwei Kriterien gemessen: wie genau sie die Prinzipien von Git und GitHub abbilden und ob sie als Prototyp realisierbar sind.</p>
+<ul>
+<li><strong>Git-Sudoku</strong> – früh verworfen: Spielende hätten sich auf das Sudoku konzentriert, nicht auf Versionskontrolle.</li>
+<li><strong>Erschaffung eines magischen Golems</strong> – verworfen: Parallelarbeit und Branching (mehrere Magier bauen einen Golem und mergen ihre Teile) ließen sich nicht intuitiv abbilden.</li>
+<li><strong>Alchemie der Zaubersprüche</strong> – gewählt: Zauber-„Rezepte“ als Versionen, experimentelle Branches für neue Kombinationen, erfolgreiche Experimente zurück in main gemergt.</li>
+</ul></div></aside>      </section>
+            <section id="prototypes">
+        <h2>Prototyping, frühe Tests und der Pivot</h2>
+        <p>Der erste Prototyp war ein klickbarer Mid-Fidelity-Prototyp in Figma mit den Grundmechaniken, der zentralen UI und ersten Szenarien. Getestet habe ich ihn in iterativen Playtests mit ein bis zwei Studierenden pro Iteration, die keine oder kaum Git-Erfahrung hatten: Sie spielten ein vorgegebenes Szenario, ich beobachtete, danach folgte ein kurzes Interview. Später kam ein Papierprototyp hinzu, um Kernmechaniken noch unmittelbarer zu testen.</p>
+<p>Die frühen Sessions zeigten konkrete Probleme: zu viel Text und zu viele Elemente auf einmal, unklarer nächster Schritt, übersehene Dialoge und Tutorial-Cursor, unklare Zauberauswahl und eine zwischen Kampfbereich und Git-Bereich geteilte Aufmerksamkeit. Spielende schlugen vor, mit einem einfachen Kampf zu beginnen, Befehle schrittweise einzuführen und neue Begriffe zu erklären. Nach jeder Iteration habe ich die Spielziele präzisiert, die UI neu strukturiert, didaktische Hilfen und Erklärungen ergänzt und das Feedbacksystem überarbeitet. Auch die Zaubermechanik änderte sich: Statt vordefinierte Zauber zu kombinieren, erstellt der Spieler nun in jedem Commit einen eigenen Zauber aus selbst gewählten Parametern.</p>
+<aside class="callout callout--decision"><span class="callout__kind">Entscheidung</span><strong class="callout__title">Pivot statt Politur</strong><div class="callout__body"><p>Die Tests zeigten, dass die Magie-Metapher selbst eine Hürde war. Statt sie nur zu verfeinern, habe ich ein alternatives Konzept entwickelt, das auf konkreten, praxisnahen Git- und GitHub-Aufgaben aufbaut und jede Aktion durch einen Roboter im Spiel visualisiert – und beide Konzepte behalten, damit der finale Test sie direkt vergleichen kann.</p></div></aside><h3>Git of Legend</h3>
+<p>Ein narratives Abenteuer mit rundenbasierten Kämpfen in einer magischen Akademie, in der Versionskontrolle Teil der Zauberkunst ist. Der Spieler ist Peter Hopper, Schüler der Akademie; die Gegner sind elementare Golems – Verkörperungen von Chaos und Bugs. Das lokale Repository ist sein Zauberbuch: Im File Editor legt der Spieler die Parameter eines Zaubers fest (Element, Geschwindigkeit, Mana-Koeffizient), kompiliert ihn, speichert ihn mit Git und setzt ihn im Kampf ein. Korrekte Git-Nutzung ist Voraussetzung, um Zauber zu speichern und ein Level abzuschließen – und spart Mana.</p>
+<ul>
+<li>Git-Befehle werden per Drag-and-drop aus vorgefertigten Blöcken in einer visuellen Kommandozeile zusammengesetzt.</li>
+<li>Die Repository-Ansicht zeigt Arbeitsverzeichnis, Staging Area, Commit-Historie, Branches und HEAD in Echtzeit.</li>
+<li>Lineare Dialoge, ein Hilfesystem und ein Glossar erklären die Begriffe; Level lassen sich wiederholen.</li>
+<li>Konzeptumfang in drei Quest-Modulen (Einführung, lokales Repository, entferntes Repository & GitHub): <code>init</code>, <code>add</code>, <code>commit</code>, <code>branch</code> / <code>switch</code> / <code>merge</code> / <code>rebase</code>, <code>log</code> / <code>diff</code>, Merge-Konflikte, <code>config</code> / <code>.gitignore</code>, <code>remote</code> / <code>clone</code> / <code>push</code> / <code>pull</code> / <code>fetch</code>. Teamarbeit mit anderen Studierenden ist geplant, aber noch nicht im Prototyp.</li>
+</ul>
+<h3>Gitty Pritty</h3>
+<p>Ein storybasiertes Lernspiel in einem realen Studierendenprojekt. Eine erfahrenere Kommilitonin übergibt dem Helden einen lernenden Roboter-Assistenten, Gitty, der erklärt, visualisiert und Tipps gibt. Jedes Level behandelt ein Thema; die Level lassen sich in beliebiger Reihenfolge spielen.</p>
+<ul>
+<li>Der Spieler zieht Befehlsblöcke aus dem Feld „git Commands“ in eine interaktive Konsole; ein Befehl wird grün, wenn er korrekt ist, und rot bei einem logischen Fehler (z. B. Commit ohne <code>git add</code>).</li>
+<li>Im Bereich „Meine Daten“ bearbeitet der Spieler HTML- und CSS-Dateien des virtuellen Projekts.</li>
+<li>Ein dauerhaft sichtbarer Repository-Graph zeigt Commits als Knoten mit kurzen Hashes, HEAD sowie lokale und Remote-Branches; Gitty bewegt Dateien sichtbar in die Staging Area, erstellt Commits und verwaltet Branches.</li>
+<li>Eine Schritt-für-Schritt-Aufgabenliste hakt erledigte Teilaufgaben ab; Gittys Pop-ups erklären Fehler wie Merge-Konflikte.</li>
+<li>Mini-Storys wie „Rette das Projekt mit verlorenen Änderungen“ oder „Sende einen Pull Request für einen fremden Fork“.</li>
+<li>Kein Punkte- oder Bewertungssystem – im Fokus steht sinnstiftendes Lernen durch Handeln; Level lassen sich wiederholen.</li>
+</ul>
+<div class="shots shots--2"><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/gitty-levels-screen.webp" data-alt="Gitty Pritty: Levelauswahl aus der Masterarbeit" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/gitty-levels-screen.webp" alt="Gitty Pritty: Levelauswahl aus der Masterarbeit" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/gitty-levels-screen-640.webp 640w, /portfolio/assets/img/cases/gitty-levels-screen.webp 1600w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1600" height="900"></button><figcaption>Originalscreen des Gitty-Pritty-Prototyps, aus dem PDF der Masterarbeit an der TH Köln (2025) extrahiert.</figcaption></figure><figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/gitty-play-screen.webp" data-alt="Gitty Pritty: Spielscreen mit Erklärung der Staging Area" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Bild vergrößern"><img src="/portfolio/assets/img/cases/gitty-play-screen.webp" alt="Gitty Pritty: Spielscreen mit Erklärung der Staging Area" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/gitty-play-screen-640.webp 640w, /portfolio/assets/img/cases/gitty-play-screen.webp 1600w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1600" height="1131"></button><figcaption>Originalscreen des Gitty-Pritty-Prototyps, aus dem PDF der Masterarbeit an der TH Köln (2025) extrahiert.</figcaption></figure></div>      </section>
+            <section id="playtest">
+        <h2>Vergleichender Playtest</h2>
+        <p>Fünf Studierende der TH Köln, die sich für den Test gemeldet hatten, spielten beide Prototypen je etwa 20–30 Minuten, in wechselnder Reihenfolge. Nach eigener Einschätzung waren drei Anfänger (eine Person hatte in einem Gruppenprojekt nur Commits gemacht), eine Person hatte Erfahrung nur aus privaten Projekten, eine nutzte Git seit etwa fünf Jahren. Danach beantworteten sie 13 offene Fragen zu Gesamteindruck, Verständnis, hilfreichen und hinderlichen Elementen, Teamarbeit, Engagement, Frustration, Usability, Präferenz und Verbesserungen. NASA-TLX und SUS wurden bewusst nicht als Skalen eingesetzt: Die kognitive Belastung wurde offen erfragt, die SUS-Prinzipien flossen nur in die Formulierung der Usability-Fragen ein.</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th></th><th>Git of Legend</th><th>Gitty Pritty</th></tr></thead>
+<tbody>
+<tr><td>Stärken</td><td>Optik, Originalität, Gamification; Kombinieren von Befehlen; Darstellung von Branches und Commits</td><td>Schrittweise Anleitung, Roboter-Mentor, klare Visualisierung von Staging Area, Branches und Commits; Drag-and-drop von Befehlen</td></tr>
+<tr><td>Schwächen</td><td>Anfangs überladene Oberfläche; abstrakte Magie-Metapher – für eine Person wirkte Git „mehr als Backend“, sie war unsicher, warum sie die Aufgaben macht</td><td>Weniger spannend; Grafik könnte schöner sein; mehr Abwechslung gewünscht</td></tr>
+<tr><td>Engagement</td><td>Schwankend: anfangs Frust, für einige später fesselnd</td><td>Stabiler: informativ und verständlich, weniger spannend</td></tr>
+<tr><td>Usability</td><td colspan="2">Beide als benutzerfreundlich beschrieben</td></tr>
+</tbody>
+</table></div>
+<aside class="callout callout--insight"><span class="callout__kind">Erkenntnis</span><strong class="callout__title">Die Magie-Metapher schob einen Übersetzungsschritt ein</strong><div class="callout__body"><p>Die magische Welt war attraktiv, schob aber einen Übersetzungsschritt zwischen Spieler und Git: von Zaubern zu Befehlen und von Befehlen zu dem, was im Repository tatsächlich passiert. Die direkte Visualisierung sparte diesen Schritt. Die Arbeit kommt zum selben Schluss: Git of Legend muss verfeinert werden, damit keine falschen mentalen Modelle entstehen – genau das Risiko, das eine lehrende Person schon in der Befragung genannt hatte.</p></div></aside>      </section>
+            <section id="results">
+        <h2>Ergebnisse</h2>
+        <ul class="metrics"><li class="metric"><span class="metric__value">4 von 5</span><span class="metric__label">sagten, Gitty Pritty helfe besser, Team- und GitHub-Prozesse zu verstehen</span><span class="metric__note">die fünfte Person war unentschieden</span></li><li class="metric"><span class="metric__value">5 von 5</span><span class="metric__label">würden Gitty Pritty wählen, wenn sie nur einen Prototyp nutzen könnten</span><span class="metric__note">eine davon unter Vorbehalt</span></li><li class="metric"><span class="metric__value">3 von 5</span><span class="metric__label">hatten nach Gitty Pritty nach eigener Aussage ein klareres Bild davon, wie Git funktioniert</span><span class="metric__note">nach Git of Legend: eine Person „ein bisschen“</span></li></ul><p>Das sind qualitative Antworten von fünf Personen auf unterschiedliche Fragen – sie zeigen eine klare Richtung, keinen gemessenen Lerneffekt.</p>
+<ul>
+<li><strong>Gitty Pritty war der vielversprechendere Ansatz</strong> und erfüllt die Lernziele in der aktuellen Form besser: zugänglich, verständlich und lehrreich – weniger fesselnd, aber als deutlich effektiver fürs Lernen beschrieben.</li>
+<li><strong>Git of Legend</strong> war das attraktivere und originellere Spiel, doch die überladene Oberfläche und die abstrakte Metapher erhöhten die Einstiegshürde, besonders für absolute Anfänger.</li>
+<li><strong>Engagement und Verständnis liefen auseinander:</strong> Der spannendere Prototyp war der weniger lehrreiche. Die Arbeit schlägt eine Hybridisierung vor – die Klarheit von Gitty Pritty mit der visuellen Attraktivität von Git of Legend.</li>
+<li><strong>Wünsche für beide:</strong> mehr Level und Dialoge, Aufgaben mit mehreren Lösungswegen, eine kohärentere Story; für Gitty Pritty außerdem bessere Grafik und mehr Teamarbeits-Szenarien (z. B. wechselnde Rollen).</li>
+</ul>
+<p><strong>Geliefert:</strong> eine M.Sc.-Arbeit (abgegeben am 05.05.2025) mit einer Analyse von sechs bestehenden Git-Spielen, vier Personas mit zugeordneten Lernformen, zwei vollständig beschriebenen Spielkonzepten mit Spielablaufdiagrammen, zwei interaktiven Prototypen, zwei frühen Playtest-Iterationen und einem vergleichenden Playtest.</p>
+<h3>Grenzen</h3>
+<ul>
+<li>Kleine Convenience Samples: fünf Studierende im finalen Test, 19 vollständige Umfrageantworten.</li>
+<li>Keine kontrollierte oder langfristige Messung: Ob sich das Wissen vom Drag-and-drop auf die echte Kommandozeile, IDE oder GitHub überträgt, ist offen.</li>
+<li>Die Prototypen bilden echte GitHub-Repositories und Befehle nur teilweise ab; Teamarbeit ist noch konzeptionell.</li>
+<li>Ein Spiel für Anfänger und erfahrene Entwickler zugleich braucht womöglich adaptive Schwierigkeitsgrade.</li>
+</ul>
+<h3>Nächste Schritte laut Arbeit</h3>
+<ul>
+<li>Transferbrücken: ein optionaler simulierter CLI-Modus, echte Git-Fehlermeldungen mit Erklärung im Kontext, Reflexionsaufgaben in einer lokalen Git-Installation.</li>
+<li>Vergleichsstudien mit traditioneller Lehre und Längsschnittstudien zur tatsächlichen Git-Nutzung der Studierenden.</li>
+</ul>
+<aside class="callout callout--learning"><span class="callout__kind">Was ich gelernt habe</span><strong class="callout__title">Engagement ist nicht Verständnis</strong><div class="callout__body"><p>Der Prototyp, den die Spielenden spannender fanden, half ihnen weniger beim Verstehen.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Nächstes Projekt">
+    <a href="/portfolio/de/work/email-campaign-builder/">
+      <div class="next__preview">
+        <figure class="shot shot--contain"><img src="/portfolio/assets/img/cases/eb-modern-canvas.webp" alt="Mail Editor v3.1 mit Blockbibliothek, Layers-Panel, E-Mail-Arbeitsfläche und Blockeigenschaften" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/eb-modern-canvas-640.webp 640w, /portfolio/assets/img/cases/eb-modern-canvas.webp 3360w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="3360" height="2100"></figure>      </div>
+      <div class="next__copy">
+        <span>Nächstes Projekt</span>
+        <strong>Ein interner E-Mail-Kampagnen-Builder für Outlook-sichere, CMS-fertige Mailings</strong>
+        <span>Care Concept AG · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Nach oben ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/de/impressum/">Impressum</a>
+        <a href="/portfolio/de/datenschutz/">Datenschutz</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Schließen ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>

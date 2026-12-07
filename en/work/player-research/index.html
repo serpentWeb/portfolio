@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What 119 players told us – and what it meant for the product – Roman Blagov</title>
+  <meta name="description" content="Case study: designing, fielding and analysing a 119-response player survey for the competitive gaming platform Clash Paradise (PLAYT.net) and turning the findings into design implications.">
+    <link rel="canonical" href="https://serpentweb.github.io/portfolio/en/work/player-research/">
+    <link rel="alternate" hreflang="en" href="https://serpentweb.github.io/portfolio/en/work/player-research/">
+    <link rel="alternate" hreflang="de" href="https://serpentweb.github.io/portfolio/de/work/player-research/">
+    <link rel="alternate" hreflang="ru" href="https://serpentweb.github.io/portfolio/ru/work/player-research/">
+    <link rel="alternate" hreflang="x-default" href="https://serpentweb.github.io/portfolio/en/work/player-research/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What 119 players told us – and what it meant for the product – Roman Blagov">
+  <meta property="og:description" content="Case study: designing, fielding and analysing a 119-response player survey for the competitive gaming platform Clash Paradise (PLAYT.net) and turning the findings into design implications.">
+  <meta property="og:url" content="https://serpentweb.github.io/portfolio/en/work/player-research/">
+  <meta property="og:image" content="https://serpentweb.github.io/portfolio/assets/img/cases/case-gaming-photo.webp">  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/portfolio/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/assets/css/main.css?v=21">
+  <!-- Self-hosted Alpine (no third-party request → GDPR friendly). -->
+  <script defer src="/portfolio/assets/js/app.js?v=18"></script>
+  <script defer src="/portfolio/assets/js/alpine.min.js"></script>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "name": "What 119 players told us – and what it meant for the product",
+            "description": "Case study: designing, fielding and analysing a 119-response player survey for the competitive gaming platform Clash Paradise (PLAYT.net) and turning the findings into design implications.",
+            "inLanguage": "en",
+            "url": "https://serpentweb.github.io/portfolio/en/work/player-research/",
+            "keywords": "Player research, Survey design, Data analysis, Gaming",
+            "author": {
+                "@type": "Person",
+                "name": "Roman Blagov",
+                "url": "https://serpentweb.github.io/portfolio/en/"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Work",
+                    "item": "https://serpentweb.github.io/portfolio/en/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "What 119 players told us – and what it meant for the product",
+                    "item": "https://serpentweb.github.io/portfolio/en/work/player-research/"
+                }
+            ]
+        }
+    ]
+}</script>
+  </head>
+<body class="page-inner" x-data="site()" @keydown.escape.window="menu = false; lightbox = null" @lightbox.window="lightbox = $event.detail">
+    <a class="skip" href="#main">Skip to content</a>
+
+  
+  <header class="topbar" :class="{ 'is-scrolled': scrolled }">
+    <div class="wrap"><div class="topbar__inner">
+      <a class="logo" href="/portfolio/en/">Roman Blagov</a>
+
+      <nav class="nav" :class="{ 'is-open': menu }" aria-label="Main">
+        <a href="/portfolio/en/#work" @click="menu = false">Work</a>
+        <a href="/portfolio/en/#approach" @click="menu = false">How I work</a>
+        <a href="/portfolio/en/#about" @click="menu = false">About</a>
+        <a href="/portfolio/en/#contact" @click="menu = false">Contact</a>
+      </nav>
+
+      <div class="topbar__tools">
+                <a class="lang is-current" href="/portfolio/en/work/player-research/" hreflang="en" lang="en"
+           title="English" aria-current="true">EN</a>
+                <a class="lang" href="/portfolio/de/work/player-research/" hreflang="de" lang="de"
+           title="Deutsch">DE</a>
+                <a class="lang" href="/portfolio/ru/work/player-research/" hreflang="ru" lang="ru"
+           title="Русский">RU</a>
+              </div>
+      <button class="iconbtn menubtn" type="button" @click="menu = !menu" :aria-expanded="menu.toString()" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div></div>
+  </header>
+
+  <main id="main">
+
+<div class="progress" x-data="progress()" aria-hidden="true"><span :style="{ transform: `scaleX(${p})` }"></span></div>
+
+<article class="case">
+  <header class="case__hero wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/portfolio/en/#work">← All work</a>
+    </nav>
+    <div class="case__intro">
+      <div class="case__summary">
+        <p class="eyebrow">PLAYT.net · Clash Paradise · 2024–2025</p>
+        <h1>What 119 players told us – and what it meant for the product</h1>
+        <p class="case__lede">A player survey for the competitive gaming platform Clash Paradise: 23 questions, 119 responses, each figure with its own n. Rewards and matchmaking fairness came out as the weak spots, not visuals; the findings became six design implications.</p>
+        <ul class="tags"><li>Player research</li><li>Survey design</li><li>Data analysis</li><li>Gaming</li></ul>      </div>
+      <div class="case__visual">
+        <figure class="shot shot--normal"><button type="button" class="shot__zoom" data-src="/portfolio/assets/img/cases/case-gaming-photo.webp" data-alt="Illustrative competitive gaming photo" @click="$dispatch('lightbox', { src: $el.dataset.src, alt: $el.dataset.alt })" aria-label="Enlarge image"><img src="/portfolio/assets/img/cases/case-gaming-photo.webp" alt="Illustrative competitive gaming photo" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/case-gaming-photo-640.webp 640w, /portfolio/assets/img/cases/case-gaming-photo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></button></figure>      </div>
+    </div>
+    <dl class="facts"><div><dt>Company</dt><dd>PLAYT.net AG · product: Clash Paradise</dd></div><div><dt>Role</dt><dd>UX/UI designer (working student) – survey design, fielding and analysis</dd></div><div><dt>Timeline</dt><dd>Survey prepared Dec 2024 – Feb 2025</dd></div><div><dt>Method</dt><dd>Online player survey, 23 numbered questions, answers in German and English</dd></div><div><dt>Sample</dt><dd>119 responses (94 complete, 25 partial) · n = 92–111 per main question</dd></div><div><dt>Team</dt><dd>Product management, development</dd></div><div><dt>Status</dt><dd><span class="status status--done">Completed</span> Survey fielded and analysed</dd></div></dl>  </header>
+
+  <div class="case__layout wrap">
+        <nav class="toc" x-data="toc()" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+                <li><a href="#overview" :class="{ 'is-active': active === 'overview' }">Overview</a></li>
+                <li><a href="#problem" :class="{ 'is-active': active === 'problem' }">Task &amp; problem</a></li>
+                <li><a href="#goals" :class="{ 'is-active': active === 'goals' }">Goals</a></li>
+                <li><a href="#survey" :class="{ 'is-active': active === 'survey' }">Survey design</a></li>
+                <li><a href="#data" :class="{ 'is-active': active === 'data' }">Fielding &amp; data</a></li>
+                <li><a href="#findings" :class="{ 'is-active': active === 'findings' }">Findings</a></li>
+                <li><a href="#implications" :class="{ 'is-active': active === 'implications' }">Design implications</a></li>
+                <li><a href="#limitations" :class="{ 'is-active': active === 'limitations' }">Limitations</a></li>
+                <li><a href="#results" :class="{ 'is-active': active === 'results' }">Results</a></li>
+              </ol>
+    </nav>
+    
+    <div class="case__body prose">
+            <section id="overview">
+        <h2>Overview</h2>
+        <p class="lead">Clash Paradise by PLAYT.net is a cross-platform web platform for competitive browser games with battles, tournaments, missions, monthly leagues and real-money prizes. I designed, ran and analysed a player survey to replace opinions with evidence: 119 players told us what brings them back, how fair matches and rewards feel, and where the product breaks. The analysis produced a clear priority order – rewards and matchmaking fairness first, not visuals.</p>
+<aside class="callout callout--insight"><span class="callout__kind">Insight</span><strong class="callout__title">The short version</strong><div class="callout__body"><p>Players rate the product 4.52 out of 5 overall – but rewards only 3.94, and 43 of 111 say they very often get far too strong opponents. A good headline score was hiding the two weakest parts of the experience.</p></div></aside>      </section>
+            <section id="problem">
+        <h2>Task &amp; problem</h2>
+        <p>A competitive platform depends on players coming back. Yet most players lose most of their matches, prizes go to a few, and every reward mechanic invites abuse. Without player data, decisions about what to build next – more games, new mechanics, visual updates, progression – would rest on opinions about what players value and where they struggle.</p>
+<p>My task: design a survey that covers the whole experience, field it with real players, analyse the answers honestly and turn them into priorities and design implications for the product team. The employer’s reference lists exactly this – developing, conducting and evaluating targeted user surveys with a focus on data-driven UX management.</p>
+      </section>
+            <section id="goals">
+        <h2>Goals</h2>
+        <ol>
+<li><strong>Measure satisfaction per area</strong> – overall impression, look, usability and rewards on one 1–5 scale, so the areas can be compared.</li>
+<li><strong>Understand motivation</strong> – why players visit, what pulls them into events and what makes them buy coins.</li>
+<li><strong>Locate friction</strong> – perceived matchmaking fairness, clarity of event rules, frequency and type of technical problems.</li>
+<li><strong>Collect the backlog from players</strong> – wanted features, games and genres, open improvement ideas – plus opt-ins for follow-up interviews.</li>
+<li><strong>Report honestly</strong> – every number with its own denominator, no claim beyond what a one-off survey can show.</li>
+</ol>
+<p><strong>Success criteria:</strong> a reportable dataset, a ranked list of weak spots and design implications the product team can act on.</p>
+      </section>
+            <section id="survey">
+        <h2>Survey design</h2>
+        <p>The exported questionnaire has 23 numbered questions: 20 about the experience plus interview opt-in, contact details and consent. It mixes four 1–5 ratings, single and multiple choice, conditional follow-ups and open answers, and was answered in German and English.</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>Area</th><th>Questions</th><th>Format</th></tr></thead>
+<tbody>
+<tr><td>Satisfaction &amp; advocacy</td><td>Overall impression; would you recommend Clash Paradise to friends</td><td>1–5 rating; choice</td></tr>
+<tr><td>Engagement</td><td>Visit frequency; what motivates you to visit</td><td>Single choice; multiple choice</td></tr>
+<tr><td>Fairness</td><td>How matchmaking feels</td><td>Multiple choice</td></tr>
+<tr><td>Competition</td><td>Active on other platforms; which ones</td><td>Choice; open</td></tr>
+<tr><td>Look &amp; usability</td><td>Rating of the look; how user-friendly it is</td><td>1–5 ratings</td></tr>
+<tr><td>Events</td><td>Are the rules clear; what motivates you to join; what would motivate you</td><td>Choice; open follow-up</td></tr>
+<tr><td>Technical UX</td><td>Any technical problems; which; how often</td><td>Choice; conditional follow-ups</td></tr>
+<tr><td>Monetisation &amp; rewards</td><td>What motivates coin purchases; satisfaction with rewards</td><td>Multiple choice; 1–5 rating</td></tr>
+<tr><td>Wishes</td><td>Additional features; games or genres; what to improve</td><td>Multiple choice; open</td></tr>
+<tr><td>Follow-up</td><td>Interview opt-in; contact; consent</td><td>Choice; form</td></tr>
+</tbody>
+</table></div>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Questionnaire structure: areas, question types and conditional logic"><strong class="ph__title">Questionnaire structure: areas, question types and conditional logic</strong></div></figure>      </section>
+            <section id="data">
+        <h2>Fielding &amp; data handling</h2>
+        <p><strong>Responses.</strong> 119 responses with a unique response ID: 94 marked finished, 25 partial. 103 respondents answered on a mobile device, 11 on desktop, 5 on tablet.</p>
+<p><strong>Rules used for the figures in this case</strong> (recomputed from the raw export):</p>
+<ul>
+<li>Partial responses are kept; each question is reported with its own denominator (n = 92–111 for the main questions, smaller for conditional follow-ups), never against all 119.</li>
+<li>Empty answers stay empty – no imputation and no numeric code for “no answer”.</li>
+<li>Multiple-choice answers are split into options and counted per option, so shares can add up to more than 100%.</li>
+<li>German and English answers are merged (e.g. “Ja” and “Yes”).</li>
+<li>Contact details, user names and consent fields are excluded from analysis and never shown.</li>
+<li>Open answers are read qualitatively; no frequency table is claimed for them.</li>
+</ul>
+<aside class="callout callout--constraint"><span class="callout__kind">Constraint</span><strong class="callout__title">Two versions of the same data</strong><div class="callout__body"><p>Two exports exist with the same 119 response IDs but different values in a few cells: visit motivation in 6 responses, matchmaking in 4, visit frequency and problem frequency in 1 each (plus a different row order in 34). I compared them by response ID and overwrote neither. All figures come from the primary export; the four ratings, the matchmaking counts and the other headline figures are identical in both versions – only the visit-motive counts differ by one or two.</p></div></aside>      </section>
+            <section id="findings">
+        <h2>Findings</h2>
+        <div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>Rating (1–5)</th><th>n</th><th>Mean</th><th>Rated 4–5</th></tr></thead>
+<tbody>
+<tr><td>Overall impression</td><td>111</td><td>4.52</td><td>97 of 111</td></tr>
+<tr><td>Look</td><td>104</td><td>4.52</td><td>91 of 104</td></tr>
+<tr><td>Usability</td><td>103</td><td>4.27</td><td>82 of 103</td></tr>
+<tr><td>Satisfaction with rewards</td><td>101</td><td>3.94</td><td>68 of 101</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Rewards are the weakest link.</strong> 33 of 101 rate their rewards 3 or lower – a third, against 14 of 111 for the overall impression.</li>
+<li><strong>Matchmaking often feels unfair.</strong> 43 of 111 very often get far too strong opponents; 39 of 111 say most battles are fair and close (multiple choice).</li>
+<li><strong>Favourite games and prizes drive visits.</strong> Favourite games 48 of 111, winning money 46, missions 32, competing with others 32, climbing the league 22 (multiple choice). 57 of 92 join events mainly for the chance of a big prize.</li>
+<li><strong>Players want more content.</strong> 72 of 100 want more games, 31 other tournament formats, 19 social features such as chat or direct challenges, 13 more personalisation.</li>
+<li><strong>Advocacy is high, partly paid.</strong> 86 of 104 would recommend Clash Paradise; 12 only for an extra reward; 6 would not.</li>
+<li><strong>Event rules are clear to most.</strong> 89 of 104 say yes; 10 have never joined an event.</li>
+<li><strong>Technical problems are mostly connection drops and crashes.</strong> 34 of 101 have had technical problems – most often connection drops (20 of 34) and game crashes (19 of 34).</li>
+<li><strong>Coins are about prizes.</strong> 40 of 101 have never bought coins; the top purchase motive is the chance of real-money wins (43 of 101).</li>
+<li><strong>A very active, mobile audience.</strong> 60 of 111 visit at least once a day; 103 of 119 answered on mobile; 38 of 111 also play on other platforms.</li>
+</ul>
+<p>Recurring themes in the open answers: more variety of games, fairness of rewards and matches, more tournaments, chat and direct challenges, loading problems, abuse through multiple accounts, payments and withdrawals.</p>
+<figure class="shot shot--wide"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Player survey: key findings"><strong class="ph__title">Player survey: key findings</strong></div></figure>      </section>
+            <section id="implications">
+        <h2>From findings to design implications</h2>
+        <div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>#</th><th>Signal</th><th>Design implication</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Rewards 3.94 (n = 101) vs. overall 4.52</td><td>Rewards and progression are the priority area – not the visual layer.</td></tr>
+<tr><td>2</td><td>43 of 111 often face far too strong opponents; fairness and multi-accounting in open answers</td><td>Losing is common: progress must come from participation and improvement, be shown separately from skill rank, and be protected against abuse.</td></tr>
+<tr><td>3</td><td>Favourite games and prizes lead; missions and league climbing motivate a third or less</td><td>Status-based progress can complement prizes – building on the familiar mission pattern instead of competing with prize play.</td></tr>
+<tr><td>4</td><td>72 of 100 want more games; 31 other tournament formats</td><td>Game variety and new tournament formats are the strongest roadmap candidates from the player side.</td></tr>
+<tr><td>5</td><td>Usability 4.27 below look 4.52; 34 of 101 had technical problems, mostly connection drops and crashes</td><td>Design robust reconnect, loading and error states and clearer flows before more visual polish.</td></tr>
+<tr><td>6</td><td>103 of 119 answered on mobile; 60 of 111 visit daily</td><td>Design and test mobile-first, for short, frequent sessions.</td></tr>
+</tbody>
+</table></div>
+<p>The progression and reward concept addresses implications 1–3: <a href="/portfolio/en/work/competitive-progression/">Progression concept for Clash Paradise</a>.</p>
+<figure class="shot shot--normal"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="From survey signals to design implications"><strong class="ph__title">From survey signals to design implications</strong></div></figure>      </section>
+            <section id="limitations">
+        <h2>Limitations</h2>
+        <ul>
+<li><strong>Self-selected sample.</strong> Players chose to answer; the results describe respondents, not the whole player base.</li>
+<li><strong>Very active respondents.</strong> 60 of 111 visit at least daily, so ratings likely skew positive and occasional or churned players are under-represented.</li>
+<li><strong>Single snapshot.</strong> No before/after comparison – the survey shows where the experience stands, not what changed it.</li>
+<li><strong>Not a standardised score.</strong> The usability item is one 1–5 question, not SUS or another validated scale.</li>
+<li><strong>Different denominators.</strong> Partial responses and conditional questions mean n varies per question (92–111 for the main questions).</li>
+<li><strong>Version discrepancy.</strong> The export has 23 numbered questions, earlier notes mention an approved 19-question version; two exports differ in a few cells.</li>
+<li><strong>No causal claims.</strong> Correlations from earlier notes are not reproduced here.</li>
+</ul>
+      </section>
+            <section id="results">
+        <h2>Results</h2>
+        <ul class="metrics"><li class="metric"><span class="metric__value">119</span><span class="metric__label">player survey responses</span><span class="metric__note">94 complete, 25 partial</span></li><li class="metric"><span class="metric__value">4.52</span><span class="metric__label">overall impression (1–5)</span><span class="metric__note">n = 111; 97 rated 4–5</span></li><li class="metric"><span class="metric__value">3.94</span><span class="metric__label">satisfaction with rewards (1–5)</span><span class="metric__note">n = 101; lowest of the four ratings</span></li><li class="metric"><span class="metric__value">43 of 111</span><span class="metric__label">often get far too strong opponents</span><span class="metric__note">matchmaking, multiple choice</span></li></ul><p><strong>What we learned.</strong> Players like Clash Paradise and its look. The weak spots are rewards (3.94) and matchmaking fairness (43 of 111), followed by usability (4.27) and reliability (34 of 101 had technical problems, mostly connection drops and crashes). Favourite games and prizes drive visits; players’ top wish is more games (72 of 100).</p>
+<p><strong>Delivered.</strong></p>
+<ul>
+<li>A 23-question survey covering satisfaction, motivation, fairness, events, technical problems, monetisation and wishes – fielded in German and English.</li>
+<li>A dataset of 119 responses with per-question denominators and two export versions compared by response ID.</li>
+<li>Six design implications; the progression and reward concept addresses three of them.</li>
+<li>A recruiting pool for qualitative follow-up: 40 of 95 players opted in to a short interview.</li>
+</ul>
+<p><strong>Not measured.</strong> The survey is a baseline, not an outcome: it shows no change over time and does not prove any later design effect. Next step: repeat the same rating questions after changes to rewards and matchmaking, and compare against the 3.94 rewards baseline and the 43-of-111 matchmaking signal.</p>
+<aside class="callout callout--learning"><span class="callout__kind">What I learned</span><strong class="callout__title">Item-level ratings showed what the overall 4.52 did not</strong><div class="callout__body"><p>An overall 4.52 looks like “all good”. Only the item-level view – each question with its own n – showed that rewards and matchmaking fairness, not visuals, were the weakest areas.</p></div></aside>      </section>
+          </div>
+  </div>
+
+  <nav class="next wrap" aria-label="Next case">
+    <a href="/portfolio/en/work/insurance-application/">
+      <div class="next__preview">
+        <figure class="shot shot--normal"><img src="/portfolio/assets/img/cases/insurance-application-demo.webp" alt="Illustrative preview, not the original product screen: Making an insurance application measurable before redesigning it" loading="lazy" decoding="async" srcset="/portfolio/assets/img/cases/insurance-application-demo-640.webp 640w, /portfolio/assets/img/cases/insurance-application-demo.webp 1586w" sizes="(max-width: 680px) 94vw, (max-width: 1100px) 46vw, 70vw" width="1586" height="992"></figure>      </div>
+      <div class="next__copy">
+        <span>Next case</span>
+        <strong>Making an insurance application measurable before redesigning it</strong>
+        <span>Care Concept AG · 2026</span>
+      </div>
+      <span class="next__arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</article>
+
+  </main>
+
+    <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Roman Blagov</span>
+      <a class="totop" href="#main">Back to top ↑</a>
+      <nav aria-label="Legal">
+        <a href="/portfolio/en/imprint/">Imprint</a>
+        <a href="/portfolio/en/privacy/">Privacy</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile" rel="me noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  
+  <template x-if="lightbox">
+    <div class="lightbox" @click.self="lightbox = null" role="dialog" aria-modal="true" :aria-label="lightbox.alt">
+      <button class="lightbox__close" type="button" @click="lightbox = null">Close ✕</button>
+      <img :src="lightbox.src" :alt="lightbox.alt">
+    </div>
+  </template>
+</body>
+</html>
